@@ -5,3 +5,17 @@ This repo contains data used in the Mexico version of the PLH Kids and Teens app
 UAT: [plh-kids-teens-mx-uat](https://plh-kids-teens-mx-uat.web.app/)
 
 Released: [plh-kids-teens-mx](https://plh-kids-teens-mx.web.app/)
+
+## Uploading remote assets
+
+To bulk upload remote assets to Firebase, run 
+
+```
+gcloud auth login
+```
+```
+gcloud config set project plh-kids-teens-mx
+```
+```
+gcloud storage cp -r .idems_app/deployments/plh_kids_teens_mx/app_data/remote_assets gs://plh-kids-teens-mx.firebasestorage.app
+```
