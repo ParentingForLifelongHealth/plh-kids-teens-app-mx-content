@@ -54,7 +54,7 @@
     },
     {
       "type": "update_action_list",
-      "name": "notification_permission_open",
+      "name": "notification_permission_pop_up",
       "action_list": [
         {
           "trigger": "nav_enter",
@@ -75,7 +75,7 @@
         }
       ],
       "condition": "@local.notification_due && !@fields.home_hold",
-      "_nested_name": "notification_permission_open",
+      "_nested_name": "notification_permission_pop_up",
       "_dynamicFields": {
         "condition": [
           {
@@ -135,81 +135,80 @@
     },
     {
       "type": "update_action_list",
-      "name": "community_invite_open",
+      "name": "course_end_pop_up",
       "action_list": [
         {
           "trigger": "nav_enter",
           "action_id": "set_field",
           "args": [
-            "community_invite_current",
-            "@fields.community_invite_pending"
+            "course_end_current",
+            "@fields.course_end_pending"
           ],
-          "_raw": "nav_enter | set_field: community_invite_current: @fields.community_invite_pending"
+          "_raw": "nav_enter | set_field: course_end_current: @fields.course_end_pending"
         },
         {
           "trigger": "nav_enter",
           "action_id": "set_data",
           "args": [],
-          "_raw": "nav_enter | set_data | _list_id: courses, _id: @fields.community_invite_pending, community_invite_seen: true, community_invite_seen_ts: @calc(now())",
+          "_raw": "nav_enter | set_data | _list_id: course_end_pop_up_tracking, _id: @fields.course_end_pending, shown_ts: @calc(now())",
           "params": {
-            "_list_id": "courses",
-            "_id": "@fields.community_invite_pending",
-            "community_invite_seen": true,
-            "community_invite_seen_ts": "@calc(now())"
+            "_list_id": "course_end_pop_up_tracking",
+            "_id": "@fields.course_end_pending",
+            "shown_ts": "@calc(now())"
           }
         },
         {
           "trigger": "nav_enter",
           "action_id": "pop_up",
           "args": [
-            "community_invite"
+            "@global.course_end_pop_up_template"
           ],
-          "_raw": "nav_enter | pop_up: community_invite"
+          "_raw": "nav_enter | pop_up: @global.course_end_pop_up_template"
         },
         {
           "trigger": "nav_enter",
           "action_id": "set_field",
           "args": [
-            "community_invite_pending",
+            "course_end_pending",
             false
           ],
-          "_raw": "nav_enter | set_field: community_invite_pending: false"
+          "_raw": "nav_enter | set_field: course_end_pending: false"
         }
       ],
-      "condition": "!!@fields.community_invite_pending && !@local.notification_due && !@fields.home_hold && @global.ab_mode_comm_inv != \"off\"",
-      "_nested_name": "community_invite_open",
+      "condition": "!!@global.course_end_pop_up_template && !!@fields.course_end_pending && !@local.notification_due && !@fields.home_hold",
+      "_nested_name": "course_end_pop_up",
       "_dynamicFields": {
         "action_list": {
           "0": {
             "args": {
               "1": [
                 {
-                  "fullExpression": "@fields.community_invite_pending",
-                  "matchedExpression": "@fields.community_invite_pending",
+                  "fullExpression": "@fields.course_end_pending",
+                  "matchedExpression": "@fields.course_end_pending",
                   "type": "fields",
-                  "fieldName": "community_invite_pending"
+                  "fieldName": "course_end_pending"
                 }
               ]
             },
             "_raw": [
               {
-                "fullExpression": "nav_enter | set_field: community_invite_current: @fields.community_invite_pending",
-                "matchedExpression": "@fields.community_invite_pending",
+                "fullExpression": "nav_enter | set_field: course_end_current: @fields.course_end_pending",
+                "matchedExpression": "@fields.course_end_pending",
                 "type": "fields",
-                "fieldName": "community_invite_pending"
+                "fieldName": "course_end_pending"
               }
             ]
           },
           "1": {
             "_raw": [
               {
-                "fullExpression": "nav_enter | set_data | _list_id: courses, _id: @fields.community_invite_pending, community_invite_seen: true, community_invite_seen_ts: @calc(now())",
-                "matchedExpression": "@fields.community_invite_pending",
+                "fullExpression": "nav_enter | set_data | _list_id: course_end_pop_up_tracking, _id: @fields.course_end_pending, shown_ts: @calc(now())",
+                "matchedExpression": "@fields.course_end_pending",
                 "type": "fields",
-                "fieldName": "community_invite_pending"
+                "fieldName": "course_end_pending"
               },
               {
-                "fullExpression": "nav_enter | set_data | _list_id: courses, _id: @fields.community_invite_pending, community_invite_seen: true, community_invite_seen_ts: @calc(now())",
+                "fullExpression": "nav_enter | set_data | _list_id: course_end_pop_up_tracking, _id: @fields.course_end_pending, shown_ts: @calc(now())",
                 "matchedExpression": "@calc(now())",
                 "type": "calc",
                 "fieldName": "now()"
@@ -218,13 +217,13 @@
             "params": {
               "_id": [
                 {
-                  "fullExpression": "@fields.community_invite_pending",
-                  "matchedExpression": "@fields.community_invite_pending",
+                  "fullExpression": "@fields.course_end_pending",
+                  "matchedExpression": "@fields.course_end_pending",
                   "type": "fields",
-                  "fieldName": "community_invite_pending"
+                  "fieldName": "course_end_pending"
                 }
               ],
-              "community_invite_seen_ts": [
+              "shown_ts": [
                 {
                   "fullExpression": "@calc(now())",
                   "matchedExpression": "@calc(now())",
@@ -233,37 +232,57 @@
                 }
               ]
             }
+          },
+          "2": {
+            "args": {
+              "0": [
+                {
+                  "fullExpression": "@global.course_end_pop_up_template",
+                  "matchedExpression": "@global.course_end_pop_up_template",
+                  "type": "global",
+                  "fieldName": "course_end_pop_up_template"
+                }
+              ]
+            },
+            "_raw": [
+              {
+                "fullExpression": "nav_enter | pop_up: @global.course_end_pop_up_template",
+                "matchedExpression": "@global.course_end_pop_up_template",
+                "type": "global",
+                "fieldName": "course_end_pop_up_template"
+              }
+            ]
           }
         },
         "condition": [
           {
-            "fullExpression": "!!@fields.community_invite_pending && !@local.notification_due && !@fields.home_hold && @global.ab_mode_comm_inv != \"off\"",
-            "matchedExpression": "!@fields.community_invite_pending",
-            "type": "fields",
-            "fieldName": "community_invite_pending"
+            "fullExpression": "!!@global.course_end_pop_up_template && !!@fields.course_end_pending && !@local.notification_due && !@fields.home_hold",
+            "matchedExpression": "!@global.course_end_pop_up_template",
+            "type": "global",
+            "fieldName": "course_end_pop_up_template"
           },
           {
-            "fullExpression": "!!@fields.community_invite_pending && !@local.notification_due && !@fields.home_hold && @global.ab_mode_comm_inv != \"off\"",
+            "fullExpression": "!!@global.course_end_pop_up_template && !!@fields.course_end_pending && !@local.notification_due && !@fields.home_hold",
+            "matchedExpression": "!@fields.course_end_pending",
+            "type": "fields",
+            "fieldName": "course_end_pending"
+          },
+          {
+            "fullExpression": "!!@global.course_end_pop_up_template && !!@fields.course_end_pending && !@local.notification_due && !@fields.home_hold",
             "matchedExpression": "!@local.notification_due",
             "type": "local",
             "fieldName": "notification_due"
           },
           {
-            "fullExpression": "!!@fields.community_invite_pending && !@local.notification_due && !@fields.home_hold && @global.ab_mode_comm_inv != \"off\"",
+            "fullExpression": "!!@global.course_end_pop_up_template && !!@fields.course_end_pending && !@local.notification_due && !@fields.home_hold",
             "matchedExpression": "!@fields.home_hold",
             "type": "fields",
             "fieldName": "home_hold"
-          },
-          {
-            "fullExpression": "!!@fields.community_invite_pending && !@local.notification_due && !@fields.home_hold && @global.ab_mode_comm_inv != \"off\"",
-            "matchedExpression": "@global.ab_mode_comm_inv",
-            "type": "global",
-            "fieldName": "ab_mode_comm_inv"
           }
         ]
       },
       "_dynamicDependencies": {
-        "@fields.community_invite_pending": [
+        "@fields.course_end_pending": [
           "action_list.0.args.1",
           "action_list.0._raw",
           "action_list.1._raw",
@@ -271,18 +290,22 @@
         ],
         "@calc(now())": [
           "action_list.1._raw",
-          "action_list.1.params.community_invite_seen_ts"
+          "action_list.1.params.shown_ts"
         ],
-        "!@fields.community_invite_pending": [
+        "@global.course_end_pop_up_template": [
+          "action_list.2.args.0",
+          "action_list.2._raw"
+        ],
+        "!@global.course_end_pop_up_template": [
+          "condition"
+        ],
+        "!@fields.course_end_pending": [
           "condition"
         ],
         "!@local.notification_due": [
           "condition"
         ],
         "!@fields.home_hold": [
-          "condition"
-        ],
-        "@global.ab_mode_comm_inv": [
           "condition"
         ]
       }

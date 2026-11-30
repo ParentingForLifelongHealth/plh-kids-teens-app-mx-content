@@ -38,15 +38,15 @@
     },
     {
       "name": "invite_new",
-      "value": "@calc(@local.course_not_comp_count == 0 && !@fields.community_invite_triggered_@gen.tag_course)"
+      "value": "@calc(@local.course_not_comp_count == 0 && !@fields.course_end_triggered_@gen.tag_course)"
     },
     {
       "name": "invite_pending",
-      "value": "@calc(@local.invite_new ? \"@gen.tag_course\" : (@fields.community_invite_pending ? @fields.community_invite_pending : false))"
+      "value": "@calc(@local.invite_new ? \"@gen.tag_course\" : (@fields.course_end_pending ? @fields.course_end_pending : false))"
     },
     {
       "name": "invite_triggered",
-      "value": "@calc(@local.invite_new || !!@fields.community_invite_triggered_@gen.tag_course)"
+      "value": "@calc(@local.invite_new || !!@fields.course_end_triggered_@gen.tag_course)"
     },
     {
       "name": "po_last_7d_ts",
@@ -154,7 +154,7 @@
       "type": "begin_template",
       "name": "module_start_at_id",
       "value": "module_start_at_id_get_unlock",
-      "action_list": "completed | set_data | _list_id: module_tasks, _id: @gen.id, unlocked_activity: TRUE;\ncompleted | set_field: latest_unlocked_activity: @local.picked_activity_id;\ncompleted | set_field: community_invite_pending: @local.invite_pending;\ncompleted | set_field: community_invite_triggered_@gen.tag_course: @local.invite_triggered;\ncompleted | set_field: home_hold: true;\ncompleted | nav_stack: close_top; \ncompleted | pop_up: unlock_play | variant: plh_completion;\nuncompleted | nav_stack: close_top;",
+      "action_list": "completed | set_data | _list_id: module_tasks, _id: @gen.id, unlocked_activity: TRUE;\ncompleted | set_field: latest_unlocked_activity: @local.picked_activity_id;\ncompleted | set_field: course_end_pending: @local.invite_pending;\ncompleted | set_field: course_end_triggered_@gen.tag_course: @local.invite_triggered;\ncompleted | set_field: home_hold: true;\ncompleted | nav_stack: close_top; \ncompleted | pop_up: unlock_play | variant: plh_completion;\nuncompleted | nav_stack: close_top;",
       "condition": "!@local.po_due && !@local.po_active && !@local.show_po"
     },
     {
@@ -180,7 +180,7 @@
       "type": "begin_template",
       "name": "module_start_at_id_checkin",
       "value": "module_start_at_id_get_unlock",
-      "action_list": "completed | set_data | _list_id: module_tasks, _id: @gen.id, unlocked_activity: TRUE;\ncompleted | set_field: latest_unlocked_activity: @local.picked_activity_id;\ncompleted | set_field: community_invite_pending: @local.invite_pending;\ncompleted | set_field: community_invite_triggered_@gen.tag_course: @local.invite_triggered;\ncompleted | set_field: prox_outcome_access: module;\ncompleted | set_data | _list_id: proximal_outcome_7d_pages, completed: false;\ncompleted | set_data | _list_id: proximal_outcome_14d_pages, completed: false;\ncompleted | set_field: po_setup_pending: @calc(!@local.po_active);\ncompleted | set_local: po_type: @local.po_due_type;\ncompleted | set_local: show_po: true;\ncompleted | set_local: po_active: true;\nuncompleted | nav_stack: close_top;",
+      "action_list": "completed | set_data | _list_id: module_tasks, _id: @gen.id, unlocked_activity: TRUE;\ncompleted | set_field: latest_unlocked_activity: @local.picked_activity_id;\ncompleted | set_field: course_end_pending: @local.invite_pending;\ncompleted | set_field: course_end_triggered_@gen.tag_course: @local.invite_triggered;\ncompleted | set_field: prox_outcome_access: module;\ncompleted | set_data | _list_id: proximal_outcome_7d_pages, completed: false;\ncompleted | set_data | _list_id: proximal_outcome_14d_pages, completed: false;\ncompleted | set_field: po_setup_pending: @calc(!@local.po_active);\ncompleted | set_local: po_type: @local.po_due_type;\ncompleted | set_local: show_po: true;\ncompleted | set_local: po_active: true;\nuncompleted | nav_stack: close_top;",
       "condition": "(@local.po_due || @local.po_active) && !@local.show_po",
       "comments": "when a check-in is due: same unlock data, then hands over to the check-in instead of closing."
     },

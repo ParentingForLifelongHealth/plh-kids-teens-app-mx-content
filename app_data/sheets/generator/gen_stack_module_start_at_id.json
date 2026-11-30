@@ -62,15 +62,15 @@
     },
     {
       "name": "invite_new",
-      "value": "@calc(@local.course_not_comp_count == 0 && !@fields.community_invite_triggered_@gen.tag_course)"
+      "value": "@calc(@local.course_not_comp_count == 0 && !@fields.course_end_triggered_@gen.tag_course)"
     },
     {
       "name": "invite_pending",
-      "value": "@calc(@local.invite_new ? \"@gen.tag_course\" : (@fields.community_invite_pending ? @fields.community_invite_pending : false))"
+      "value": "@calc(@local.invite_new ? \"@gen.tag_course\" : (@fields.course_end_pending ? @fields.course_end_pending : false))"
     },
     {
       "name": "invite_triggered",
-      "value": "@calc(@local.invite_new || !!@fields.community_invite_triggered_@gen.tag_course)"
+      "value": "@calc(@local.invite_new || !!@fields.course_end_triggered_@gen.tag_course)"
     },
     {
       "name": "po_last_7d_ts",
@@ -208,19 +208,19 @@
           "trigger": "completed",
           "action_id": "set_field",
           "args": [
-            "community_invite_pending",
+            "course_end_pending",
             "@local.invite_pending"
           ],
-          "_raw": "completed | set_field: community_invite_pending: @local.invite_pending"
+          "_raw": "completed | set_field: course_end_pending: @local.invite_pending"
         },
         {
           "trigger": "completed",
           "action_id": "set_field",
           "args": [
-            "community_invite_triggered_@gen.tag_course",
+            "course_end_triggered_@gen.tag_course",
             "@local.invite_triggered"
           ],
-          "_raw": "completed | set_field: community_invite_triggered_@gen.tag_course: @local.invite_triggered"
+          "_raw": "completed | set_field: course_end_triggered_@gen.tag_course: @local.invite_triggered"
         },
         {
           "trigger": "completed",
@@ -308,19 +308,19 @@
           "trigger": "completed",
           "action_id": "set_field",
           "args": [
-            "community_invite_pending",
+            "course_end_pending",
             "@local.invite_pending"
           ],
-          "_raw": "completed | set_field: community_invite_pending: @local.invite_pending"
+          "_raw": "completed | set_field: course_end_pending: @local.invite_pending"
         },
         {
           "trigger": "completed",
           "action_id": "set_field",
           "args": [
-            "community_invite_triggered_@gen.tag_course",
+            "course_end_triggered_@gen.tag_course",
             "@local.invite_triggered"
           ],
-          "_raw": "completed | set_field: community_invite_triggered_@gen.tag_course: @local.invite_triggered"
+          "_raw": "completed | set_field: course_end_triggered_@gen.tag_course: @local.invite_triggered"
         },
         {
           "trigger": "completed",

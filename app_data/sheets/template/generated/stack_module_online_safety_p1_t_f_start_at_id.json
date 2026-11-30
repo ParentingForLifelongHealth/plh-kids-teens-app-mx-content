@@ -390,7 +390,7 @@
     },
     {
       "name": "invite_new",
-      "value": "@calc(@local.course_not_comp_count == 0 && !@fields.community_invite_triggered_safety_t)",
+      "value": "@calc(@local.course_not_comp_count == 0 && !@fields.course_end_triggered_safety_t)",
       "_translations": {
         "value": {}
       },
@@ -399,22 +399,22 @@
       "_dynamicFields": {
         "value": [
           {
-            "fullExpression": "@calc(@local.course_not_comp_count == 0 && !@fields.community_invite_triggered_safety_t)",
+            "fullExpression": "@calc(@local.course_not_comp_count == 0 && !@fields.course_end_triggered_safety_t)",
             "matchedExpression": "@local.course_not_comp_count",
             "type": "local",
             "fieldName": "course_not_comp_count"
           },
           {
-            "fullExpression": "@calc(@local.course_not_comp_count == 0 && !@fields.community_invite_triggered_safety_t)",
-            "matchedExpression": "!@fields.community_invite_triggered_safety_t",
+            "fullExpression": "@calc(@local.course_not_comp_count == 0 && !@fields.course_end_triggered_safety_t)",
+            "matchedExpression": "!@fields.course_end_triggered_safety_t",
             "type": "fields",
-            "fieldName": "community_invite_triggered_safety_t"
+            "fieldName": "course_end_triggered_safety_t"
           },
           {
-            "fullExpression": "@calc(@local.course_not_comp_count == 0 && !@fields.community_invite_triggered_safety_t)",
-            "matchedExpression": "@calc(@local.course_not_comp_count == 0 && !@fields.community_invite_triggered_safety_t)",
+            "fullExpression": "@calc(@local.course_not_comp_count == 0 && !@fields.course_end_triggered_safety_t)",
+            "matchedExpression": "@calc(@local.course_not_comp_count == 0 && !@fields.course_end_triggered_safety_t)",
             "type": "calc",
-            "fieldName": "@local.course_not_comp_count == 0 && !@fields.community_invite_triggered_safety_t"
+            "fieldName": "@local.course_not_comp_count == 0 && !@fields.course_end_triggered_safety_t"
           }
         ]
       },
@@ -422,17 +422,17 @@
         "@local.course_not_comp_count": [
           "value"
         ],
-        "!@fields.community_invite_triggered_safety_t": [
+        "!@fields.course_end_triggered_safety_t": [
           "value"
         ],
-        "@calc(@local.course_not_comp_count == 0 && !@fields.community_invite_triggered_safety_t)": [
+        "@calc(@local.course_not_comp_count == 0 && !@fields.course_end_triggered_safety_t)": [
           "value"
         ]
       }
     },
     {
       "name": "invite_pending",
-      "value": "@calc(@local.invite_new ? \"safety_t\" : (@fields.community_invite_pending ? @fields.community_invite_pending : false))",
+      "value": "@calc(@local.invite_new ? \"safety_t\" : (@fields.course_end_pending ? @fields.course_end_pending : false))",
       "_translations": {
         "value": {}
       },
@@ -441,28 +441,28 @@
       "_dynamicFields": {
         "value": [
           {
-            "fullExpression": "@calc(@local.invite_new ? \"safety_t\" : (@fields.community_invite_pending ? @fields.community_invite_pending : false))",
+            "fullExpression": "@calc(@local.invite_new ? \"safety_t\" : (@fields.course_end_pending ? @fields.course_end_pending : false))",
             "matchedExpression": "@local.invite_new",
             "type": "local",
             "fieldName": "invite_new"
           },
           {
-            "fullExpression": "@calc(@local.invite_new ? \"safety_t\" : (@fields.community_invite_pending ? @fields.community_invite_pending : false))",
-            "matchedExpression": "@fields.community_invite_pending",
+            "fullExpression": "@calc(@local.invite_new ? \"safety_t\" : (@fields.course_end_pending ? @fields.course_end_pending : false))",
+            "matchedExpression": "@fields.course_end_pending",
             "type": "fields",
-            "fieldName": "community_invite_pending"
+            "fieldName": "course_end_pending"
           },
           {
-            "fullExpression": "@calc(@local.invite_new ? \"safety_t\" : (@fields.community_invite_pending ? @fields.community_invite_pending : false))",
-            "matchedExpression": "@fields.community_invite_pending",
+            "fullExpression": "@calc(@local.invite_new ? \"safety_t\" : (@fields.course_end_pending ? @fields.course_end_pending : false))",
+            "matchedExpression": "@fields.course_end_pending",
             "type": "fields",
-            "fieldName": "community_invite_pending"
+            "fieldName": "course_end_pending"
           },
           {
-            "fullExpression": "@calc(@local.invite_new ? \"safety_t\" : (@fields.community_invite_pending ? @fields.community_invite_pending : false))",
-            "matchedExpression": "@calc(@local.invite_new ? \"safety_t\" : (@fields.community_invite_pending ? @fields.community_invite_pending : false))",
+            "fullExpression": "@calc(@local.invite_new ? \"safety_t\" : (@fields.course_end_pending ? @fields.course_end_pending : false))",
+            "matchedExpression": "@calc(@local.invite_new ? \"safety_t\" : (@fields.course_end_pending ? @fields.course_end_pending : false))",
             "type": "calc",
-            "fieldName": "@local.invite_new ? \"safety_t\" : (@fields.community_invite_pending ? @fields.community_invite_pending : false)"
+            "fieldName": "@local.invite_new ? \"safety_t\" : (@fields.course_end_pending ? @fields.course_end_pending : false)"
           }
         ]
       },
@@ -470,18 +470,18 @@
         "@local.invite_new": [
           "value"
         ],
-        "@fields.community_invite_pending": [
+        "@fields.course_end_pending": [
           "value",
           "value"
         ],
-        "@calc(@local.invite_new ? \"safety_t\" : (@fields.community_invite_pending ? @fields.community_invite_pending : false))": [
+        "@calc(@local.invite_new ? \"safety_t\" : (@fields.course_end_pending ? @fields.course_end_pending : false))": [
           "value"
         ]
       }
     },
     {
       "name": "invite_triggered",
-      "value": "@calc(@local.invite_new || !!@fields.community_invite_triggered_safety_t)",
+      "value": "@calc(@local.invite_new || !!@fields.course_end_triggered_safety_t)",
       "_translations": {
         "value": {}
       },
@@ -490,22 +490,22 @@
       "_dynamicFields": {
         "value": [
           {
-            "fullExpression": "@calc(@local.invite_new || !!@fields.community_invite_triggered_safety_t)",
+            "fullExpression": "@calc(@local.invite_new || !!@fields.course_end_triggered_safety_t)",
             "matchedExpression": "@local.invite_new",
             "type": "local",
             "fieldName": "invite_new"
           },
           {
-            "fullExpression": "@calc(@local.invite_new || !!@fields.community_invite_triggered_safety_t)",
-            "matchedExpression": "!@fields.community_invite_triggered_safety_t",
+            "fullExpression": "@calc(@local.invite_new || !!@fields.course_end_triggered_safety_t)",
+            "matchedExpression": "!@fields.course_end_triggered_safety_t",
             "type": "fields",
-            "fieldName": "community_invite_triggered_safety_t"
+            "fieldName": "course_end_triggered_safety_t"
           },
           {
-            "fullExpression": "@calc(@local.invite_new || !!@fields.community_invite_triggered_safety_t)",
-            "matchedExpression": "@calc(@local.invite_new || !!@fields.community_invite_triggered_safety_t)",
+            "fullExpression": "@calc(@local.invite_new || !!@fields.course_end_triggered_safety_t)",
+            "matchedExpression": "@calc(@local.invite_new || !!@fields.course_end_triggered_safety_t)",
             "type": "calc",
-            "fieldName": "@local.invite_new || !!@fields.community_invite_triggered_safety_t"
+            "fieldName": "@local.invite_new || !!@fields.course_end_triggered_safety_t"
           }
         ]
       },
@@ -513,10 +513,10 @@
         "@local.invite_new": [
           "value"
         ],
-        "!@fields.community_invite_triggered_safety_t": [
+        "!@fields.course_end_triggered_safety_t": [
           "value"
         ],
-        "@calc(@local.invite_new || !!@fields.community_invite_triggered_safety_t)": [
+        "@calc(@local.invite_new || !!@fields.course_end_triggered_safety_t)": [
           "value"
         ]
       }
@@ -1281,19 +1281,19 @@
           "trigger": "completed",
           "action_id": "set_field",
           "args": [
-            "community_invite_pending",
+            "course_end_pending",
             "@local.invite_pending"
           ],
-          "_raw": "completed | set_field: community_invite_pending: @local.invite_pending"
+          "_raw": "completed | set_field: course_end_pending: @local.invite_pending"
         },
         {
           "trigger": "completed",
           "action_id": "set_field",
           "args": [
-            "community_invite_triggered_safety_t",
+            "course_end_triggered_safety_t",
             "@local.invite_triggered"
           ],
-          "_raw": "completed | set_field: community_invite_triggered_@gen.tag_course: @local.invite_triggered"
+          "_raw": "completed | set_field: course_end_triggered_@gen.tag_course: @local.invite_triggered"
         },
         {
           "trigger": "completed",
@@ -1446,7 +1446,7 @@
             },
             "_raw": [
               {
-                "fullExpression": "completed | set_field: community_invite_pending: @local.invite_pending",
+                "fullExpression": "completed | set_field: course_end_pending: @local.invite_pending",
                 "matchedExpression": "@local.invite_pending",
                 "type": "local",
                 "fieldName": "invite_pending"
@@ -1466,13 +1466,13 @@
             },
             "_raw": [
               {
-                "fullExpression": "completed | set_field: community_invite_triggered_@gen.tag_course: @local.invite_triggered",
+                "fullExpression": "completed | set_field: course_end_triggered_@gen.tag_course: @local.invite_triggered",
                 "matchedExpression": "@gen.tag_course",
                 "type": "gen",
                 "fieldName": "tag_course"
               },
               {
-                "fullExpression": "completed | set_field: community_invite_triggered_@gen.tag_course: @local.invite_triggered",
+                "fullExpression": "completed | set_field: course_end_triggered_@gen.tag_course: @local.invite_triggered",
                 "matchedExpression": "@local.invite_triggered",
                 "type": "local",
                 "fieldName": "invite_triggered"
@@ -1557,19 +1557,19 @@
           "trigger": "completed",
           "action_id": "set_field",
           "args": [
-            "community_invite_pending",
+            "course_end_pending",
             "@local.invite_pending"
           ],
-          "_raw": "completed | set_field: community_invite_pending: @local.invite_pending"
+          "_raw": "completed | set_field: course_end_pending: @local.invite_pending"
         },
         {
           "trigger": "completed",
           "action_id": "set_field",
           "args": [
-            "community_invite_triggered_safety_t",
+            "course_end_triggered_safety_t",
             "@local.invite_triggered"
           ],
-          "_raw": "completed | set_field: community_invite_triggered_@gen.tag_course: @local.invite_triggered"
+          "_raw": "completed | set_field: course_end_triggered_@gen.tag_course: @local.invite_triggered"
         },
         {
           "trigger": "completed",
@@ -1979,7 +1979,7 @@
             },
             "_raw": [
               {
-                "fullExpression": "completed | set_field: community_invite_pending: @local.invite_pending",
+                "fullExpression": "completed | set_field: course_end_pending: @local.invite_pending",
                 "matchedExpression": "@local.invite_pending",
                 "type": "local",
                 "fieldName": "invite_pending"
@@ -1999,13 +1999,13 @@
             },
             "_raw": [
               {
-                "fullExpression": "completed | set_field: community_invite_triggered_@gen.tag_course: @local.invite_triggered",
+                "fullExpression": "completed | set_field: course_end_triggered_@gen.tag_course: @local.invite_triggered",
                 "matchedExpression": "@gen.tag_course",
                 "type": "gen",
                 "fieldName": "tag_course"
               },
               {
-                "fullExpression": "completed | set_field: community_invite_triggered_@gen.tag_course: @local.invite_triggered",
+                "fullExpression": "completed | set_field: course_end_triggered_@gen.tag_course: @local.invite_triggered",
                 "matchedExpression": "@local.invite_triggered",
                 "type": "local",
                 "fieldName": "invite_triggered"

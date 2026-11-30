@@ -9,7 +9,7 @@
     },
     {
       "type": "update_action_list",
-      "name": "notification_permission_open",
+      "name": "notification_permission_pop_up",
       "action_list": "nav_enter | pop_up: notification_permission; \nnav_enter | set_field: notification_permission_shown: true",
       "condition": "@local.notification_due && !@fields.home_hold"
     },
@@ -21,9 +21,9 @@
     },
     {
       "type": "update_action_list",
-      "name": "community_invite_open",
-      "action_list": "nav_enter | set_field: community_invite_current: @fields.community_invite_pending;\nnav_enter | set_data | _list_id: courses, _id: @fields.community_invite_pending, community_invite_seen: true, community_invite_seen_ts: @calc(now());\nnav_enter | pop_up: community_invite;\nnav_enter | set_field: community_invite_pending: false;",
-      "condition": "!!@fields.community_invite_pending && !@local.notification_due && !@fields.home_hold && @global.ab_mode_comm_inv != \"off\""
+      "name": "course_end_pop_up",
+      "action_list": "nav_enter | set_field: course_end_current: @fields.course_end_pending;\nnav_enter | set_data | _list_id: course_end_pop_up_tracking, _id: @fields.course_end_pending, shown_ts: @calc(now());\nnav_enter | pop_up: @global.course_end_pop_up_template;\nnav_enter | set_field: course_end_pending: false;",
+      "condition": "!!@global.course_end_pop_up_template && !!@fields.course_end_pending && !@local.notification_due && !@fields.home_hold"
     },
     {
       "name": "home_screen_logo",

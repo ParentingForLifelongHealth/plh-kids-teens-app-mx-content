@@ -1,0 +1,13 @@
+{
+  "flow_type": "data_pipe",
+  "flow_name": "course_end_pop_up_tracking_pipe",
+  "status": "released",
+  "rows": [
+    {
+      "operation": "map",
+      "args_list": "id: @row.id;\nshown_ts: \"\";\nclicked_ts: \"\";\nlater_ts: \"\";",
+      "input_source": "courses",
+      "output_target": "course_end_pop_up_tracking"
+    }
+  ]
+}
