@@ -16,7 +16,8 @@ config.google_drive.sheets_folders = [
   { id: "1d6iNDocEsALEZ9Z30Xg2FQ-98-1NJCVC", name: "test_po_refl"},
   { id: "1STwjbOFHLUPN0xC93w5CjT1XMzE1BvJn", name: "ab_test_community_invite"},
   { id: "1brg6jkdX06BsjaC9rz59gec5Pq8SONW5", name: "modules_mx" },
-  { id: "1hgONPg9pMhIBgJjZVbX-n3USz-7dRKOf", name: "kids_teens_mx" }  
+  { id: "1hgONPg9pMhIBgJjZVbX-n3USz-7dRKOf", name: "kids_teens_mx" },
+  { id: "1qTzhJK1LDBz1DG66ed8uA8fc3FPMod4o", name: "test_onboarding_loading" },   // TEST ONLY – do not merge  
 ];
 
 config.google_drive.assets_folders = [
@@ -29,26 +30,25 @@ config.canto = {
   url: "https://parentingforlifelonghealth.canto.com",
   sourceFolders: [
     {
-      id: "VSU1U", name: "Mexico Canto Assets" /*,
+      id: "VSU1U", name: "Mexico Canto Assets",
       remote_assets: [
         {
-          name: "assets_facilitator_female",
+          name: "assets_child",
           condition: {
             type: "custom_field",
-            field: "Facilitator Gender",
-            value: "F",
+            field: "Child Age Category",
+            value: "Child",
           },
         },
         {
-          name: "assets_facilitator_male",
+          name: "assets_teen",
           condition: {
             type: "custom_field",
-            field: "Facilitator Gender",
-            value: "M",
+            field: "Child Age Category",
+            value: "Teen",
           },
         }
       ],
-      */
     }
   ],
   languageMappings: {
