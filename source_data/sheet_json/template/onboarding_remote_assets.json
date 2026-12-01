@@ -197,7 +197,7 @@
       "type": "image",
       "name": "error_profile_image",
       "value": "@global.onboarding_no_connection_image",
-      "condition": "!!@global.onboarding_error_image",
+      "condition": "!!@global.onboarding_no_connection_image",
       "style_list": "width: 48px;\nheight: 48px;"
     },
     {

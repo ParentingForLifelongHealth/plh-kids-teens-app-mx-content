@@ -9,29 +9,33 @@
       "exclude_from_translation": true
     },
     {
+      "name": "problem_id",
+      "value": "error"
+    },
+    {
       "name": "image",
-      "value": "@global.onboarding_error_image",
+      "value": "@data.download_problems_data[@local.problem_id]?.image",
       "exclude_from_translation": true
     },
     {
       "name": "title",
-      "value": "@global.onboarding_error_title"
+      "value": "@data.download_problems_data[@local.problem_id]?.title"
     },
     {
       "name": "text",
-      "value": "@global.onboarding_error_text"
+      "value": "@data.download_problems_data[@local.problem_id]?.text"
     },
     {
       "name": "help_title",
-      "value": "@global.onboarding_error_troubleshoot_title"
+      "value": "@data.download_problems_data[@local.problem_id]?.help_title"
     },
     {
       "name": "help",
-      "value": "@global.onboarding_error_troubleshoot"
+      "value": "@data.download_problems_data[@local.problem_id]?.help"
     },
     {
       "name": "button_text",
-      "value": "@global.onboarding_error_button_text"
+      "value": "@data.download_problems_data[@local.problem_id]?.button_text"
     },
     {
       "type": "begin_display_group",

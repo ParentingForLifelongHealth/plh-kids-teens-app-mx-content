@@ -29,8 +29,17 @@
       }
     },
     {
+      "name": "problem_id",
+      "value": "error",
+      "_translations": {
+        "value": {}
+      },
+      "type": "set_variable",
+      "_nested_name": "problem_id"
+    },
+    {
       "name": "image",
-      "value": "@global.onboarding_error_image",
+      "value": "@data.download_problems_data[@local.problem_id]?.image",
       "_translations": {
         "value": {}
       },
@@ -40,22 +49,31 @@
       "_dynamicFields": {
         "value": [
           {
-            "fullExpression": "@global.onboarding_error_image",
-            "matchedExpression": "@global.onboarding_error_image",
-            "type": "global",
-            "fieldName": "onboarding_error_image"
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.image",
+            "matchedExpression": "@data.download_problems_data",
+            "type": "data",
+            "fieldName": "download_problems_data"
+          },
+          {
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.image",
+            "matchedExpression": "@local.problem_id",
+            "type": "local",
+            "fieldName": "problem_id"
           }
         ]
       },
       "_dynamicDependencies": {
-        "@global.onboarding_error_image": [
+        "@data.download_problems_data": [
+          "value"
+        ],
+        "@local.problem_id": [
           "value"
         ]
       }
     },
     {
       "name": "title",
-      "value": "@global.onboarding_error_title",
+      "value": "@data.download_problems_data[@local.problem_id]?.title",
       "_translations": {
         "value": {}
       },
@@ -64,22 +82,31 @@
       "_dynamicFields": {
         "value": [
           {
-            "fullExpression": "@global.onboarding_error_title",
-            "matchedExpression": "@global.onboarding_error_title",
-            "type": "global",
-            "fieldName": "onboarding_error_title"
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.title",
+            "matchedExpression": "@data.download_problems_data",
+            "type": "data",
+            "fieldName": "download_problems_data"
+          },
+          {
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.title",
+            "matchedExpression": "@local.problem_id",
+            "type": "local",
+            "fieldName": "problem_id"
           }
         ]
       },
       "_dynamicDependencies": {
-        "@global.onboarding_error_title": [
+        "@data.download_problems_data": [
+          "value"
+        ],
+        "@local.problem_id": [
           "value"
         ]
       }
     },
     {
       "name": "text",
-      "value": "@global.onboarding_error_text",
+      "value": "@data.download_problems_data[@local.problem_id]?.text",
       "_translations": {
         "value": {}
       },
@@ -88,22 +115,31 @@
       "_dynamicFields": {
         "value": [
           {
-            "fullExpression": "@global.onboarding_error_text",
-            "matchedExpression": "@global.onboarding_error_text",
-            "type": "global",
-            "fieldName": "onboarding_error_text"
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.text",
+            "matchedExpression": "@data.download_problems_data",
+            "type": "data",
+            "fieldName": "download_problems_data"
+          },
+          {
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.text",
+            "matchedExpression": "@local.problem_id",
+            "type": "local",
+            "fieldName": "problem_id"
           }
         ]
       },
       "_dynamicDependencies": {
-        "@global.onboarding_error_text": [
+        "@data.download_problems_data": [
+          "value"
+        ],
+        "@local.problem_id": [
           "value"
         ]
       }
     },
     {
       "name": "help_title",
-      "value": "@global.onboarding_error_troubleshoot_title",
+      "value": "@data.download_problems_data[@local.problem_id]?.help_title",
       "_translations": {
         "value": {}
       },
@@ -112,22 +148,31 @@
       "_dynamicFields": {
         "value": [
           {
-            "fullExpression": "@global.onboarding_error_troubleshoot_title",
-            "matchedExpression": "@global.onboarding_error_troubleshoot_title",
-            "type": "global",
-            "fieldName": "onboarding_error_troubleshoot_title"
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.help_title",
+            "matchedExpression": "@data.download_problems_data",
+            "type": "data",
+            "fieldName": "download_problems_data"
+          },
+          {
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.help_title",
+            "matchedExpression": "@local.problem_id",
+            "type": "local",
+            "fieldName": "problem_id"
           }
         ]
       },
       "_dynamicDependencies": {
-        "@global.onboarding_error_troubleshoot_title": [
+        "@data.download_problems_data": [
+          "value"
+        ],
+        "@local.problem_id": [
           "value"
         ]
       }
     },
     {
       "name": "help",
-      "value": "@global.onboarding_error_troubleshoot",
+      "value": "@data.download_problems_data[@local.problem_id]?.help",
       "_translations": {
         "value": {}
       },
@@ -136,22 +181,31 @@
       "_dynamicFields": {
         "value": [
           {
-            "fullExpression": "@global.onboarding_error_troubleshoot",
-            "matchedExpression": "@global.onboarding_error_troubleshoot",
-            "type": "global",
-            "fieldName": "onboarding_error_troubleshoot"
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.help",
+            "matchedExpression": "@data.download_problems_data",
+            "type": "data",
+            "fieldName": "download_problems_data"
+          },
+          {
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.help",
+            "matchedExpression": "@local.problem_id",
+            "type": "local",
+            "fieldName": "problem_id"
           }
         ]
       },
       "_dynamicDependencies": {
-        "@global.onboarding_error_troubleshoot": [
+        "@data.download_problems_data": [
+          "value"
+        ],
+        "@local.problem_id": [
           "value"
         ]
       }
     },
     {
       "name": "button_text",
-      "value": "@global.onboarding_error_button_text",
+      "value": "@data.download_problems_data[@local.problem_id]?.button_text",
       "_translations": {
         "value": {}
       },
@@ -160,15 +214,24 @@
       "_dynamicFields": {
         "value": [
           {
-            "fullExpression": "@global.onboarding_error_button_text",
-            "matchedExpression": "@global.onboarding_error_button_text",
-            "type": "global",
-            "fieldName": "onboarding_error_button_text"
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.button_text",
+            "matchedExpression": "@data.download_problems_data",
+            "type": "data",
+            "fieldName": "download_problems_data"
+          },
+          {
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.button_text",
+            "matchedExpression": "@local.problem_id",
+            "type": "local",
+            "fieldName": "problem_id"
           }
         ]
       },
       "_dynamicDependencies": {
-        "@global.onboarding_error_button_text": [
+        "@data.download_problems_data": [
+          "value"
+        ],
+        "@local.problem_id": [
           "value"
         ]
       }

@@ -124,45 +124,13 @@
     },
     {
       "type": "begin_template",
-      "name": "problem_error",
+      "name": "download_problem",
       "value": "onboarding_download_problem",
-      "condition": "@local.bars_done  && !@local.download_ready && (@local.download_status == \"error\" || @local.download_status == \"cancelled\")",
-      "comments": "Download failed or was cancelled: uses the template's default (error) texts"
+      "condition": "@local.bars_done && !@local.download_ready && !!@data.download_problems_data[@local.download_status]"
     },
     {
-      "type": "end_template"
-    },
-    {
-      "type": "begin_template",
-      "name": "problem_no_connection",
-      "value": "onboarding_download_problem",
-      "condition": "@local.bars_done  && !@local.download_ready && @local.download_status == \"waiting_for_connection\"",
-      "comments": "Offline: same template, no-connection texts"
-    },
-    {
-      "name": "image",
-      "value": "@global.onboarding_no_connection_image",
-      "exclude_from_translation": true
-    },
-    {
-      "name": "title",
-      "value": "@global.onboarding_no_connection_title"
-    },
-    {
-      "name": "text",
-      "value": "@global.onboarding_no_connection_text"
-    },
-    {
-      "name": "help_title",
-      "value": "@global.onboarding_no_connection_troubleshoot_title"
-    },
-    {
-      "name": "help",
-      "value": "@global.onboarding_no_connection_troubleshoot"
-    },
-    {
-      "name": "button_text",
-      "value": "@global.onboarding_no_connection_button_text"
+      "name": "problem_id",
+      "value": "@local.download_status"
     },
     {
       "type": "end_template"

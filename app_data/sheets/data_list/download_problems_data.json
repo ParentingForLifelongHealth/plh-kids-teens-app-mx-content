@@ -1,0 +1,144 @@
+{
+  "flow_type": "data_list",
+  "flow_name": "download_problems_data",
+  "status": "released",
+  "rows": [
+    {
+      "id": "error",
+      "image": "images/icons/bug.svg",
+      "title": "Ups",
+      "_translations": {
+        "title": {},
+        "text": {},
+        "help_title": {},
+        "help": {},
+        "button_text": {}
+      },
+      "_translatedFields": {
+        "title": {
+          "eng": "Ups"
+        },
+        "text": {
+          "eng": "Algo salió mal."
+        },
+        "help_title": {
+          "eng": "QUÉ HACER:"
+        },
+        "help": {
+          "eng": "Asegúrate de tener conexión a internet y luego intenta de nuevo."
+        },
+        "button_text": {
+          "eng": "Intenta de nuevo"
+        }
+      },
+      "text": "Algo salió mal.",
+      "help_title": "QUÉ HACER:",
+      "help": "Asegúrate de tener conexión a internet y luego intenta de nuevo.",
+      "button_text": "Intenta de nuevo"
+    },
+    {
+      "id": "cancelled",
+      "image": "images/icons/bug.svg",
+      "title": "Ups",
+      "_translations": {
+        "title": {},
+        "text": {},
+        "help_title": {},
+        "help": {},
+        "button_text": {}
+      },
+      "_translatedFields": {
+        "title": {
+          "eng": "Ups"
+        },
+        "text": {
+          "eng": "Algo salió mal."
+        },
+        "help_title": {
+          "eng": "QUÉ HACER:"
+        },
+        "help": {
+          "eng": "Asegúrate de tener conexión a internet y luego intenta de nuevo."
+        },
+        "button_text": {
+          "eng": "Intenta de nuevo"
+        }
+      },
+      "text": "Algo salió mal.",
+      "help_title": "QUÉ HACER:",
+      "help": "Asegúrate de tener conexión a internet y luego intenta de nuevo.",
+      "button_text": "Intenta de nuevo"
+    },
+    {
+      "id": "waiting_for_connection",
+      "image": "images/icons/bug.svg",
+      "title": "Ups",
+      "_translations": {
+        "title": {},
+        "text": {},
+        "help_title": {},
+        "help": {},
+        "button_text": {}
+      },
+      "_translatedFields": {
+        "title": {
+          "eng": "Ups"
+        },
+        "text": {
+          "eng": "Algo salió mal."
+        },
+        "help_title": {
+          "eng": "QUÉ HACER:"
+        },
+        "help": {
+          "eng": "📱 Abre Ajustes en tu teléfono\n\n📶 Activa el Wi-Fi o los datos móviles\n\n↩️ Vuelve y toca el botón de abajo"
+        },
+        "button_text": {
+          "eng": "Intenta de nuevo"
+        }
+      },
+      "text": "Algo salió mal.",
+      "help_title": "QUÉ HACER:",
+      "help": "📱 Abre Ajustes en tu teléfono\n\n📶 Activa el Wi-Fi o los datos móviles\n\n↩️ Vuelve y toca el botón de abajo",
+      "button_text": "Intenta de nuevo"
+    },
+    {
+      "id": "insufficient_storage",
+      "image": "images/icons/bug.svg",
+      "title": "Tu teléfono está lleno",
+      "_translations": {
+        "title": {},
+        "text": {},
+        "help_title": {},
+        "help": {},
+        "button_text": {}
+      },
+      "_translatedFields": {
+        "title": {
+          "eng": "Tu teléfono está lleno"
+        },
+        "text": {
+          "eng": "Tu teléfono no tiene espacio para cargar tu plan.\n\nLiberemos un poco de espacio juntos."
+        },
+        "help_title": {
+          "eng": "QUÉ HACER:"
+        },
+        "help": {
+          "eng": "🗑️ Borra algunas fotos o videos\n\n↩️ Vuelve y toca el botón de abajo"
+        },
+        "button_text": {
+          "eng": "Intenta de nuevo"
+        }
+      },
+      "text": "Tu teléfono no tiene espacio para cargar tu plan.\n\nLiberemos un poco de espacio juntos.",
+      "help_title": "QUÉ HACER:",
+      "help": "🗑️ Borra algunas fotos o videos\n\n↩️ Vuelve y toca el botón de abajo",
+      "button_text": "Intenta de nuevo"
+    }
+  ],
+  "_source": {
+    "name": "test_onboarding_loading",
+    "path": "onboarding loading.xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/13se24lDZZBBuKvkQekbUwrFPn_81UV9uJ-iff_es2dE"
+  }
+}

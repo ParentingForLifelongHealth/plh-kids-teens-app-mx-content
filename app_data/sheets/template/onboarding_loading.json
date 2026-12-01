@@ -732,221 +732,58 @@
     },
     {
       "type": "template",
-      "name": "problem_error",
+      "name": "download_problem",
       "value": "onboarding_download_problem",
-      "condition": "@local.bars_done  && !@local.download_ready && (@local.download_status == \"error\" || @local.download_status == \"cancelled\")",
-      "rows": [],
-      "_nested_name": "problem_error",
-      "_dynamicFields": {
-        "condition": [
-          {
-            "fullExpression": "@local.bars_done  && !@local.download_ready && (@local.download_status == \"error\" || @local.download_status == \"cancelled\")",
-            "matchedExpression": "@local.bars_done",
-            "type": "local",
-            "fieldName": "bars_done"
-          },
-          {
-            "fullExpression": "@local.bars_done  && !@local.download_ready && (@local.download_status == \"error\" || @local.download_status == \"cancelled\")",
-            "matchedExpression": "!@local.download_ready",
-            "type": "local",
-            "fieldName": "download_ready"
-          },
-          {
-            "fullExpression": "@local.bars_done  && !@local.download_ready && (@local.download_status == \"error\" || @local.download_status == \"cancelled\")",
-            "matchedExpression": "@local.download_status",
-            "type": "local",
-            "fieldName": "download_status"
-          },
-          {
-            "fullExpression": "@local.bars_done  && !@local.download_ready && (@local.download_status == \"error\" || @local.download_status == \"cancelled\")",
-            "matchedExpression": "@local.download_status",
-            "type": "local",
-            "fieldName": "download_status"
-          }
-        ]
-      },
-      "_dynamicDependencies": {
-        "@local.bars_done": [
-          "condition"
-        ],
-        "!@local.download_ready": [
-          "condition"
-        ],
-        "@local.download_status": [
-          "condition",
-          "condition"
-        ]
-      }
-    },
-    {
-      "type": "template",
-      "name": "problem_no_connection",
-      "value": "onboarding_download_problem",
-      "condition": "@local.bars_done  && !@local.download_ready && @local.download_status == \"waiting_for_connection\"",
+      "condition": "@local.bars_done && !@local.download_ready && !!@data.download_problems_data[@local.download_status]",
       "rows": [
         {
-          "name": "image",
-          "value": "@global.onboarding_no_connection_image",
-          "_translations": {
-            "value": {}
-          },
-          "exclude_from_translation": true,
-          "type": "set_variable",
-          "_nested_name": "problem_no_connection.image",
-          "_dynamicFields": {
-            "value": [
-              {
-                "fullExpression": "@global.onboarding_no_connection_image",
-                "matchedExpression": "@global.onboarding_no_connection_image",
-                "type": "global",
-                "fieldName": "onboarding_no_connection_image"
-              }
-            ]
-          },
-          "_dynamicDependencies": {
-            "@global.onboarding_no_connection_image": [
-              "value"
-            ]
-          }
-        },
-        {
-          "name": "title",
-          "value": "@global.onboarding_no_connection_title",
+          "name": "problem_id",
+          "value": "@local.download_status",
           "_translations": {
             "value": {}
           },
           "type": "set_variable",
-          "_nested_name": "problem_no_connection.title",
+          "_nested_name": "download_problem.problem_id",
           "_dynamicFields": {
             "value": [
               {
-                "fullExpression": "@global.onboarding_no_connection_title",
-                "matchedExpression": "@global.onboarding_no_connection_title",
-                "type": "global",
-                "fieldName": "onboarding_no_connection_title"
+                "fullExpression": "@local.download_status",
+                "matchedExpression": "@local.download_status",
+                "type": "local",
+                "fieldName": "download_status"
               }
             ]
           },
           "_dynamicDependencies": {
-            "@global.onboarding_no_connection_title": [
-              "value"
-            ]
-          }
-        },
-        {
-          "name": "text",
-          "value": "@global.onboarding_no_connection_text",
-          "_translations": {
-            "value": {}
-          },
-          "type": "set_variable",
-          "_nested_name": "problem_no_connection.text",
-          "_dynamicFields": {
-            "value": [
-              {
-                "fullExpression": "@global.onboarding_no_connection_text",
-                "matchedExpression": "@global.onboarding_no_connection_text",
-                "type": "global",
-                "fieldName": "onboarding_no_connection_text"
-              }
-            ]
-          },
-          "_dynamicDependencies": {
-            "@global.onboarding_no_connection_text": [
-              "value"
-            ]
-          }
-        },
-        {
-          "name": "help_title",
-          "value": "@global.onboarding_no_connection_troubleshoot_title",
-          "_translations": {
-            "value": {}
-          },
-          "type": "set_variable",
-          "_nested_name": "problem_no_connection.help_title",
-          "_dynamicFields": {
-            "value": [
-              {
-                "fullExpression": "@global.onboarding_no_connection_troubleshoot_title",
-                "matchedExpression": "@global.onboarding_no_connection_troubleshoot_title",
-                "type": "global",
-                "fieldName": "onboarding_no_connection_troubleshoot_title"
-              }
-            ]
-          },
-          "_dynamicDependencies": {
-            "@global.onboarding_no_connection_troubleshoot_title": [
-              "value"
-            ]
-          }
-        },
-        {
-          "name": "help",
-          "value": "@global.onboarding_no_connection_troubleshoot",
-          "_translations": {
-            "value": {}
-          },
-          "type": "set_variable",
-          "_nested_name": "problem_no_connection.help",
-          "_dynamicFields": {
-            "value": [
-              {
-                "fullExpression": "@global.onboarding_no_connection_troubleshoot",
-                "matchedExpression": "@global.onboarding_no_connection_troubleshoot",
-                "type": "global",
-                "fieldName": "onboarding_no_connection_troubleshoot"
-              }
-            ]
-          },
-          "_dynamicDependencies": {
-            "@global.onboarding_no_connection_troubleshoot": [
-              "value"
-            ]
-          }
-        },
-        {
-          "name": "button_text",
-          "value": "@global.onboarding_no_connection_button_text",
-          "_translations": {
-            "value": {}
-          },
-          "type": "set_variable",
-          "_nested_name": "problem_no_connection.button_text",
-          "_dynamicFields": {
-            "value": [
-              {
-                "fullExpression": "@global.onboarding_no_connection_button_text",
-                "matchedExpression": "@global.onboarding_no_connection_button_text",
-                "type": "global",
-                "fieldName": "onboarding_no_connection_button_text"
-              }
-            ]
-          },
-          "_dynamicDependencies": {
-            "@global.onboarding_no_connection_button_text": [
+            "@local.download_status": [
               "value"
             ]
           }
         }
       ],
-      "_nested_name": "problem_no_connection",
+      "_nested_name": "download_problem",
       "_dynamicFields": {
         "condition": [
           {
-            "fullExpression": "@local.bars_done  && !@local.download_ready && @local.download_status == \"waiting_for_connection\"",
+            "fullExpression": "@local.bars_done && !@local.download_ready && !!@data.download_problems_data[@local.download_status]",
             "matchedExpression": "@local.bars_done",
             "type": "local",
             "fieldName": "bars_done"
           },
           {
-            "fullExpression": "@local.bars_done  && !@local.download_ready && @local.download_status == \"waiting_for_connection\"",
+            "fullExpression": "@local.bars_done && !@local.download_ready && !!@data.download_problems_data[@local.download_status]",
             "matchedExpression": "!@local.download_ready",
             "type": "local",
             "fieldName": "download_ready"
           },
           {
-            "fullExpression": "@local.bars_done  && !@local.download_ready && @local.download_status == \"waiting_for_connection\"",
+            "fullExpression": "@local.bars_done && !@local.download_ready && !!@data.download_problems_data[@local.download_status]",
+            "matchedExpression": "!@data.download_problems_data",
+            "type": "data",
+            "fieldName": "download_problems_data"
+          },
+          {
+            "fullExpression": "@local.bars_done && !@local.download_ready && !!@data.download_problems_data[@local.download_status]",
             "matchedExpression": "@local.download_status",
             "type": "local",
             "fieldName": "download_status"
@@ -958,6 +795,9 @@
           "condition"
         ],
         "!@local.download_ready": [
+          "condition"
+        ],
+        "!@data.download_problems_data": [
           "condition"
         ],
         "@local.download_status": [

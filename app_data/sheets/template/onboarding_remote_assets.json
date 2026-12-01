@@ -966,7 +966,7 @@
           "_translations": {
             "value": {}
           },
-          "condition": "!!@global.onboarding_error_image",
+          "condition": "!!@global.onboarding_no_connection_image",
           "style_list": [
             "width: 48px",
             "height: 48px"
@@ -983,10 +983,10 @@
             ],
             "condition": [
               {
-                "fullExpression": "!!@global.onboarding_error_image",
-                "matchedExpression": "!@global.onboarding_error_image",
+                "fullExpression": "!!@global.onboarding_no_connection_image",
+                "matchedExpression": "!@global.onboarding_no_connection_image",
                 "type": "global",
-                "fieldName": "onboarding_error_image"
+                "fieldName": "onboarding_no_connection_image"
               }
             ]
           },
@@ -994,7 +994,7 @@
             "@global.onboarding_no_connection_image": [
               "value"
             ],
-            "!@global.onboarding_error_image": [
+            "!@global.onboarding_no_connection_image": [
               "condition"
             ]
           }
