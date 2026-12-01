@@ -488,154 +488,21 @@
       "condition": "!@global.has_remote_assets && !@global.has_proximal_outcomes",
       "rows": [
         {
-          "type": "lottie_animation",
-          "name": "lottie",
-          "value": "@global.onboarding_completed_lottie_asset",
-          "_translations": {
-            "value": {}
-          },
-          "condition": "!!@global.onboarding_completed_lottie_asset",
-          "exclude_from_translation": true,
-          "_nested_name": "page_finished.lottie",
-          "_dynamicFields": {
-            "value": [
-              {
-                "fullExpression": "@global.onboarding_completed_lottie_asset",
-                "matchedExpression": "@global.onboarding_completed_lottie_asset",
-                "type": "global",
-                "fieldName": "onboarding_completed_lottie_asset"
-              }
-            ],
-            "condition": [
-              {
-                "fullExpression": "!!@global.onboarding_completed_lottie_asset",
-                "matchedExpression": "!@global.onboarding_completed_lottie_asset",
-                "type": "global",
-                "fieldName": "onboarding_completed_lottie_asset"
-              }
-            ]
-          },
-          "_dynamicDependencies": {
-            "@global.onboarding_completed_lottie_asset": [
-              "value"
-            ],
-            "!@global.onboarding_completed_lottie_asset": [
-              "condition"
-            ]
-          }
-        },
-        {
-          "type": "title",
-          "name": "finish_profile_title",
-          "value": "@global.onboarding_completed_title",
-          "_translations": {
-            "value": {}
-          },
-          "parameter_list": {
-            "variant": "header"
-          },
-          "_nested_name": "page_finished.finish_profile_title",
-          "_dynamicFields": {
-            "value": [
-              {
-                "fullExpression": "@global.onboarding_completed_title",
-                "matchedExpression": "@global.onboarding_completed_title",
-                "type": "global",
-                "fieldName": "onboarding_completed_title"
-              }
-            ]
-          },
-          "_dynamicDependencies": {
-            "@global.onboarding_completed_title": [
-              "value"
-            ]
-          }
-        },
-        {
-          "type": "text",
-          "name": "finish_profile_text",
-          "value": "@global.onboarding_completed_text",
-          "_translations": {
-            "value": {}
-          },
-          "parameter_list": {
-            "text_align": "center"
-          },
-          "_nested_name": "page_finished.finish_profile_text",
-          "_dynamicFields": {
-            "value": [
-              {
-                "fullExpression": "@global.onboarding_completed_text",
-                "matchedExpression": "@global.onboarding_completed_text",
-                "type": "global",
-                "fieldName": "onboarding_completed_text"
-              }
-            ]
-          },
-          "_dynamicDependencies": {
-            "@global.onboarding_completed_text": [
-              "value"
-            ]
-          }
-        },
-        {
-          "type": "display_group",
-          "name": "dg_footer",
-          "parameter_list": {
-            "sticky": "bottom"
-          },
-          "style_list": [
-            "padding: 12px 24px"
-          ],
-          "rows": [
+          "type": "template",
+          "name": "success",
+          "value": "onboarding_success",
+          "action_list": [
             {
-              "type": "button",
-              "name": "button_completed_3",
-              "value": "@global.continue",
-              "_translations": {
-                "value": {}
-              },
-              "action_list": [
-                {
-                  "trigger": "click",
-                  "action_id": "emit",
-                  "args": [
-                    "completed"
-                  ],
-                  "_raw": "click | emit: completed"
-                },
-                {
-                  "trigger": "click",
-                  "action_id": "set_field",
-                  "args": [
-                    "onboarding_settings_completed",
-                    true
-                  ],
-                  "_raw": "click | set_field: onboarding_settings_completed: true"
-                }
+              "trigger": "completed",
+              "action_id": "emit",
+              "args": [
+                "completed"
               ],
-              "parameter_list": {
-                "style": "navigation"
-              },
-              "_nested_name": "page_finished.dg_footer.button_completed_3",
-              "_dynamicFields": {
-                "value": [
-                  {
-                    "fullExpression": "@global.continue",
-                    "matchedExpression": "@global.continue",
-                    "type": "global",
-                    "fieldName": "continue"
-                  }
-                ]
-              },
-              "_dynamicDependencies": {
-                "@global.continue": [
-                  "value"
-                ]
-              }
+              "_raw": "completed | emit: completed"
             }
           ],
-          "_nested_name": "page_finished.dg_footer"
+          "rows": [],
+          "_nested_name": "page_finished.success"
         }
       ],
       "_nested_name": "page_finished",
@@ -708,17 +575,17 @@
     },
     {
       "type": "data_items",
-      "name": "page_finished_remote",
+      "name": "page_finished_loading",
       "value": "@data.onboarding_settings_pages",
       "parameter_list": {
         "filter": "@item.row_index == @local.last_page_index && @item.completed"
       },
-      "condition": "@global.has_remote_assets && !@global.has_proximal_outcomes",
+      "condition": "@global.has_remote_assets || @global.has_proximal_outcomes",
       "rows": [
         {
           "type": "template",
-          "name": "onboarding_remote_assets",
-          "value": "onboarding_remote_assets",
+          "name": "onboarding_loading",
+          "value": "onboarding_loading",
           "action_list": [
             {
               "trigger": "completed",
@@ -730,10 +597,10 @@
             }
           ],
           "rows": [],
-          "_nested_name": "page_finished_remote.onboarding_remote_assets"
+          "_nested_name": "page_finished_loading.onboarding_loading"
         }
       ],
-      "_nested_name": "page_finished_remote",
+      "_nested_name": "page_finished_loading",
       "_dynamicFields": {
         "value": [
           {
@@ -767,14 +634,14 @@
         },
         "condition": [
           {
-            "fullExpression": "@global.has_remote_assets && !@global.has_proximal_outcomes",
+            "fullExpression": "@global.has_remote_assets || @global.has_proximal_outcomes",
             "matchedExpression": "@global.has_remote_assets",
             "type": "global",
             "fieldName": "has_remote_assets"
           },
           {
-            "fullExpression": "@global.has_remote_assets && !@global.has_proximal_outcomes",
-            "matchedExpression": "!@global.has_proximal_outcomes",
+            "fullExpression": "@global.has_remote_assets || @global.has_proximal_outcomes",
+            "matchedExpression": "@global.has_proximal_outcomes",
             "type": "global",
             "fieldName": "has_proximal_outcomes"
           }
@@ -796,92 +663,6 @@
         "@global.has_remote_assets": [
           "condition"
         ],
-        "!@global.has_proximal_outcomes": [
-          "condition"
-        ]
-      }
-    },
-    {
-      "type": "data_items",
-      "name": "page_finished_baseline",
-      "value": "@data.onboarding_settings_pages",
-      "parameter_list": {
-        "filter": "@item.row_index == @local.last_page_index && @item.completed"
-      },
-      "condition": "@global.has_proximal_outcomes",
-      "rows": [
-        {
-          "type": "template",
-          "name": "onboarding_baseline_questions",
-          "value": "onboarding_baseline_questions",
-          "action_list": [
-            {
-              "trigger": "completed",
-              "action_id": "emit",
-              "args": [
-                "completed"
-              ],
-              "_raw": "completed | emit: completed"
-            }
-          ],
-          "rows": [],
-          "_nested_name": "page_finished_baseline.onboarding_baseline_questions"
-        }
-      ],
-      "_nested_name": "page_finished_baseline",
-      "_dynamicFields": {
-        "value": [
-          {
-            "fullExpression": "@data.onboarding_settings_pages",
-            "matchedExpression": "@data.onboarding_settings_pages",
-            "type": "data",
-            "fieldName": "onboarding_settings_pages"
-          }
-        ],
-        "parameter_list": {
-          "filter": [
-            {
-              "fullExpression": "@item.row_index == @local.last_page_index && @item.completed",
-              "matchedExpression": "@item.row_index",
-              "type": "item",
-              "fieldName": "row_index"
-            },
-            {
-              "fullExpression": "@item.row_index == @local.last_page_index && @item.completed",
-              "matchedExpression": "@local.last_page_index",
-              "type": "local",
-              "fieldName": "last_page_index"
-            },
-            {
-              "fullExpression": "@item.row_index == @local.last_page_index && @item.completed",
-              "matchedExpression": "@item.completed",
-              "type": "item",
-              "fieldName": "completed"
-            }
-          ]
-        },
-        "condition": [
-          {
-            "fullExpression": "@global.has_proximal_outcomes",
-            "matchedExpression": "@global.has_proximal_outcomes",
-            "type": "global",
-            "fieldName": "has_proximal_outcomes"
-          }
-        ]
-      },
-      "_dynamicDependencies": {
-        "@data.onboarding_settings_pages": [
-          "value"
-        ],
-        "@item.row_index": [
-          "parameter_list.filter"
-        ],
-        "@local.last_page_index": [
-          "parameter_list.filter"
-        ],
-        "@item.completed": [
-          "parameter_list.filter"
-        ],
         "@global.has_proximal_outcomes": [
           "condition"
         ]
@@ -889,8 +670,8 @@
     }
   ],
   "_source": {
-    "name": "kids_teens_mx",
-    "path": "templates/PO onboarding.xlsx",
-    "url": "https://docs.google.com/spreadsheets/d/15Jt69KzxKd70GJP22iYVovtCGxGaPwQHEZmwiA_EJnk"
+    "name": "test_onboarding_loading",
+    "path": "onboarding loading.xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/13se24lDZZBBuKvkQekbUwrFPn_81UV9uJ-iff_es2dE"
   }
 }

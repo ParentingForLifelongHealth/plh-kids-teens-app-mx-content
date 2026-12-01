@@ -1,0 +1,28 @@
+{
+  "flow_type": "global",
+  "flow_name": "kids_teens_deployment_defaults",
+  "status": "released",
+  "rows": [
+    {
+      "type": "declare_global_constant",
+      "name": "activity_library_top_image_asset",
+      "value": "images/backgrounds/library_top_right.png",
+      "_translations": {
+        "value": {}
+      }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "activity_library_status_bar_text",
+      "value": "auto",
+      "_translations": {
+        "value": {}
+      }
+    }
+  ],
+  "_source": {
+    "name": "kids_teens_global V3",
+    "path": "data/deployment_data.xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/1lh1WuRysuqo6W3ri27t43DLkD93BWnP7PWBNaQ48ys4"
+  }
+}

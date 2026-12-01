@@ -420,9 +420,10 @@
       "parameter_list": {
         "sticky": "top",
         "style": "background_solid",
-        "background_image_asset": "images/backgrounds/library_top_right.png",
+        "background_image_asset": "@global.activity_library_top_image_asset",
         "background_image_position": "top @local.background_image_position",
-        "variant": "inline_padding"
+        "variant": "inline_padding",
+        "system_bar_text": "@global.activity_library_status_bar_text"
       },
       "exclude_from_translation": true,
       "style_list": [
@@ -1114,6 +1115,14 @@
       "_nested_name": "dg_top",
       "_dynamicFields": {
         "parameter_list": {
+          "background_image_asset": [
+            {
+              "fullExpression": "@global.activity_library_top_image_asset",
+              "matchedExpression": "@global.activity_library_top_image_asset",
+              "type": "global",
+              "fieldName": "activity_library_top_image_asset"
+            }
+          ],
           "background_image_position": [
             {
               "fullExpression": "top @local.background_image_position",
@@ -1121,12 +1130,26 @@
               "type": "local",
               "fieldName": "background_image_position"
             }
+          ],
+          "system_bar_text": [
+            {
+              "fullExpression": "@global.activity_library_status_bar_text",
+              "matchedExpression": "@global.activity_library_status_bar_text",
+              "type": "global",
+              "fieldName": "activity_library_status_bar_text"
+            }
           ]
         }
       },
       "_dynamicDependencies": {
+        "@global.activity_library_top_image_asset": [
+          "parameter_list.background_image_asset"
+        ],
         "@local.background_image_position": [
           "parameter_list.background_image_position"
+        ],
+        "@global.activity_library_status_bar_text": [
+          "parameter_list.system_bar_text"
         ]
       }
     },

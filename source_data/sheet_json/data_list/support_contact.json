@@ -8,7 +8,7 @@
     {
       "id": "emergencias_911",
       "type": "emergency",
-      "name": "Teléfono para emergencias",
+      "name": "Servicios de emergencias",
       "channel_1_type": "phone",
       "channel_1_value": 911,
       "channel_1_hours": "24/7"
@@ -17,7 +17,7 @@
       "id": "procuraduria_nna",
       "type": "contact",
       "name": "Procuraduría de Protección a Niñas, Niños y Adolescentes",
-      "description": "Atención al reporte de maltrato infantil, asesoría jurídica y medidas de protección.\nBusca la información de contacto de las oficinas en tu estado.",
+      "description": "Atención al reporte de maltrato infantil, asesoría jurídica y medidas de protección.\nBusca la información de contacto de las oficinas en tu estado en esta liga:",
       "channel_1_type": "website",
       "channel_1_value": "https://portusderechos.dif.gob.mx/mapas/"
     },
@@ -25,15 +25,15 @@
       "id": "te_protejo",
       "type": "contact",
       "name": "Te protejo México - Línea de Reporte",
-      "description": "Plataforma para reportar situaciones de violencia sexual en contra de personas menores de 18 años de edad.\nServicio anónimo y gratuito.",
+      "description": "Plataforma para reportar situaciones de violencia sexual en contra de personas menores de 18 años de edad, tales como: contenido de internet, trata de personas o prostitución, ciberacoso, grooming, entre otras.\nServicio anónimo y gratuito.",
       "channel_1_type": "website",
       "channel_1_value": "https://teprotejomexico.org/"
     },
     {
       "id": "alumbra",
       "type": "contact",
-      "name": "Alumbra",
-      "description": "Consulta para saber dónde puedes denunciar y qué organizaciones te pueden acompañar en el proceso.",
+      "name": "Alumbra - Acompañamiento y denuncia de casos",
+      "description": "Consulta para saber dónde puedes denunciar diferentes situaciones de abuso.\nConoce organizaciones que pueden acompañarte y asesorarte desde tu localidad.",
       "channel_1_type": "website",
       "channel_1_value": "https://alumbramx.org/acompanamiento-y-denuncia-de-casos/"
     },
@@ -41,43 +41,49 @@
       "id": "linea_mujeres",
       "type": "contact",
       "name": "Línea de las Mujeres",
-      "description": "Llama para recibir atención inmediata, orientación jurídica y psicológica.\nGratuita y confidencial.",
+      "description": "Llama y marca la opción 1 para recibir atención inmediata, orientación jurídica y psicológica si sufres violencia de cualquier tipo.\nEs un servicio gratuito y confidencial.",
       "channel_1_type": "phone",
       "channel_1_value": "079",
       "channel_1_hours": "24/7"
     },
     {
-      "id": "red_nacional_refugios",
+      "id": "red_refugios",
       "type": "contact",
       "name": "Red Nacional de Refugios",
       "description": "Servicios especializados de prevención, atención, protección y acompañamiento.\nRecursos para identificar las señales de violencia.",
+      "location_exclude_list": "ciudad_de_méxico",
+      "channel_1_type": "phone",
+      "channel_1_value": "800 822 4460",
+      "channel_1_hours": "24/7",
+      "channel_2_type": "whatsapp",
+      "channel_2_value": 5564733004,
+      "channel_3_type": "website",
+      "channel_3_value": "[rednacionalderefugios.org.mx](https://rednacionalderefugios.org.mx/linea-de-ayuda/)"
+    },
+    {
+      "id": "red_refugios_cdmx",
+      "type": "contact",
+      "name": "Red Nacional de Refugios",
+      "description": "Servicios especializados de prevención, atención, protección y acompañamiento.\nRecursos para identificar las señales de violencia.",
+      "location_list": "ciudad_de_méxico",
       "channel_1_type": "phone",
       "channel_1_value": "55 56 74 96 95",
       "channel_1_hours": "24/7",
-      "channel_2_type": "phone",
-      "channel_2_value": "55 52 43 64 32",
-      "channel_3_type": "phone",
-      "channel_3_value": "800 822 4460",
-      "channel_3_label": "Lada nacional gratuita",
-      "notes": "WhatsApp: 💬 55 64 73 30 04\n\nSitio web: [rednacionalderefugios.org.mx](https://rednacionalderefugios.org.mx/linea-de-ayuda/)"
-    },
-    {
-      "id": "acoso_sexual",
-      "type": "resource",
-      "name": "Qué hacer en casos de acoso sexual",
-      "description": "Información sobre cómo identificar casos de hostigamiento o acoso sexual y qué hacer.",
-      "channel_1_type": "website",
-      "channel_1_value": "http://cerotolerancia.inmujeres.gob.mx/#quehago"
+      "channel_2_type": "whatsapp",
+      "channel_2_value": 5564733004,
+      "channel_3_type": "website",
+      "channel_3_value": "[rednacionalderefugios.org.mx](https://rednacionalderefugios.org.mx/linea-de-ayuda/)"
     },
     {
       "id": "gendes",
       "type": "contact",
       "name": "GENDES",
-      "description": "Escribe o llama por WhatsApp o teléfono, sin costo.",
-      "channel_1_type": "phone",
+      "description": "Escribe o llama por WhatsApp o teléfono, sin costo.\nSi quieres identificar, reconocer y detener tus ejercicios de violencia, y desarrollar formas alternativas de resolver conflictos",
+      "channel_1_type": "whatsapp",
       "channel_1_value": "55 4757 9288",
       "channel_1_hours": "24/7",
-      "notes": "Si quieres identificar, reconocer y detener tus ejercicios de violencia, y desarrollar formas alternativas de resolver conflictos.\n\nSitio web: [gendes.org.mx](https://gendes.org.mx/nuestra_labor.html#atencion)"
+      "channel_2_type": "website",
+      "channel_2_value": "[gendes.org.mx](https://gendes.org.mx/nuestra_labor.html#atencion)"
     },
     {
       "id": "guardia_nacional_088",

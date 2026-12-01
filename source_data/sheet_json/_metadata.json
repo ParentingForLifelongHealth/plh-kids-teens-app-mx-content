@@ -2,6 +2,16 @@
   {
     "flow_type": "data_list",
     "flow_subtype": "lifecycle_actions",
+    "flow_name": "ab_test_assignment_comm_inv",
+    "_source": {
+      "name": "ab_test_community_invite",
+      "path": "ab_test_comm_inv.xlsx",
+      "url": "https://docs.google.com/spreadsheets/d/18EfS1fu3nbL0zXZ2NVfuUzkmkzvgQwFD4k_REJGLq7Q"
+    }
+  },
+  {
+    "flow_type": "data_list",
+    "flow_subtype": "lifecycle_actions",
     "flow_name": "ab_test_assignment_po_refl",
     "_source": {
       "name": "test_po_refl",
@@ -222,6 +232,24 @@
       "name": "modules_mx",
       "path": "MX modules_i (1-15).xlsx",
       "url": "https://docs.google.com/spreadsheets/d/1dumE6EODyxm0cb9mf3BuiwbEIJ5gQj9h8VRt_Mfxd3k"
+    }
+  },
+  {
+    "flow_type": "data_list",
+    "flow_name": "community_invite_fb_data",
+    "_source": {
+      "name": "kids_teens_mx",
+      "path": "data/MX community_invitation_pop_up data.xlsx",
+      "url": "https://docs.google.com/spreadsheets/d/1hlQYgV-jOuUHsrmVJgszkRmkIcG55xd43hhd7KhtNXc"
+    }
+  },
+  {
+    "flow_type": "data_list",
+    "flow_name": "community_invite_share_data",
+    "_source": {
+      "name": "kids_teens_mx",
+      "path": "data/MX community_invitation_pop_up data.xlsx",
+      "url": "https://docs.google.com/spreadsheets/d/1hlQYgV-jOuUHsrmVJgszkRmkIcG55xd43hhd7KhtNXc"
     }
   },
   {
@@ -1567,6 +1595,16 @@
     "flow_subtype": "ab_testing",
     "flow_name": "ab_test_global_comm_inv",
     "_source": {
+      "name": "ab_test_community_invite",
+      "path": "ab_test_comm_inv.xlsx",
+      "url": "https://docs.google.com/spreadsheets/d/18EfS1fu3nbL0zXZ2NVfuUzkmkzvgQwFD4k_REJGLq7Q"
+    }
+  },
+  {
+    "flow_type": "global",
+    "flow_subtype": "ab_testing",
+    "flow_name": "ab_test_global_comm_inv",
+    "_source": {
       "name": "kids_teens_mx",
       "path": "templates/MX AB testing.xlsx",
       "url": "https://docs.google.com/spreadsheets/d/148jgwYZ_8cc2nSzRrCNkfghSl2cEIIGzbQDG1NkubOM"
@@ -1686,6 +1724,15 @@
   },
   {
     "flow_type": "global",
+    "flow_name": "course_end_pop_up_global",
+    "_source": {
+      "name": "kids_teens_mx",
+      "path": "templates/MX community_invitation_pop_up.xlsx",
+      "url": "https://docs.google.com/spreadsheets/d/1qttoCYUVVPA5ENRWaxen385O4pKai_NQoau8mqcWGdA"
+    }
+  },
+  {
+    "flow_type": "global",
     "flow_name": "deployment_global_mx",
     "_source": {
       "name": "kids_teens_mx",
@@ -1718,6 +1765,15 @@
       "name": "kids_teens_mx",
       "path": "data/MX deployment_data.xlsx",
       "url": "https://docs.google.com/spreadsheets/d/13MITRQ3ltpZObRU8Nr3_D-gc-bVX2SvKt1NO-IngD-I"
+    }
+  },
+  {
+    "flow_type": "global",
+    "flow_name": "kids_teens_deployment_defaults",
+    "_source": {
+      "name": "kids_teens_global V3",
+      "path": "data/deployment_data.xlsx",
+      "url": "https://docs.google.com/spreadsheets/d/1lh1WuRysuqo6W3ri27t43DLkD93BWnP7PWBNaQ48ys4"
     }
   },
   {
@@ -1804,6 +1860,15 @@
   },
   {
     "flow_type": "global",
+    "flow_name": "notification_permission_global",
+    "_source": {
+      "name": "kids_teens_mx",
+      "path": "data/MX deployment_data.xlsx",
+      "url": "https://docs.google.com/spreadsheets/d/13MITRQ3ltpZObRU8Nr3_D-gc-bVX2SvKt1NO-IngD-I"
+    }
+  },
+  {
+    "flow_type": "global",
     "flow_subtype": "onboarding",
     "flow_name": "onboarding_global",
     "_source": {
@@ -1820,6 +1885,15 @@
       "name": "kids_teens_mx",
       "path": "data/MX onboarding.xlsx",
       "url": "https://docs.google.com/spreadsheets/d/1VOolSeQCn71-GP1JbiDp2zqWg4ZZYqrtHIAjY7h4A-A"
+    }
+  },
+  {
+    "flow_type": "global",
+    "flow_name": "onboarding_global_test",
+    "_source": {
+      "name": "test_onboarding_loading",
+      "path": "onboarding loading.xlsx",
+      "url": "https://docs.google.com/spreadsheets/d/13se24lDZZBBuKvkQekbUwrFPn_81UV9uJ-iff_es2dE"
     }
   },
   {
@@ -2223,6 +2297,25 @@
       "name": "kids_teens_global V3",
       "path": "templates/articles.xlsx",
       "url": "https://docs.google.com/spreadsheets/d/1YnHepkfMKjMQtqO-9-c2zP7kLwEyksQnKViGiXdh2D8"
+    }
+  },
+  {
+    "flow_type": "template",
+    "flow_subtype": "ab_testing",
+    "flow_name": "comm_invite_ab_comm_inv_fb",
+    "_source": {
+      "name": "ab_test_community_invite",
+      "path": "ab_test_comm_inv.xlsx",
+      "url": "https://docs.google.com/spreadsheets/d/18EfS1fu3nbL0zXZ2NVfuUzkmkzvgQwFD4k_REJGLq7Q"
+    }
+  },
+  {
+    "flow_type": "template",
+    "flow_name": "community_invite",
+    "_source": {
+      "name": "kids_teens_mx",
+      "path": "templates/MX community_invitation_pop_up.xlsx",
+      "url": "https://docs.google.com/spreadsheets/d/1qttoCYUVVPA5ENRWaxen385O4pKai_NQoau8mqcWGdA"
     }
   },
   {
@@ -2679,6 +2772,15 @@
   },
   {
     "flow_type": "template",
+    "flow_name": "onboarding_download_problem",
+    "_source": {
+      "name": "test_onboarding_loading",
+      "path": "onboarding loading.xlsx",
+      "url": "https://docs.google.com/spreadsheets/d/13se24lDZZBBuKvkQekbUwrFPn_81UV9uJ-iff_es2dE"
+    }
+  },
+  {
+    "flow_type": "template",
     "flow_name": "onboarding_footer",
     "_source": {
       "name": "library PLH onboarding",
@@ -2706,6 +2808,24 @@
   },
   {
     "flow_type": "template",
+    "flow_name": "onboarding_loading",
+    "_source": {
+      "name": "test_onboarding_loading",
+      "path": "onboarding loading.xlsx",
+      "url": "https://docs.google.com/spreadsheets/d/13se24lDZZBBuKvkQekbUwrFPn_81UV9uJ-iff_es2dE"
+    }
+  },
+  {
+    "flow_type": "template",
+    "flow_name": "onboarding_po_baseline_bars",
+    "_source": {
+      "name": "test_onboarding_loading",
+      "path": "onboarding loading.xlsx",
+      "url": "https://docs.google.com/spreadsheets/d/13se24lDZZBBuKvkQekbUwrFPn_81UV9uJ-iff_es2dE"
+    }
+  },
+  {
+    "flow_type": "template",
     "flow_name": "onboarding_remote_assets",
     "_source": {
       "name": "library PLH onboarding",
@@ -2729,6 +2849,15 @@
       "name": "kids_teens_mx",
       "path": "templates/PO onboarding.xlsx",
       "url": "https://docs.google.com/spreadsheets/d/15Jt69KzxKd70GJP22iYVovtCGxGaPwQHEZmwiA_EJnk"
+    }
+  },
+  {
+    "flow_type": "template",
+    "flow_name": "onboarding_settings",
+    "_source": {
+      "name": "test_onboarding_loading",
+      "path": "onboarding loading.xlsx",
+      "url": "https://docs.google.com/spreadsheets/d/13se24lDZZBBuKvkQekbUwrFPn_81UV9uJ-iff_es2dE"
     }
   },
   {
@@ -2939,6 +3068,15 @@
       "name": "library PLH onboarding",
       "path": "PLH onboarding.xlsx",
       "url": "https://docs.google.com/spreadsheets/d/1LUIu_aqkzYjyUq0ecQEmWJa62CEvQ4E2L4Fkz_94ydw"
+    }
+  },
+  {
+    "flow_type": "template",
+    "flow_name": "onboarding_success",
+    "_source": {
+      "name": "test_onboarding_loading",
+      "path": "onboarding loading.xlsx",
+      "url": "https://docs.google.com/spreadsheets/d/13se24lDZZBBuKvkQekbUwrFPn_81UV9uJ-iff_es2dE"
     }
   },
   {
@@ -3404,6 +3542,15 @@
       "name": "kids_teens_global V3",
       "path": "templates/PLH modules_data_pipes.xlsx",
       "url": "https://docs.google.com/spreadsheets/d/1Zr9D2CHFRIgvngo0OZgcuQcg2JMIiINNacgWh3fYWok"
+    }
+  },
+  {
+    "flow_type": "data_pipe",
+    "flow_name": "course_end_pop_up_tracking_pipe",
+    "_source": {
+      "name": "kids_teens_global V3",
+      "path": "templates/PLH module_navigation.xlsx",
+      "url": "https://docs.google.com/spreadsheets/d/1OrFP6fI6mwuL-ZMvzWh2Qf36Fdm_pwXNdthubmh9tQA"
     }
   },
   {

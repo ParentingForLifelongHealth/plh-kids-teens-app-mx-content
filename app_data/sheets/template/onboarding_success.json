@@ -1,0 +1,252 @@
+{
+  "flow_type": "template",
+  "flow_name": "onboarding_success",
+  "status": "released",
+  "rows": [
+    {
+      "type": "display_group",
+      "name": "page_success",
+      "parameter_list": {
+        "style": "column",
+        "sticky": "top"
+      },
+      "style_list": [
+        "background-color: @global.onboarding_completed_background_colour",
+        "height: 100vh",
+        "overflow: scroll",
+        "padding: calc(var(--ion-safe-area-top, 0px) + 24px) 24px 24px"
+      ],
+      "rows": [
+        {
+          "type": "lottie_animation",
+          "name": "lottie",
+          "value": "@global.onboarding_completed_lottie_asset",
+          "_translations": {
+            "value": {}
+          },
+          "parameter_list": {
+            "loop": "false"
+          },
+          "condition": "!!@global.onboarding_completed_lottie_asset",
+          "exclude_from_translation": true,
+          "_nested_name": "page_success.lottie",
+          "_dynamicFields": {
+            "value": [
+              {
+                "fullExpression": "@global.onboarding_completed_lottie_asset",
+                "matchedExpression": "@global.onboarding_completed_lottie_asset",
+                "type": "global",
+                "fieldName": "onboarding_completed_lottie_asset"
+              }
+            ],
+            "condition": [
+              {
+                "fullExpression": "!!@global.onboarding_completed_lottie_asset",
+                "matchedExpression": "!@global.onboarding_completed_lottie_asset",
+                "type": "global",
+                "fieldName": "onboarding_completed_lottie_asset"
+              }
+            ]
+          },
+          "_dynamicDependencies": {
+            "@global.onboarding_completed_lottie_asset": [
+              "value"
+            ],
+            "!@global.onboarding_completed_lottie_asset": [
+              "condition"
+            ]
+          }
+        },
+        {
+          "type": "title",
+          "name": "finish_profile_title",
+          "value": "@global.onboarding_completed_title",
+          "_translations": {
+            "value": {}
+          },
+          "parameter_list": {
+            "variant": "header"
+          },
+          "_nested_name": "page_success.finish_profile_title",
+          "_dynamicFields": {
+            "value": [
+              {
+                "fullExpression": "@global.onboarding_completed_title",
+                "matchedExpression": "@global.onboarding_completed_title",
+                "type": "global",
+                "fieldName": "onboarding_completed_title"
+              }
+            ]
+          },
+          "_dynamicDependencies": {
+            "@global.onboarding_completed_title": [
+              "value"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "finish_profile_text",
+          "value": "@global.onboarding_completed_text",
+          "_translations": {
+            "value": {}
+          },
+          "parameter_list": {
+            "text_align": "center"
+          },
+          "_nested_name": "page_success.finish_profile_text",
+          "_dynamicFields": {
+            "value": [
+              {
+                "fullExpression": "@global.onboarding_completed_text",
+                "matchedExpression": "@global.onboarding_completed_text",
+                "type": "global",
+                "fieldName": "onboarding_completed_text"
+              }
+            ]
+          },
+          "_dynamicDependencies": {
+            "@global.onboarding_completed_text": [
+              "value"
+            ]
+          }
+        },
+        {
+          "type": "display_group",
+          "name": "dg_footer",
+          "parameter_list": {
+            "sticky": "bottom"
+          },
+          "style_list": [
+            "padding: 12px 24px",
+            "background-color: @global.onboarding_completed_background_colour"
+          ],
+          "rows": [
+            {
+              "type": "button",
+              "name": "button_completed",
+              "value": "@global.onboarding_completed_button",
+              "_translations": {
+                "value": {}
+              },
+              "action_list": [
+                {
+                  "trigger": "click",
+                  "action_id": "emit",
+                  "args": [
+                    "completed"
+                  ],
+                  "_raw": "click | emit: completed"
+                },
+                {
+                  "trigger": "click",
+                  "action_id": "set_field",
+                  "args": [
+                    "onboarding_settings_completed",
+                    true
+                  ],
+                  "_raw": "click | set_field: onboarding_settings_completed: true"
+                },
+                {
+                  "trigger": "click",
+                  "action_id": "set_field",
+                  "args": [
+                    "onboarding_completed_ts",
+                    "@calc(now())"
+                  ],
+                  "_raw": "click | set_field: onboarding_completed_ts: @calc(now())"
+                }
+              ],
+              "parameter_list": {
+                "style": "navigation"
+              },
+              "_nested_name": "page_success.dg_footer.button_completed",
+              "_dynamicFields": {
+                "value": [
+                  {
+                    "fullExpression": "@global.onboarding_completed_button",
+                    "matchedExpression": "@global.onboarding_completed_button",
+                    "type": "global",
+                    "fieldName": "onboarding_completed_button"
+                  }
+                ],
+                "action_list": {
+                  "2": {
+                    "args": {
+                      "1": [
+                        {
+                          "fullExpression": "@calc(now())",
+                          "matchedExpression": "@calc(now())",
+                          "type": "calc",
+                          "fieldName": "now()"
+                        }
+                      ]
+                    },
+                    "_raw": [
+                      {
+                        "fullExpression": "click | set_field: onboarding_completed_ts: @calc(now())",
+                        "matchedExpression": "@calc(now())",
+                        "type": "calc",
+                        "fieldName": "now()"
+                      }
+                    ]
+                  }
+                }
+              },
+              "_dynamicDependencies": {
+                "@global.onboarding_completed_button": [
+                  "value"
+                ],
+                "@calc(now())": [
+                  "action_list.2.args.1",
+                  "action_list.2._raw"
+                ]
+              }
+            }
+          ],
+          "_nested_name": "page_success.dg_footer",
+          "_dynamicFields": {
+            "style_list": {
+              "1": [
+                {
+                  "fullExpression": "background-color: @global.onboarding_completed_background_colour",
+                  "matchedExpression": "@global.onboarding_completed_background_colour",
+                  "type": "global",
+                  "fieldName": "onboarding_completed_background_colour"
+                }
+              ]
+            }
+          },
+          "_dynamicDependencies": {
+            "@global.onboarding_completed_background_colour": [
+              "style_list.1"
+            ]
+          }
+        }
+      ],
+      "_nested_name": "page_success",
+      "_dynamicFields": {
+        "style_list": {
+          "0": [
+            {
+              "fullExpression": "background-color: @global.onboarding_completed_background_colour",
+              "matchedExpression": "@global.onboarding_completed_background_colour",
+              "type": "global",
+              "fieldName": "onboarding_completed_background_colour"
+            }
+          ]
+        }
+      },
+      "_dynamicDependencies": {
+        "@global.onboarding_completed_background_colour": [
+          "style_list.0"
+        ]
+      }
+    }
+  ],
+  "_source": {
+    "name": "test_onboarding_loading",
+    "path": "onboarding loading.xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/13se24lDZZBBuKvkQekbUwrFPn_81UV9uJ-iff_es2dE"
+  }
+}

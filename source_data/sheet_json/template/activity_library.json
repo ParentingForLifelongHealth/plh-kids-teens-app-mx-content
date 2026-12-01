@@ -42,7 +42,7 @@
     {
       "type": "begin_display_group",
       "name": "dg_top",
-      "parameter_list": "sticky: top;\nstyle: background_solid;\nbackground_image_asset: images/backgrounds/library_top_right.png;\nbackground_image_position: top @local.background_image_position;\nvariant: inline_padding;",
+      "parameter_list": "sticky: top;\nstyle: background_solid;\nbackground_image_asset: @global.activity_library_top_image_asset;\nbackground_image_position: top @local.background_image_position;\nvariant: inline_padding;\nsystem_bar_text: @global.activity_library_status_bar_text;",
       "exclude_from_translation": true,
       "style_list": "width: 100%;"
     },

@@ -11,7 +11,7 @@
 | audio | 4 |
 | button | 142 |
 | combo_box | 26 |
-| data_items | 251 |
+| data_items | 324 |
 | date_time_picker | 2 |
 | debug_toggle | 1 |
 | display_grid | 4 |
@@ -40,7 +40,7 @@
 | round_button | 35 |
 | select_text | 1 |
 | set_field | 4 |
-| set_variable | 5269 |
+| set_variable | 5562 |
 | simple_checkbox | 3 |
 | task_card | 4 |
 | task_progress_bar | 5 |
@@ -51,7 +51,7 @@
 | text_bubble | 34 |
 | title | 73 |
 | toggle_bar | 5 |
-| update_action_list | 5 |
+| update_action_list | 7 |
 | video | 4 |
 | youtube | 8 |
 </details>
@@ -80,14 +80,14 @@
 | nav_stack | 1032 |
 | notification | 1 |
 | plh_certificate | 23 |
-| pop_up | 457 |
+| pop_up | 458 |
 | reset_app | 4 |
 | reset_data | 3 |
 | save_to_device | 3 |
-| set_data | 483 |
-| set_field | 537 |
+| set_data | 484 |
+| set_field | 1274 |
 | set_item | 30 |
-| set_local | 717 |
+| set_local | 790 |
 | share | 3 |
 | task | 2 |
 | toast | 78 |
@@ -97,16 +97,19 @@
 <details open>
 <summary><h2>Estimated App Size on Device</h2></summary>
 
-Estimated space the app takes up on an Android or iOS device.
+Estimated space the app takes up on an Android or iOS device. Asset packs are unzipped once downloaded and the zip is not kept, so each pack takes up its unzipped size. Users only have the packs the app has downloaded for them, so the actual size on a device falls between the two totals.
 
 | item | download | on_device |
 | --- | --- | --- |
 | App code (estimate) | - | 16.2 MB |
-| App content (sheets and translations) | - | 17 MB |
-| Bundled assets | - | 113.7 MB |
-| Total | - | 146.8 MB |
+| App content (sheets and translations) | - | 18.8 MB |
+| Bundled assets | - | 59.9 MB |
+| Total without asset packs | - | 94.9 MB |
+| Asset pack: assets_child | 20.1 MB | 37.1 MB |
+| Asset pack: assets_teen | 13.6 MB | 24.3 MB |
+| Total with all asset packs | 33.8 MB | 148.6 MB |
 
-App code is a fixed estimate and excludes native Android and iOS code.
+App code is a fixed estimate and excludes native Android and iOS code. Files that appear in more than one asset pack are stored once and counted once.
 </details>
 
 <details open>
@@ -142,15 +145,9 @@ Assets that appear in app-data but do not have references within sheets
 | images/badges/badge_6.svg | 42.3 |
 | images/badges/badge_7.svg | 25.4 |
 | images/badges/badge_8.svg | 27.4 |
-| images/comic/mental_health/strengths/strenghts_1.svg | 62.2 |
-| images/comic/mental_health/strengths/strenghts_2.svg | 59.2 |
-| images/comic/mental_health/strengths/strenghts_3.svg | 59.4 |
-| images/comic/mental_health/strengths/strenghts_4.svg | 36.1 |
 | images/faces/confused.svg | 2 |
 | images/faces/flushed_face.svg | 4.9 |
 | images/faces/tired.svg | 3.3 |
-| images/homescreen/aprendizaje_c.svg | 5721.1 |
-| images/homescreen/aprendizaje_t.svg | 2592.9 |
 | images/icons/ABRAZO2.png | 5.8 |
 | images/icons/AFECTO.png | 3.7 |
 | images/icons/ALEGRIA.png | 5.1 |
@@ -235,6 +232,12 @@ Assets that appear in app-data but do not have references within sheets
 | images/rewards/reward_4_familia_turquesa.webp | 131.8 |
 | lottie/relax/square_flow.json | 5.9 |
 | lottie/ux/bulging_circles.txt | 0.2 |
+| images/comic/mental_health/strengths/strenghts_1.svg | 62.2 |
+| images/comic/mental_health/strengths/strenghts_2.svg | 59.2 |
+| images/comic/mental_health/strengths/strenghts_3.svg | 59.4 |
+| images/comic/mental_health/strengths/strenghts_4.svg | 36.1 |
+| images/homescreen/aprendizaje_c.svg | 5721.1 |
+| images/homescreen/aprendizaje_t.svg | 2592.9 |
 </details>
 
 <details open>
