@@ -9,7 +9,7 @@
 | animated_slides | 1 |
 | apple_sign_in_button | 2 |
 | audio | 4 |
-| button | 147 |
+| button | 146 |
 | combo_box | 26 |
 | data_items | 326 |
 | date_time_picker | 2 |
@@ -19,7 +19,7 @@
 | drawer | 1 |
 | google_sign_in_button | 2 |
 | image | 31 |
-| items | 18 |
+| items | 17 |
 | lottie (lottie_animation) | 1 |
 | lottie_animation | 9 |
 | nested_properties | 519 |
@@ -40,12 +40,12 @@
 | round_button | 35 |
 | select_text | 1 |
 | set_field | 4 |
-| set_variable | 5564 |
+| set_variable | 5550 |
 | simple_checkbox | 3 |
 | task_card | 4 |
 | task_progress_bar | 5 |
 | template | 831 |
-| text | 341 |
+| text | 340 |
 | text_area | 4 |
 | text_box | 24 |
 | text_bubble | 34 |
@@ -75,7 +75,7 @@
 | emit: set_language | 2 |
 | emit: uncompleted | 189 |
 | feedback | 13 |
-| go_to | 34 |
+| go_to | 33 |
 | go_to_url | 1 |
 | nav | 1 |
 | nav_stack | 1032 |
@@ -104,8 +104,8 @@ Estimated space the app takes up on an Android or iOS device.
 | --- | --- | --- |
 | App code (estimate) | - | 16.2 MB |
 | App content (sheets and translations) | - | 18.8 MB |
-| Bundled assets | - | 84.1 MB |
-| Total | - | 119.1 MB |
+| Bundled assets | - | 83.2 MB |
+| Total | - | 118.1 MB |
 
 App code is a fixed estimate and excludes native Android and iOS code.
 </details>
@@ -115,8 +115,8 @@ App code is a fixed estimate and excludes native Android and iOS code.
 
 | assets | KB | MB |
 | --- | --- | --- |
-| total | 77568 KB | 77.6 MB |
-| unused | 6534 KB | 6.5 MB |
+| total | 77562 KB | 77.6 MB |
+| unused | 5595 KB | 5.6 MB |
 </details>
 
 <details open>
@@ -126,10 +126,7 @@ Assets that appear in app-data but do not have references within sheets
 
 | path | size_kb |
 | --- | --- |
-| certificates/CERTIFICATE1_FORTALECER_RELACIÓN.png | 339.8 |
-| certificates/CERTIFICATE2_CRIANZA_COMPARTIDA.png | 315.9 |
-| certificates/CERTIFICATE3_CUIDADOS_LÍMITES_SEGURIDAD.png | 321.3 |
-| certificates/CERTIFICATE4_GUIAR_COMPORTAMIENTO.png | 316.8 |
+| certificates/CERTIFICATE1_FORTALECER_RELACIÓN.png | 349.2 |
 | images/backgrounds/FOOTER3E.png | 5.6 |
 | images/backgrounds/FOOTER5A.png | 4.9 |
 | images/backgrounds/FOOTER5E.png | 8.1 |
@@ -173,7 +170,6 @@ Assets that appear in app-data but do not have references within sheets
 | images/icons/EXPLORA.png | 4.9 |
 | images/icons/LIMITES.png | 4.3 |
 | images/icons/MIEDO.png | 5.2 |
-| images/icons/PREGUNTA.png | 4.6 |
 | images/icons/SE_EJEMPLO.png | 4.5 |
 | images/icons/SE_PACIENTE.png | 3.6 |
 | images/icons/TRISTEZA.png | 4.8 |
@@ -194,6 +190,7 @@ Assets that appear in app-data but do not have references within sheets
 | images/icons/hands_heart.svg | 9.4 |
 | images/icons/heart-outline.svg | 0.4 |
 | images/icons/heart.svg | 0.6 |
+| images/icons/heart_filled_blue.png | 5.4 |
 | images/icons/home.svg | 0.4 |
 | images/icons/home_active.svg | 0.4 |
 | images/icons/home_white.svg | 0.7 |
@@ -216,8 +213,10 @@ Assets that appear in app-data but do not have references within sheets
 | images/icons/pause_white.svg | 0.7 |
 | images/icons/pencil.svg | 1.1 |
 | images/icons/people.svg | 11.7 |
+| images/icons/picture_book.svg | 1.8 |
 | images/icons/play.svg | 0.5 |
 | images/icons/play_white.svg | 0.5 |
+| images/icons/question_blue.png | 3.4 |
 | images/icons/repeat_blue.png | 5.4 |
 | images/icons/settings.svg | 2.4 |
 | images/icons/settings_active.svg | 2.4 |
@@ -254,10 +253,10 @@ Assets that have references within sheets but do not appear in app-data
 | --- | --- |
 | images/backgrounds/mountains_trees.svg | 1 |
 | images/character_icons/facilitator_female.png | 2 |
-| images/comic/learn/language_yc_1.svg | 1 |
-| images/comic/learn/language_yc_2.svg | 1 |
-| images/comic/learn/language_yc_3.svg | 1 |
-| images/comic/learn/language_yc_4.svg | 1 |
+| images/comic/learn/language/language_yc_1.svg | 1 |
+| images/comic/learn/language/language_yc_2.svg | 1 |
+| images/comic/learn/language/language_yc_3.svg | 1 |
+| images/comic/learn/language/language_yc_4.svg | 2 |
 | images/homescreen/cuidados_limites_seguridad_c.svg | 21 |
 | images/homescreen/cuidados_limites_seguridad_t.svg | 21 |
 | images/homescreen/fortalecer_relacion_c.svg | 23 |
@@ -643,15 +642,15 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | images/icons/CONVIVE.png | 5.9 | 6 |
 | images/icons/CREA.png | 4.8 | 6 |
 | images/icons/DESCUBRE.png | 3.8 | 84 |
-| images/icons/DIALOGA.png | 4.7 | 30 |
+| images/icons/DIALOGA.png | 4.7 | 31 |
 | images/icons/EMPATIA.png | 5.1 | 86 |
 | images/icons/ENSENA.png | 4.9 | 4 |
-| images/icons/ESCUCHA.png | 5 | 22 |
+| images/icons/ESCUCHA.png | 5 | 23 |
 | images/icons/EXPRESA.png | 5.5 | 10 |
-| images/icons/HABLA.png | 4.3 | 30 |
+| images/icons/HABLA.png | 4.3 | 31 |
 | images/icons/HOGAR.png | 4.4 | 74 |
 | images/icons/IDENTIFICA.png | 4.5 | 8 |
-| images/icons/IMAGINA.png | 5.6 | 12 |
+| images/icons/IMAGINA.png | 5.6 | 13 |
 | images/icons/INSTRUCCIONES.png | 2.7 | 10 |
 | images/icons/INTENTAR.png | 4.7 | 12 |
 | images/icons/INTERES.png | 4.2 | 8 |
@@ -664,6 +663,7 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | images/icons/PAUSA.png | 3.8 | 20 |
 | images/icons/PIDE_AYUDA.png | 4.6 | 2 |
 | images/icons/PRACTICA.png | 5.4 | 92 |
+| images/icons/PREGUNTA.png | 4.6 | 1 |
 | images/icons/PROTECCION.png | 5.1 | 14 |
 | images/icons/RECONOCER_EMOCIONES.png | 4.4 | 16 |
 | images/icons/REFLEXIONA.png | 4.3 | 4 |
@@ -697,7 +697,6 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | images/icons/heart_filled.png | 2.1 | 1 |
 | images/icons/heart_filled.svg | 1.4 | 1 |
 | images/icons/heart_filled_active.png | 2 | 1 |
-| images/icons/heart_filled_blue.png | 5.4 | 1 |
 | images/icons/heart_filled_red.png | 0.8 | 3 |
 | images/icons/heart_filled_red.svg | 0.4 | 1 |
 | images/icons/home_filled.svg | 0.2 | 1 |
@@ -712,19 +711,17 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | images/icons/log-in-outline.svg | 0.5 | 1 |
 | images/icons/people-outline.svg | 0.9 | 1 |
 | images/icons/person-circle-outline.svg | 0.8 | 1 |
-| images/icons/picture_book.svg | 1.8 | 1 |
-| images/icons/question_blue.png | 3.4 | 1 |
 | images/icons/question_mark_blue.svg | 0.8 | 1 |
 | images/icons/security.png | 9.1 | 1 |
 | images/icons/settings_filled.svg | 0.5 | 1 |
 | images/icons/settings_outline.svg | 1.3 | 1 |
 | images/icons/share.svg | 4.2 | 3 |
-| images/icons/single_speech_blue.png | 3.3 | 3 |
+| images/icons/single_speech_blue.png | 3.3 | 2 |
 | images/icons/smile_eyes_down.svg | 0.9 | 2 |
 | images/icons/smile_eyes_up.svg | 1 | 1 |
 | images/icons/star_gold.svg | 0.3 | 1 |
 | images/icons/star_outline_blue.svg | 1 | 1 |
-| images/icons/tick.svg | 0.3 | 4 |
+| images/icons/tick.svg | 0.3 | 3 |
 | images/icons/trophy.png | 2.2 | 1 |
 | images/icons/trophy_active.png | 2.2 | 1 |
 | images/icons/trophy_large.svg | 2.2 | 1 |
