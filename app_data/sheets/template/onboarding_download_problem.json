@@ -1,0 +1,531 @@
+{
+  "flow_type": "template",
+  "flow_name": "onboarding_download_problem",
+  "status": "released",
+  "rows": [
+    {
+      "name": "asset_pack_id",
+      "value": "@global.asset_pack_id",
+      "_translations": {
+        "value": {}
+      },
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "_nested_name": "asset_pack_id",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "@global.asset_pack_id",
+            "matchedExpression": "@global.asset_pack_id",
+            "type": "global",
+            "fieldName": "asset_pack_id"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@global.asset_pack_id": [
+          "value"
+        ]
+      }
+    },
+    {
+      "name": "problem_id",
+      "value": "error",
+      "_translations": {
+        "value": {}
+      },
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "_nested_name": "problem_id"
+    },
+    {
+      "name": "image",
+      "value": "@data.download_problems_data[@local.problem_id]?.image",
+      "_translations": {
+        "value": {}
+      },
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "_nested_name": "image",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.image",
+            "matchedExpression": "@data.download_problems_data",
+            "type": "data",
+            "fieldName": "download_problems_data"
+          },
+          {
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.image",
+            "matchedExpression": "@local.problem_id",
+            "type": "local",
+            "fieldName": "problem_id"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@data.download_problems_data": [
+          "value"
+        ],
+        "@local.problem_id": [
+          "value"
+        ]
+      }
+    },
+    {
+      "name": "title",
+      "value": "@data.download_problems_data[@local.problem_id]?.title",
+      "_translations": {
+        "value": {}
+      },
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "_nested_name": "title",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.title",
+            "matchedExpression": "@data.download_problems_data",
+            "type": "data",
+            "fieldName": "download_problems_data"
+          },
+          {
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.title",
+            "matchedExpression": "@local.problem_id",
+            "type": "local",
+            "fieldName": "problem_id"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@data.download_problems_data": [
+          "value"
+        ],
+        "@local.problem_id": [
+          "value"
+        ]
+      }
+    },
+    {
+      "name": "text",
+      "value": "@data.download_problems_data[@local.problem_id]?.text",
+      "_translations": {
+        "value": {}
+      },
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "_nested_name": "text",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.text",
+            "matchedExpression": "@data.download_problems_data",
+            "type": "data",
+            "fieldName": "download_problems_data"
+          },
+          {
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.text",
+            "matchedExpression": "@local.problem_id",
+            "type": "local",
+            "fieldName": "problem_id"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@data.download_problems_data": [
+          "value"
+        ],
+        "@local.problem_id": [
+          "value"
+        ]
+      }
+    },
+    {
+      "name": "help_title",
+      "value": "@data.download_problems_data[@local.problem_id]?.help_title",
+      "_translations": {
+        "value": {}
+      },
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "_nested_name": "help_title",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.help_title",
+            "matchedExpression": "@data.download_problems_data",
+            "type": "data",
+            "fieldName": "download_problems_data"
+          },
+          {
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.help_title",
+            "matchedExpression": "@local.problem_id",
+            "type": "local",
+            "fieldName": "problem_id"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@data.download_problems_data": [
+          "value"
+        ],
+        "@local.problem_id": [
+          "value"
+        ]
+      }
+    },
+    {
+      "name": "help",
+      "value": "@data.download_problems_data[@local.problem_id]?.help",
+      "_translations": {
+        "value": {}
+      },
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "_nested_name": "help",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.help",
+            "matchedExpression": "@data.download_problems_data",
+            "type": "data",
+            "fieldName": "download_problems_data"
+          },
+          {
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.help",
+            "matchedExpression": "@local.problem_id",
+            "type": "local",
+            "fieldName": "problem_id"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@data.download_problems_data": [
+          "value"
+        ],
+        "@local.problem_id": [
+          "value"
+        ]
+      }
+    },
+    {
+      "name": "button_text",
+      "value": "@data.download_problems_data[@local.problem_id]?.button_text",
+      "_translations": {
+        "value": {}
+      },
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "_nested_name": "button_text",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.button_text",
+            "matchedExpression": "@data.download_problems_data",
+            "type": "data",
+            "fieldName": "download_problems_data"
+          },
+          {
+            "fullExpression": "@data.download_problems_data[@local.problem_id]?.button_text",
+            "matchedExpression": "@local.problem_id",
+            "type": "local",
+            "fieldName": "problem_id"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@data.download_problems_data": [
+          "value"
+        ],
+        "@local.problem_id": [
+          "value"
+        ]
+      }
+    },
+    {
+      "type": "display_group",
+      "name": "panel",
+      "parameter_list": {
+        "style": "column",
+        "sticky": "bottom"
+      },
+      "style_list": [
+        "background: #ffffff",
+        "border-radius: 12px 12px 0 0",
+        "border-top: 1px solid #E6E6E6",
+        "padding: 16px 24px"
+      ],
+      "rows": [
+        {
+          "type": "image",
+          "name": "problem_image",
+          "value": "@local.image",
+          "_translations": {
+            "value": {}
+          },
+          "condition": "!!@local.image",
+          "style_list": [
+            "width: 48px",
+            "height: 48px"
+          ],
+          "exclude_from_translation": true,
+          "_nested_name": "panel.problem_image",
+          "_dynamicFields": {
+            "value": [
+              {
+                "fullExpression": "@local.image",
+                "matchedExpression": "@local.image",
+                "type": "local",
+                "fieldName": "image"
+              }
+            ],
+            "condition": [
+              {
+                "fullExpression": "!!@local.image",
+                "matchedExpression": "!@local.image",
+                "type": "local",
+                "fieldName": "image"
+              }
+            ]
+          },
+          "_dynamicDependencies": {
+            "@local.image": [
+              "value"
+            ],
+            "!@local.image": [
+              "condition"
+            ]
+          }
+        },
+        {
+          "type": "title",
+          "name": "problem_title",
+          "value": "@local.title",
+          "_translations": {
+            "value": {}
+          },
+          "parameter_list": {
+            "variant": "header"
+          },
+          "_nested_name": "panel.problem_title",
+          "_dynamicFields": {
+            "value": [
+              {
+                "fullExpression": "@local.title",
+                "matchedExpression": "@local.title",
+                "type": "local",
+                "fieldName": "title"
+              }
+            ]
+          },
+          "_dynamicDependencies": {
+            "@local.title": [
+              "value"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "problem_text",
+          "value": "@local.text",
+          "_translations": {
+            "value": {}
+          },
+          "parameter_list": {
+            "text_align": "center"
+          },
+          "_nested_name": "panel.problem_text",
+          "_dynamicFields": {
+            "value": [
+              {
+                "fullExpression": "@local.text",
+                "matchedExpression": "@local.text",
+                "type": "local",
+                "fieldName": "text"
+              }
+            ]
+          },
+          "_dynamicDependencies": {
+            "@local.text": [
+              "value"
+            ]
+          }
+        },
+        {
+          "type": "display_group",
+          "name": "what_to_do",
+          "parameter_list": {
+            "style": "column"
+          },
+          "condition": "!!@local.help",
+          "style_list": [
+            "background: #F8F9FA",
+            "border-radius: 16px"
+          ],
+          "rows": [
+            {
+              "type": "text",
+              "name": "problem_help_title",
+              "value": "@local.help_title",
+              "_translations": {
+                "value": {}
+              },
+              "parameter_list": {
+                "text_align": "center"
+              },
+              "style_list": [
+                "font-size: 12px",
+                "font-weight: 700",
+                "letter-spacing: 0.07em",
+                "text-transform: uppercase",
+                "color: var(--nk-muted)"
+              ],
+              "_nested_name": "panel.what_to_do.problem_help_title",
+              "_dynamicFields": {
+                "value": [
+                  {
+                    "fullExpression": "@local.help_title",
+                    "matchedExpression": "@local.help_title",
+                    "type": "local",
+                    "fieldName": "help_title"
+                  }
+                ]
+              },
+              "_dynamicDependencies": {
+                "@local.help_title": [
+                  "value"
+                ]
+              }
+            },
+            {
+              "type": "text",
+              "name": "problem_help",
+              "value": "@local.help",
+              "_translations": {
+                "value": {}
+              },
+              "parameter_list": {
+                "text_align": "center"
+              },
+              "_nested_name": "panel.what_to_do.problem_help",
+              "_dynamicFields": {
+                "value": [
+                  {
+                    "fullExpression": "@local.help",
+                    "matchedExpression": "@local.help",
+                    "type": "local",
+                    "fieldName": "help"
+                  }
+                ]
+              },
+              "_dynamicDependencies": {
+                "@local.help": [
+                  "value"
+                ]
+              }
+            }
+          ],
+          "_nested_name": "panel.what_to_do",
+          "_dynamicFields": {
+            "condition": [
+              {
+                "fullExpression": "!!@local.help",
+                "matchedExpression": "!@local.help",
+                "type": "local",
+                "fieldName": "help"
+              }
+            ]
+          },
+          "_dynamicDependencies": {
+            "!@local.help": [
+              "condition"
+            ]
+          }
+        },
+        {
+          "type": "display_group",
+          "name": "dg_footer",
+          "parameter_list": {
+            "style": "column"
+          },
+          "style_list": [
+            "padding-top: 6px"
+          ],
+          "rows": [
+            {
+              "type": "button",
+              "name": "button_retry",
+              "value": "@local.button_text",
+              "_translations": {
+                "value": {}
+              },
+              "action_list": [
+                {
+                  "trigger": "click",
+                  "action_id": "asset_pack",
+                  "args": [
+                    "download",
+                    "@local.asset_pack_id"
+                  ],
+                  "_raw": "click | asset_pack: download: @local.asset_pack_id"
+                }
+              ],
+              "parameter_list": {
+                "style": "navigation"
+              },
+              "_nested_name": "panel.dg_footer.button_retry",
+              "_dynamicFields": {
+                "value": [
+                  {
+                    "fullExpression": "@local.button_text",
+                    "matchedExpression": "@local.button_text",
+                    "type": "local",
+                    "fieldName": "button_text"
+                  }
+                ],
+                "action_list": {
+                  "0": {
+                    "args": {
+                      "1": [
+                        {
+                          "fullExpression": "@local.asset_pack_id",
+                          "matchedExpression": "@local.asset_pack_id",
+                          "type": "local",
+                          "fieldName": "asset_pack_id"
+                        }
+                      ]
+                    },
+                    "_raw": [
+                      {
+                        "fullExpression": "click | asset_pack: download: @local.asset_pack_id",
+                        "matchedExpression": "@local.asset_pack_id",
+                        "type": "local",
+                        "fieldName": "asset_pack_id"
+                      }
+                    ]
+                  }
+                }
+              },
+              "_dynamicDependencies": {
+                "@local.button_text": [
+                  "value"
+                ],
+                "@local.asset_pack_id": [
+                  "action_list.0.args.1",
+                  "action_list.0._raw"
+                ]
+              }
+            }
+          ],
+          "_nested_name": "panel.dg_footer"
+        }
+      ],
+      "_nested_name": "panel"
+    }
+  ],
+  "_source": {
+    "name": "test_onboarding_loading",
+    "path": "onboarding loading.xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/13se24lDZZBBuKvkQekbUwrFPn_81UV9uJ-iff_es2dE"
+  }
+}

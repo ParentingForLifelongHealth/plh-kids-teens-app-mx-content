@@ -49,7 +49,8 @@
       "name": "remote_assets_page_@item.row_index",
       "value": "onboarding_settings_@item.id",
       "action_list": "completed | set_data |\n_list_id: onboarding_settings_pages,\n_index: @item.row_index,\ncompleted: true;\n\ncompleted | emit: server_sync;\n\ncompleted | asset_pack: ensure_downloaded | asset_pack: @global.asset_pack_id, await: false;\n\nuncompleted | set_data | \n_list_id: onboarding_settings_pages,\n_index: -1+@item.row_index,\ncompleted: false;",
-      "condition": "@item.row_index == @local.last_page_index && @global.has_remote_assets"
+      "condition": "@item.row_index == @local.last_page_index && @global.has_remote_assets",
+      "comments": "Last page: the download starts as soon as all onboarding questions have been answered (as in the MX copy)"
     },
     {
       "type": "end_template"
@@ -62,59 +63,12 @@
       "name": "page_finished",
       "value": "@data.onboarding_settings_pages",
       "parameter_list": "filter: @item.row_index == @local.last_page_index && @item.completed",
-      "condition": "!@global.has_remote_assets && !@global.has_proximal_outcomes",
-      "comments": "no remote assets\nno proximal outcomes"
-    },
-    {
-      "type": "lottie_animation",
-      "name": "lottie",
-      "value": "@global.onboarding_completed_lottie_asset",
-      "condition": "!!@global.onboarding_completed_lottie_asset",
-      "exclude_from_translation": true
-    },
-    {
-      "type": "title",
-      "name": "finish_profile_title",
-      "value": "@global.onboarding_completed_title",
-      "parameter_list": "variant: header"
-    },
-    {
-      "type": "text",
-      "name": "finish_profile_text",
-      "value": "@global.onboarding_completed_text",
-      "parameter_list": "text_align: center"
-    },
-    {
-      "type": "begin_display_group",
-      "name": "dg_footer",
-      "parameter_list": "sticky: bottom;",
-      "style_list": "padding: 12px 24px;"
-    },
-    {
-      "type": "button",
-      "name": "button_completed_3",
-      "value": "@global.continue",
-      "action_list": "click | emit: completed;\nclick | set_field: onboarding_settings_completed: true;",
-      "parameter_list": "style: navigation;"
-    },
-    {
-      "type": "end_display_group"
-    },
-    {
-      "type": "end_data_items"
-    },
-    {
-      "type": "begin_data_items",
-      "name": "page_finished_remote",
-      "value": "@data.onboarding_settings_pages",
-      "parameter_list": "filter: @item.row_index == @local.last_page_index && @item.completed",
-      "condition": "@global.has_remote_assets && !@global.has_proximal_outcomes",
-      "comments": "remote assets\nno proximal outcomes"
+      "condition": "!@global.has_remote_assets && !@global.has_proximal_outcomes"
     },
     {
       "type": "begin_template",
-      "name": "onboarding_remote_assets",
-      "value": "onboarding_remote_assets",
+      "name": "success",
+      "value": "onboarding_success",
       "action_list": "completed | emit: completed;"
     },
     {
@@ -125,16 +79,16 @@
     },
     {
       "type": "begin_data_items",
-      "name": "page_finished_baseline",
+      "name": "page_finished_loading",
       "value": "@data.onboarding_settings_pages",
       "parameter_list": "filter: @item.row_index == @local.last_page_index && @item.completed",
-      "condition": "@global.has_proximal_outcomes",
-      "comments": "proximal outcomes (needs to handle remote assets or not in it)"
+      "condition": "@global.has_remote_assets || @global.has_proximal_outcomes",
+      "comments": "NEW: replaces page_finished_remote and page_finished_baseline.\nremote assets and/or proximal outcomes"
     },
     {
       "type": "begin_template",
-      "name": "onboarding_baseline_questions",
-      "value": "onboarding_baseline_questions",
+      "name": "onboarding_loading",
+      "value": "onboarding_loading",
       "action_list": "completed | emit: completed;"
     },
     {

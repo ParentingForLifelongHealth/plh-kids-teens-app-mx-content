@@ -1,0 +1,907 @@
+{
+  "flow_type": "template",
+  "flow_name": "onboarding_loading",
+  "status": "released",
+  "rows": [
+    {
+      "name": "show_success_page",
+      "value": false,
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "_nested_name": "show_success_page"
+    },
+    {
+      "name": "bars_done",
+      "value": false,
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "_nested_name": "bars_done"
+    },
+    {
+      "name": "po_answered_now",
+      "value": false,
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "_nested_name": "po_answered_now"
+    },
+    {
+      "name": "ask_po",
+      "value": "@global.has_proximal_outcomes && (!@fields.proximal_outcome_baseline_completed || @local.po_answered_now)",
+      "_translations": {
+        "value": {}
+      },
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "_nested_name": "ask_po",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "@global.has_proximal_outcomes && (!@fields.proximal_outcome_baseline_completed || @local.po_answered_now)",
+            "matchedExpression": "@global.has_proximal_outcomes",
+            "type": "global",
+            "fieldName": "has_proximal_outcomes"
+          },
+          {
+            "fullExpression": "@global.has_proximal_outcomes && (!@fields.proximal_outcome_baseline_completed || @local.po_answered_now)",
+            "matchedExpression": "!@fields.proximal_outcome_baseline_completed",
+            "type": "fields",
+            "fieldName": "proximal_outcome_baseline_completed"
+          },
+          {
+            "fullExpression": "@global.has_proximal_outcomes && (!@fields.proximal_outcome_baseline_completed || @local.po_answered_now)",
+            "matchedExpression": "@local.po_answered_now",
+            "type": "local",
+            "fieldName": "po_answered_now"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@global.has_proximal_outcomes": [
+          "value"
+        ],
+        "!@fields.proximal_outcome_baseline_completed": [
+          "value"
+        ],
+        "@local.po_answered_now": [
+          "value"
+        ]
+      }
+    },
+    {
+      "name": "asset_pack_id",
+      "value": "@global.asset_pack_id",
+      "_translations": {
+        "value": {}
+      },
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "_nested_name": "asset_pack_id",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "@global.asset_pack_id",
+            "matchedExpression": "@global.asset_pack_id",
+            "type": "global",
+            "fieldName": "asset_pack_id"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@global.asset_pack_id": [
+          "value"
+        ]
+      }
+    },
+    {
+      "name": "download_status",
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "_nested_name": "download_status"
+    },
+    {
+      "name": "download_progress_percent",
+      "value": 0,
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "_nested_name": "download_progress_percent"
+    },
+    {
+      "name": "bar_4_gate",
+      "value": 0,
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "_nested_name": "bar_4_gate"
+    },
+    {
+      "type": "data_items",
+      "name": "asset_pack_status",
+      "value": "_asset_packs",
+      "_translations": {
+        "value": {}
+      },
+      "action_list": [
+        {
+          "trigger": "data_changed",
+          "action_id": "set_local",
+          "args": [
+            "download_status",
+            "@items[0]?.download_status"
+          ],
+          "_raw": "data_changed | set_local: download_status: @items[0]?.download_status"
+        },
+        {
+          "trigger": "data_changed",
+          "action_id": "set_local",
+          "args": [
+            "download_progress_percent",
+            "@items[0]?.download_progress_percent"
+          ],
+          "_raw": "data_changed | set_local: download_progress_percent: @items[0]?.download_progress_percent"
+        }
+      ],
+      "parameter_list": {
+        "filter": "@item.id == @local.asset_pack_id"
+      },
+      "condition": "@global.has_remote_assets && @local.bars_done",
+      "exclude_from_translation": true,
+      "_nested_name": "asset_pack_status",
+      "_dynamicFields": {
+        "parameter_list": {
+          "filter": [
+            {
+              "fullExpression": "@item.id == @local.asset_pack_id",
+              "matchedExpression": "@item.id",
+              "type": "item",
+              "fieldName": "id"
+            },
+            {
+              "fullExpression": "@item.id == @local.asset_pack_id",
+              "matchedExpression": "@local.asset_pack_id",
+              "type": "local",
+              "fieldName": "asset_pack_id"
+            }
+          ]
+        },
+        "condition": [
+          {
+            "fullExpression": "@global.has_remote_assets && @local.bars_done",
+            "matchedExpression": "@global.has_remote_assets",
+            "type": "global",
+            "fieldName": "has_remote_assets"
+          },
+          {
+            "fullExpression": "@global.has_remote_assets && @local.bars_done",
+            "matchedExpression": "@local.bars_done",
+            "type": "local",
+            "fieldName": "bars_done"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@item.id": [
+          "parameter_list.filter"
+        ],
+        "@local.asset_pack_id": [
+          "parameter_list.filter"
+        ],
+        "@global.has_remote_assets": [
+          "condition"
+        ],
+        "@local.bars_done": [
+          "condition"
+        ]
+      }
+    },
+    {
+      "name": "download_ready",
+      "value": "!@global.has_remote_assets || @local.download_status == \"completed\" || Number(@local.download_progress_percent) >= Number(@local.bar_4_gate)",
+      "_translations": {
+        "value": {}
+      },
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "_nested_name": "download_ready",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "!@global.has_remote_assets || @local.download_status == \"completed\" || Number(@local.download_progress_percent) >= Number(@local.bar_4_gate)",
+            "matchedExpression": "!@global.has_remote_assets",
+            "type": "global",
+            "fieldName": "has_remote_assets"
+          },
+          {
+            "fullExpression": "!@global.has_remote_assets || @local.download_status == \"completed\" || Number(@local.download_progress_percent) >= Number(@local.bar_4_gate)",
+            "matchedExpression": "@local.download_status",
+            "type": "local",
+            "fieldName": "download_status"
+          },
+          {
+            "fullExpression": "!@global.has_remote_assets || @local.download_status == \"completed\" || Number(@local.download_progress_percent) >= Number(@local.bar_4_gate)",
+            "matchedExpression": "@local.download_progress_percent",
+            "type": "local",
+            "fieldName": "download_progress_percent"
+          },
+          {
+            "fullExpression": "!@global.has_remote_assets || @local.download_status == \"completed\" || Number(@local.download_progress_percent) >= Number(@local.bar_4_gate)",
+            "matchedExpression": "@local.bar_4_gate",
+            "type": "local",
+            "fieldName": "bar_4_gate"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "!@global.has_remote_assets": [
+          "value"
+        ],
+        "@local.download_status": [
+          "value"
+        ],
+        "@local.download_progress_percent": [
+          "value"
+        ],
+        "@local.bar_4_gate": [
+          "value"
+        ]
+      }
+    },
+    {
+      "type": "display_group",
+      "name": "page_downloading",
+      "parameter_list": {
+        "style": "column"
+      },
+      "condition": "!@local.show_success_page",
+      "rows": [
+        {
+          "type": "text",
+          "name": "loading_profile_title",
+          "value": "**@global.onboarding_loading_title**",
+          "_translations": {
+            "value": {}
+          },
+          "style_list": [
+            "font-size: 28px",
+            "font-weight: 700",
+            "line-height: 1.25",
+            "margin: 0"
+          ],
+          "exclude_from_translation": true,
+          "_nested_name": "page_downloading.loading_profile_title",
+          "_dynamicFields": {
+            "value": [
+              {
+                "fullExpression": "**@global.onboarding_loading_title**",
+                "matchedExpression": "@global.onboarding_loading_title",
+                "type": "global",
+                "fieldName": "onboarding_loading_title"
+              }
+            ]
+          },
+          "_dynamicDependencies": {
+            "@global.onboarding_loading_title": [
+              "value"
+            ]
+          }
+        },
+        {
+          "type": "template",
+          "name": "baseline_bars",
+          "value": "onboarding_po_baseline_bars",
+          "action_list": [
+            {
+              "trigger": "completed",
+              "action_id": "set_local",
+              "args": [
+                "bars_done",
+                true
+              ],
+              "_raw": "completed | set_local: bars_done: true"
+            },
+            {
+              "trigger": "completed",
+              "action_id": "set_local",
+              "args": [
+                "ask_po",
+                true
+              ],
+              "_raw": "completed | set_local: ask_po: true"
+            },
+            {
+              "trigger": "completed",
+              "action_id": "set_local",
+              "args": [
+                "bars_done",
+                true
+              ],
+              "_raw": "completed | set_local: bars_done: true"
+            },
+            {
+              "trigger": "completed",
+              "action_id": "set_local",
+              "args": [
+                "po_answered_now",
+                true
+              ],
+              "_raw": "completed | set_local: po_answered_now: true"
+            },
+            {
+              "trigger": "completed",
+              "action_id": "set_field",
+              "args": [
+                "proximal_outcome_baseline_completed",
+                true
+              ],
+              "_raw": "completed | set_field: proximal_outcome_baseline_completed: true"
+            }
+          ],
+          "condition": "@local.ask_po",
+          "rows": [],
+          "_nested_name": "page_downloading.baseline_bars",
+          "_dynamicFields": {
+            "condition": [
+              {
+                "fullExpression": "@local.ask_po",
+                "matchedExpression": "@local.ask_po",
+                "type": "local",
+                "fieldName": "ask_po"
+              }
+            ]
+          },
+          "_dynamicDependencies": {
+            "@local.ask_po": [
+              "condition"
+            ]
+          }
+        },
+        {
+          "type": "plh_progress_bar",
+          "name": "bar_1",
+          "parameter_list": {
+            "title": "@data.onboarding_progress_bars.id_1.text",
+            "duration": "@data.onboarding_progress_bars.id_1.timespan",
+            "auto_play": "true",
+            "color": "@data.onboarding_progress_bars.id_1.colour",
+            "show_percentage": "true"
+          },
+          "condition": "!@local.ask_po",
+          "style_list": [
+            "margin-top: 28px"
+          ],
+          "exclude_from_translation": true,
+          "_nested_name": "page_downloading.bar_1",
+          "_dynamicFields": {
+            "parameter_list": {
+              "title": [
+                {
+                  "fullExpression": "@data.onboarding_progress_bars.id_1.text",
+                  "matchedExpression": "@data.onboarding_progress_bars.id_1.text",
+                  "type": "data",
+                  "fieldName": "onboarding_progress_bars"
+                }
+              ],
+              "duration": [
+                {
+                  "fullExpression": "@data.onboarding_progress_bars.id_1.timespan",
+                  "matchedExpression": "@data.onboarding_progress_bars.id_1.timespan",
+                  "type": "data",
+                  "fieldName": "onboarding_progress_bars"
+                }
+              ],
+              "color": [
+                {
+                  "fullExpression": "@data.onboarding_progress_bars.id_1.colour",
+                  "matchedExpression": "@data.onboarding_progress_bars.id_1.colour",
+                  "type": "data",
+                  "fieldName": "onboarding_progress_bars"
+                }
+              ]
+            },
+            "condition": [
+              {
+                "fullExpression": "!@local.ask_po",
+                "matchedExpression": "!@local.ask_po",
+                "type": "local",
+                "fieldName": "ask_po"
+              }
+            ]
+          },
+          "_dynamicDependencies": {
+            "@data.onboarding_progress_bars.id_1.text": [
+              "parameter_list.title"
+            ],
+            "@data.onboarding_progress_bars.id_1.timespan": [
+              "parameter_list.duration"
+            ],
+            "@data.onboarding_progress_bars.id_1.colour": [
+              "parameter_list.color"
+            ],
+            "!@local.ask_po": [
+              "condition"
+            ]
+          }
+        },
+        {
+          "type": "plh_progress_bar",
+          "name": "bar_2",
+          "parameter_list": {
+            "title": "@data.onboarding_progress_bars.id_2.text",
+            "duration": "@data.onboarding_progress_bars.id_2.timespan",
+            "auto_play": "@local.bar_1 == 100",
+            "color": "@data.onboarding_progress_bars.id_2.colour",
+            "show_percentage": "true"
+          },
+          "condition": "!@local.ask_po",
+          "exclude_from_translation": true,
+          "_nested_name": "page_downloading.bar_2",
+          "_dynamicFields": {
+            "parameter_list": {
+              "title": [
+                {
+                  "fullExpression": "@data.onboarding_progress_bars.id_2.text",
+                  "matchedExpression": "@data.onboarding_progress_bars.id_2.text",
+                  "type": "data",
+                  "fieldName": "onboarding_progress_bars"
+                }
+              ],
+              "duration": [
+                {
+                  "fullExpression": "@data.onboarding_progress_bars.id_2.timespan",
+                  "matchedExpression": "@data.onboarding_progress_bars.id_2.timespan",
+                  "type": "data",
+                  "fieldName": "onboarding_progress_bars"
+                }
+              ],
+              "auto_play": [
+                {
+                  "fullExpression": "@local.bar_1 == 100",
+                  "matchedExpression": "@local.bar_1",
+                  "type": "local",
+                  "fieldName": "bar_1"
+                }
+              ],
+              "color": [
+                {
+                  "fullExpression": "@data.onboarding_progress_bars.id_2.colour",
+                  "matchedExpression": "@data.onboarding_progress_bars.id_2.colour",
+                  "type": "data",
+                  "fieldName": "onboarding_progress_bars"
+                }
+              ]
+            },
+            "condition": [
+              {
+                "fullExpression": "!@local.ask_po",
+                "matchedExpression": "!@local.ask_po",
+                "type": "local",
+                "fieldName": "ask_po"
+              }
+            ]
+          },
+          "_dynamicDependencies": {
+            "@data.onboarding_progress_bars.id_2.text": [
+              "parameter_list.title"
+            ],
+            "@data.onboarding_progress_bars.id_2.timespan": [
+              "parameter_list.duration"
+            ],
+            "@local.bar_1": [
+              "parameter_list.auto_play"
+            ],
+            "@data.onboarding_progress_bars.id_2.colour": [
+              "parameter_list.color"
+            ],
+            "!@local.ask_po": [
+              "condition"
+            ]
+          }
+        },
+        {
+          "type": "plh_progress_bar",
+          "name": "bar_3",
+          "action_list": [
+            {
+              "trigger": "completed",
+              "action_id": "set_local",
+              "args": [
+                "bars_done",
+                true
+              ],
+              "_raw": "completed | set_local: bars_done: true"
+            }
+          ],
+          "parameter_list": {
+            "title": "@data.onboarding_progress_bars.id_3.text",
+            "duration": "@data.onboarding_progress_bars.id_3.timespan",
+            "auto_play": "@local.bar_2 == 100",
+            "color": "@data.onboarding_progress_bars.id_3.colour",
+            "show_percentage": "true"
+          },
+          "condition": "!@local.ask_po",
+          "exclude_from_translation": true,
+          "_nested_name": "page_downloading.bar_3",
+          "_dynamicFields": {
+            "parameter_list": {
+              "title": [
+                {
+                  "fullExpression": "@data.onboarding_progress_bars.id_3.text",
+                  "matchedExpression": "@data.onboarding_progress_bars.id_3.text",
+                  "type": "data",
+                  "fieldName": "onboarding_progress_bars"
+                }
+              ],
+              "duration": [
+                {
+                  "fullExpression": "@data.onboarding_progress_bars.id_3.timespan",
+                  "matchedExpression": "@data.onboarding_progress_bars.id_3.timespan",
+                  "type": "data",
+                  "fieldName": "onboarding_progress_bars"
+                }
+              ],
+              "auto_play": [
+                {
+                  "fullExpression": "@local.bar_2 == 100",
+                  "matchedExpression": "@local.bar_2",
+                  "type": "local",
+                  "fieldName": "bar_2"
+                }
+              ],
+              "color": [
+                {
+                  "fullExpression": "@data.onboarding_progress_bars.id_3.colour",
+                  "matchedExpression": "@data.onboarding_progress_bars.id_3.colour",
+                  "type": "data",
+                  "fieldName": "onboarding_progress_bars"
+                }
+              ]
+            },
+            "condition": [
+              {
+                "fullExpression": "!@local.ask_po",
+                "matchedExpression": "!@local.ask_po",
+                "type": "local",
+                "fieldName": "ask_po"
+              }
+            ]
+          },
+          "_dynamicDependencies": {
+            "@data.onboarding_progress_bars.id_3.text": [
+              "parameter_list.title"
+            ],
+            "@data.onboarding_progress_bars.id_3.timespan": [
+              "parameter_list.duration"
+            ],
+            "@local.bar_2": [
+              "parameter_list.auto_play"
+            ],
+            "@data.onboarding_progress_bars.id_3.colour": [
+              "parameter_list.color"
+            ],
+            "!@local.ask_po": [
+              "condition"
+            ]
+          }
+        },
+        {
+          "type": "plh_progress_bar",
+          "name": "bar_4",
+          "action_list": [
+            {
+              "trigger": "on_progress",
+              "action_id": "set_local",
+              "args": [
+                "bar_4_gate",
+                "25"
+              ],
+              "_raw": "on_progress: 25 | set_local: bar_4_gate: 25",
+              "trigger_args": [
+                "25"
+              ]
+            },
+            {
+              "trigger": "on_progress",
+              "action_id": "set_local",
+              "args": [
+                "bar_4_gate",
+                "50"
+              ],
+              "_raw": "on_progress: 50 | set_local: bar_4_gate: 50",
+              "trigger_args": [
+                "50"
+              ]
+            },
+            {
+              "trigger": "on_progress",
+              "action_id": "set_local",
+              "args": [
+                "bar_4_gate",
+                "75"
+              ],
+              "_raw": "on_progress: 75 | set_local: bar_4_gate: 75",
+              "trigger_args": [
+                "75"
+              ]
+            },
+            {
+              "trigger": "on_progress",
+              "action_id": "set_local",
+              "args": [
+                "bar_4_gate",
+                "100"
+              ],
+              "_raw": "on_progress: 95 | set_local: bar_4_gate: 100",
+              "trigger_args": [
+                "95"
+              ]
+            },
+            {
+              "trigger": "completed",
+              "action_id": "set_local",
+              "args": [
+                "show_success_page",
+                true
+              ],
+              "_raw": "completed | set_local: show_success_page: true"
+            }
+          ],
+          "parameter_list": {
+            "title": "@data.onboarding_progress_bars.id_4.text",
+            "duration": "@data.onboarding_progress_bars.id_4.timespan",
+            "auto_play": "@local.bars_done && @local.download_ready",
+            "color": "@data.onboarding_progress_bars.id_4.colour",
+            "show_percentage": "true"
+          },
+          "exclude_from_translation": true,
+          "_nested_name": "page_downloading.bar_4",
+          "_dynamicFields": {
+            "parameter_list": {
+              "title": [
+                {
+                  "fullExpression": "@data.onboarding_progress_bars.id_4.text",
+                  "matchedExpression": "@data.onboarding_progress_bars.id_4.text",
+                  "type": "data",
+                  "fieldName": "onboarding_progress_bars"
+                }
+              ],
+              "duration": [
+                {
+                  "fullExpression": "@data.onboarding_progress_bars.id_4.timespan",
+                  "matchedExpression": "@data.onboarding_progress_bars.id_4.timespan",
+                  "type": "data",
+                  "fieldName": "onboarding_progress_bars"
+                }
+              ],
+              "auto_play": [
+                {
+                  "fullExpression": "@local.bars_done && @local.download_ready",
+                  "matchedExpression": "@local.bars_done",
+                  "type": "local",
+                  "fieldName": "bars_done"
+                },
+                {
+                  "fullExpression": "@local.bars_done && @local.download_ready",
+                  "matchedExpression": "@local.download_ready",
+                  "type": "local",
+                  "fieldName": "download_ready"
+                }
+              ],
+              "color": [
+                {
+                  "fullExpression": "@data.onboarding_progress_bars.id_4.colour",
+                  "matchedExpression": "@data.onboarding_progress_bars.id_4.colour",
+                  "type": "data",
+                  "fieldName": "onboarding_progress_bars"
+                }
+              ]
+            }
+          },
+          "_dynamicDependencies": {
+            "@data.onboarding_progress_bars.id_4.text": [
+              "parameter_list.title"
+            ],
+            "@data.onboarding_progress_bars.id_4.timespan": [
+              "parameter_list.duration"
+            ],
+            "@local.bars_done": [
+              "parameter_list.auto_play"
+            ],
+            "@local.download_ready": [
+              "parameter_list.auto_play"
+            ],
+            "@data.onboarding_progress_bars.id_4.colour": [
+              "parameter_list.color"
+            ]
+          }
+        }
+      ],
+      "_nested_name": "page_downloading",
+      "_dynamicFields": {
+        "condition": [
+          {
+            "fullExpression": "!@local.show_success_page",
+            "matchedExpression": "!@local.show_success_page",
+            "type": "local",
+            "fieldName": "show_success_page"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "!@local.show_success_page": [
+          "condition"
+        ]
+      }
+    },
+    {
+      "type": "template",
+      "name": "download_problem",
+      "value": "onboarding_download_problem",
+      "condition": "@local.bars_done && !@local.download_ready && !!@data.download_problems_data[@local.download_status]",
+      "rows": [
+        {
+          "name": "problem_id",
+          "value": "@local.download_status",
+          "_translations": {
+            "value": {}
+          },
+          "type": "set_variable",
+          "_nested_name": "download_problem.problem_id",
+          "_dynamicFields": {
+            "value": [
+              {
+                "fullExpression": "@local.download_status",
+                "matchedExpression": "@local.download_status",
+                "type": "local",
+                "fieldName": "download_status"
+              }
+            ]
+          },
+          "_dynamicDependencies": {
+            "@local.download_status": [
+              "value"
+            ]
+          }
+        }
+      ],
+      "_nested_name": "download_problem",
+      "_dynamicFields": {
+        "condition": [
+          {
+            "fullExpression": "@local.bars_done && !@local.download_ready && !!@data.download_problems_data[@local.download_status]",
+            "matchedExpression": "@local.bars_done",
+            "type": "local",
+            "fieldName": "bars_done"
+          },
+          {
+            "fullExpression": "@local.bars_done && !@local.download_ready && !!@data.download_problems_data[@local.download_status]",
+            "matchedExpression": "!@local.download_ready",
+            "type": "local",
+            "fieldName": "download_ready"
+          },
+          {
+            "fullExpression": "@local.bars_done && !@local.download_ready && !!@data.download_problems_data[@local.download_status]",
+            "matchedExpression": "!@data.download_problems_data",
+            "type": "data",
+            "fieldName": "download_problems_data"
+          },
+          {
+            "fullExpression": "@local.bars_done && !@local.download_ready && !!@data.download_problems_data[@local.download_status]",
+            "matchedExpression": "@local.download_status",
+            "type": "local",
+            "fieldName": "download_status"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@local.bars_done": [
+          "condition"
+        ],
+        "!@local.download_ready": [
+          "condition"
+        ],
+        "!@data.download_problems_data": [
+          "condition"
+        ],
+        "@local.download_status": [
+          "condition"
+        ]
+      }
+    },
+    {
+      "type": "template",
+      "name": "success",
+      "value": "onboarding_success",
+      "action_list": [
+        {
+          "trigger": "completed",
+          "action_id": "emit",
+          "args": [
+            "completed"
+          ],
+          "_raw": "completed | emit: completed"
+        }
+      ],
+      "condition": "@local.show_success_page && !@global.has_proximal_outcomes",
+      "rows": [],
+      "_nested_name": "success",
+      "_dynamicFields": {
+        "condition": [
+          {
+            "fullExpression": "@local.show_success_page && !@global.has_proximal_outcomes",
+            "matchedExpression": "@local.show_success_page",
+            "type": "local",
+            "fieldName": "show_success_page"
+          },
+          {
+            "fullExpression": "@local.show_success_page && !@global.has_proximal_outcomes",
+            "matchedExpression": "!@global.has_proximal_outcomes",
+            "type": "global",
+            "fieldName": "has_proximal_outcomes"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@local.show_success_page": [
+          "condition"
+        ],
+        "!@global.has_proximal_outcomes": [
+          "condition"
+        ]
+      }
+    },
+    {
+      "type": "template",
+      "name": "success_po",
+      "value": "onboarding_success",
+      "action_list": [
+        {
+          "trigger": "completed",
+          "action_id": "set_field",
+          "args": [
+            "proximal_outcome_time_point",
+            "during"
+          ],
+          "_raw": "completed | set_field: proximal_outcome_time_point: during"
+        },
+        {
+          "trigger": "completed",
+          "action_id": "emit",
+          "args": [
+            "completed"
+          ],
+          "_raw": "completed | emit: completed"
+        }
+      ],
+      "condition": "@local.show_success_page && @global.has_proximal_outcomes",
+      "rows": [],
+      "_nested_name": "success_po",
+      "_dynamicFields": {
+        "condition": [
+          {
+            "fullExpression": "@local.show_success_page && @global.has_proximal_outcomes",
+            "matchedExpression": "@local.show_success_page",
+            "type": "local",
+            "fieldName": "show_success_page"
+          },
+          {
+            "fullExpression": "@local.show_success_page && @global.has_proximal_outcomes",
+            "matchedExpression": "@global.has_proximal_outcomes",
+            "type": "global",
+            "fieldName": "has_proximal_outcomes"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@local.show_success_page": [
+          "condition"
+        ],
+        "@global.has_proximal_outcomes": [
+          "condition"
+        ]
+      }
+    }
+  ],
+  "_source": {
+    "name": "test_onboarding_loading",
+    "path": "onboarding loading.xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/13se24lDZZBBuKvkQekbUwrFPn_81UV9uJ-iff_es2dE"
+  }
+}
