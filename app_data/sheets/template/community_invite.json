@@ -4,12 +4,12 @@
   "status": "released",
   "rows": [
     {
+      "type": "set_variable",
       "name": "course_id",
       "value": "@fields.course_end_current",
       "_translations": {
         "value": {}
       },
-      "type": "set_variable",
       "_nested_name": "course_id",
       "_dynamicFields": {
         "value": [
@@ -30,14 +30,14 @@
     {
       "type": "data_items",
       "name": "invite",
-      "value": "@data.community_invite_fb_data",
+      "value": "@data.community_invite_share_data",
       "parameter_list": {
         "filter": "@item.id == @local.course_id"
       },
       "rows": [
         {
           "type": "image",
-          "name": "fb_image",
+          "name": "ff_image",
           "value": "@item.image",
           "_translations": {
             "value": {}
@@ -48,7 +48,7 @@
             "margin-left: auto",
             "margin-right: auto"
           ],
-          "_nested_name": "invite.fb_image",
+          "_nested_name": "invite.ff_image",
           "_dynamicFields": {
             "value": [
               {
@@ -78,7 +78,7 @@
         },
         {
           "type": "title",
-          "name": "fb_title",
+          "name": "ff_title",
           "value": "@item.title",
           "_translations": {
             "value": {}
@@ -86,7 +86,7 @@
           "parameter_list": {
             "variant": "header"
           },
-          "_nested_name": "invite.fb_title",
+          "_nested_name": "invite.ff_title",
           "_dynamicFields": {
             "value": [
               {
@@ -105,7 +105,7 @@
         },
         {
           "type": "text",
-          "name": "fb_text",
+          "name": "ff_text",
           "value": "@item.text",
           "_translations": {
             "value": {}
@@ -113,7 +113,7 @@
           "parameter_list": {
             "text_align": "center"
           },
-          "_nested_name": "invite.fb_text",
+          "_nested_name": "invite.ff_text",
           "_dynamicFields": {
             "value": [
               {
@@ -127,6 +127,84 @@
           "_dynamicDependencies": {
             "@item.text": [
               "value"
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "name": "ff_video_title",
+          "value": "**@item.video_title**",
+          "_translations": {
+            "value": {}
+          },
+          "parameter_list": {
+            "text_align": "center"
+          },
+          "condition": "!!@item.video_title",
+          "_nested_name": "invite.ff_video_title",
+          "_dynamicFields": {
+            "value": [
+              {
+                "fullExpression": "**@item.video_title**",
+                "matchedExpression": "@item.video_title",
+                "type": "item",
+                "fieldName": "video_title"
+              }
+            ],
+            "condition": [
+              {
+                "fullExpression": "!!@item.video_title",
+                "matchedExpression": "!@item.video_title",
+                "type": "item",
+                "fieldName": "video_title"
+              }
+            ]
+          },
+          "_dynamicDependencies": {
+            "@item.video_title": [
+              "value"
+            ],
+            "!@item.video_title": [
+              "condition"
+            ]
+          }
+        },
+        {
+          "type": "youtube",
+          "name": "ff_video",
+          "value": "@item.youtube_link",
+          "_translations": {
+            "value": {}
+          },
+          "parameter_list": {
+            "orientation": "portrait"
+          },
+          "condition": "!!@item.youtube_link",
+          "_nested_name": "invite.ff_video",
+          "_dynamicFields": {
+            "value": [
+              {
+                "fullExpression": "@item.youtube_link",
+                "matchedExpression": "@item.youtube_link",
+                "type": "item",
+                "fieldName": "youtube_link"
+              }
+            ],
+            "condition": [
+              {
+                "fullExpression": "!!@item.youtube_link",
+                "matchedExpression": "!@item.youtube_link",
+                "type": "item",
+                "fieldName": "youtube_link"
+              }
+            ]
+          },
+          "_dynamicDependencies": {
+            "@item.youtube_link": [
+              "value"
+            ],
+            "!@item.youtube_link": [
+              "condition"
             ]
           }
         },
@@ -151,11 +229,13 @@
             },
             {
               "trigger": "click",
-              "action_id": "go_to_url",
-              "args": [
-                "@item.fb_link"
-              ],
-              "_raw": "click | go_to_url: @item.fb_link"
+              "action_id": "share",
+              "args": [],
+              "_raw": "click | share | text: @item.share_text, dialog_title: @item.share_dialog_title",
+              "params": {
+                "text": "@item.share_text",
+                "dialog_title": "@item.share_dialog_title"
+              }
             },
             {
               "trigger": "click",
@@ -215,24 +295,38 @@
                 }
               },
               "1": {
-                "args": {
-                  "0": [
-                    {
-                      "fullExpression": "@item.fb_link",
-                      "matchedExpression": "@item.fb_link",
-                      "type": "item",
-                      "fieldName": "fb_link"
-                    }
-                  ]
-                },
                 "_raw": [
                   {
-                    "fullExpression": "click | go_to_url: @item.fb_link",
-                    "matchedExpression": "@item.fb_link",
+                    "fullExpression": "click | share | text: @item.share_text, dialog_title: @item.share_dialog_title",
+                    "matchedExpression": "@item.share_text",
                     "type": "item",
-                    "fieldName": "fb_link"
+                    "fieldName": "share_text"
+                  },
+                  {
+                    "fullExpression": "click | share | text: @item.share_text, dialog_title: @item.share_dialog_title",
+                    "matchedExpression": "@item.share_dialog_title",
+                    "type": "item",
+                    "fieldName": "share_dialog_title"
                   }
-                ]
+                ],
+                "params": {
+                  "text": [
+                    {
+                      "fullExpression": "@item.share_text",
+                      "matchedExpression": "@item.share_text",
+                      "type": "item",
+                      "fieldName": "share_text"
+                    }
+                  ],
+                  "dialog_title": [
+                    {
+                      "fullExpression": "@item.share_dialog_title",
+                      "matchedExpression": "@item.share_dialog_title",
+                      "type": "item",
+                      "fieldName": "share_dialog_title"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -248,9 +342,13 @@
               "action_list.0._raw",
               "action_list.0.params.clicked_ts"
             ],
-            "@item.fb_link": [
-              "action_list.1.args.0",
-              "action_list.1._raw"
+            "@item.share_text": [
+              "action_list.1._raw",
+              "action_list.1.params.text"
+            ],
+            "@item.share_dialog_title": [
+              "action_list.1._raw",
+              "action_list.1.params.dialog_title"
             ]
           }
         },
@@ -352,10 +450,10 @@
       "_dynamicFields": {
         "value": [
           {
-            "fullExpression": "@data.community_invite_fb_data",
-            "matchedExpression": "@data.community_invite_fb_data",
+            "fullExpression": "@data.community_invite_share_data",
+            "matchedExpression": "@data.community_invite_share_data",
             "type": "data",
-            "fieldName": "community_invite_fb_data"
+            "fieldName": "community_invite_share_data"
           }
         ],
         "parameter_list": {
@@ -376,7 +474,7 @@
         }
       },
       "_dynamicDependencies": {
-        "@data.community_invite_fb_data": [
+        "@data.community_invite_share_data": [
           "value"
         ],
         "@item.id": [
@@ -394,6 +492,6 @@
     "url": "https://docs.google.com/spreadsheets/d/1qttoCYUVVPA5ENRWaxen385O4pKai_NQoau8mqcWGdA"
   },
   "_overrides": {
-    "comm_invite_ab_comm_inv_share": "@fields.ab_mode_comm_inv == \"all_share\" || (@fields.ab_mode_comm_inv == \"test\" && @fields.ab_arm_comm_inv == \"share\")"
+    "comm_invite_ab_comm_inv_fb": "@fields.ab_mode_comm_inv == \"all_fb\" || (@fields.ab_mode_comm_inv == \"test\" && @fields.ab_arm_comm_inv == \"fb\")"
   }
 }

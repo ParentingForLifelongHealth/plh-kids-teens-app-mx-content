@@ -4,39 +4,54 @@
   "status": "released",
   "rows": [
     {
+      "type": "set_variable",
       "name": "course_id",
       "value": "@fields.course_end_current"
     },
     {
       "type": "begin_data_items",
       "name": "invite",
-      "value": "@data.community_invite_fb_data",
+      "value": "@data.community_invite_share_data",
       "parameter_list": "filter: @item.id == @local.course_id;"
     },
     {
       "type": "image",
-      "name": "fb_image",
+      "name": "ff_image",
       "value": "@item.image",
       "condition": "!!@item.image",
       "style_list": "width: 96px; margin-left: auto; margin-right: auto;"
     },
     {
       "type": "title",
-      "name": "fb_title",
+      "name": "ff_title",
       "value": "@item.title",
       "parameter_list": "variant: header;"
     },
     {
       "type": "text",
-      "name": "fb_text",
+      "name": "ff_text",
       "value": "@item.text",
       "parameter_list": "text_align: center;"
+    },
+    {
+      "type": "text",
+      "name": "ff_video_title",
+      "value": "**@item.video_title**",
+      "parameter_list": "text_align: center;",
+      "condition": "!!@item.video_title"
+    },
+    {
+      "type": "youtube",
+      "name": "ff_video",
+      "value": "@item.youtube_link",
+      "parameter_list": "orientation: portrait;\n",
+      "condition": "!!@item.youtube_link"
     },
     {
       "type": "button",
       "name": "button_main",
       "value": "@item.share_button",
-      "action_list": "click | set_data | _list_id: course_end_pop_up_tracking, _id: @local.course_id, clicked_ts: @calc(now());\nclick | go_to_url: @item.fb_link;\nclick | emit: completed;",
+      "action_list": "click | set_data | _list_id: course_end_pop_up_tracking, _id: @local.course_id, clicked_ts: @calc(now());\nclick | share | text: @item.share_text, dialog_title: @item.share_dialog_title;\nclick | emit: completed;",
       "parameter_list": "style: navigation;"
     },
     {

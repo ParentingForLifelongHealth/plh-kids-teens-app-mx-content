@@ -17,9 +17,9 @@
           "action_id": "set_field",
           "args": [
             "ab_arm_comm_inv",
-            "@calc(pick_random([\"fb\",\"share\"]))"
+            "@calc(pick_random([\"share\",\"fb\"]))"
           ],
-          "_raw": "set_field: ab_arm_comm_inv: @calc(pick_random([\"fb\",\"share\"]))"
+          "_raw": "set_field: ab_arm_comm_inv: @calc(pick_random([\"share\",\"fb\"]))"
         },
         {
           "trigger": "click",

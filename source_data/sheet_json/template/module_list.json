@@ -4,39 +4,32 @@
   "status": "released",
   "rows": [
     {
-      "name": "current_module_id"
-    },
-    {
-      "name": "has_completed",
+      "name": "uncompleted_core_course_count",
       "value": 0
     },
     {
-      "name": "has_core_course",
-      "value": 0
-    },
-    {
-      "name": "courses_not_done"
-    },
-    {
-      "name": "has_other_course"
+      "name": "core_counted"
     },
     {
       "type": "data_items",
+      "name": "count_core_courses",
       "value": "@data.courses",
-      "action_list": "data_changed | set_local : has_core_course: @items.length;",
+      "action_list": "data_changed | set_local : uncompleted_core_course_count: @items.length; data_changed | set_local : core_counted: true;",
       "parameter_list": "filter: @item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))"
     },
     {
-      "type": "data_items",
+      "type": "begin_data_items",
+      "name": "core_courses",
       "value": "@data.courses",
-      "action_list": "data_changed | set_local : has_other_course: @items.length;",
-      "parameter_list": "filter: !@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship));"
+      "parameter_list": "filter: @item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship));",
+      "condition": "@local.uncompleted_core_course_count > 0",
+      "exclude_from_translation": true
     },
     {
       "type": "begin_display_group",
       "name": "core_title",
       "parameter_list": "style: column",
-      "condition": "@local.has_core_course > 0"
+      "condition": "@item._first"
     },
     {
       "type": "title",
@@ -47,41 +40,10 @@
     {
       "type": "text",
       "value": "@global.unlock_course_text",
-      "condition": "!!@global.unlock_course_text",
-      "style_list": "margin-bottom: -8px;"
+      "condition": "!!@global.unlock_course_text"
     },
     {
       "type": "end_display_group"
-    },
-    {
-      "type": "begin_display_group",
-      "name": "unlocked_title",
-      "parameter_list": "style: column",
-      "condition": "@local.has_core_course == 0 && @local.has_other_course > 0"
-    },
-    {
-      "type": "title",
-      "value": "@global.all_unlock_course_title",
-      "condition": "!!@global.all_unlock_course_title",
-      "style_list": "margin-top: var(--small-padding)"
-    },
-    {
-      "type": "text",
-      "value": "@global.all_unlock_course_text",
-      "condition": "!!@global.all_unlock_course_text",
-      "style_list": "margin-bottom: -8px;"
-    },
-    {
-      "type": "end_display_group"
-    },
-    {
-      "type": "begin_data_items",
-      "name": "core_courses",
-      "value": "@data.courses",
-      "parameter_list": "filter: @item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship));",
-      "condition": "@local.has_core_course > 0",
-      "exclude_from_translation": true,
-      "comments": "filter: @item.core && !@item.completed;"
     },
     {
       "type": "begin_template",
@@ -110,39 +72,36 @@
       "exclude_from_translation": true
     },
     {
+      "type": "begin_data_items",
+      "name": "other_courses_locked",
+      "value": "@data.courses",
+      "parameter_list": "filter: !@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship));",
+      "condition": "@local.uncompleted_core_course_count > 0",
+      "exclude_from_translation": true
+    },
+    {
       "type": "begin_display_group",
-      "name": "upcoming_title",
+      "name": "other_locked_title",
       "parameter_list": "style: column",
-      "condition": "@local.has_core_course > 0 && @local.has_other_course > 0 && (!!@global.lock_course_title || !!@global.lock_course_text)"
+      "condition": "@item._first && (!!@global.lock_course_title || !!@global.lock_course_text)"
     },
     {
       "type": "title",
       "value": "@global.lock_course_title",
-      "condition": "!!@global.lock_course_title",
-      "style_list": "margin-top: var(--small-padding)"
+      "condition": "!!@global.lock_course_title"
     },
     {
       "type": "text",
       "value": "@global.lock_course_text",
-      "condition": "!!@global.lock_course_text",
-      "style_list": "margin-bottom: -8px;"
+      "condition": "!!@global.lock_course_text"
     },
     {
       "type": "end_display_group"
     },
     {
-      "type": "begin_data_items",
-      "name": "other_courses",
-      "value": "@data.courses",
-      "parameter_list": "filter: !@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship));",
-      "exclude_from_translation": true,
-      "comments": "filter: !@item.core && !@item.completed;"
-    },
-    {
       "type": "begin_template",
       "value": "module_group",
-      "exclude_from_translation": true,
-      "comments": "filter: !@item.core && [@local.courses_not_done].includes(@item.id)"
+      "exclude_from_translation": true
     },
     {
       "name": "course",
@@ -159,7 +118,61 @@
     },
     {
       "name": "all_locked",
-      "value": "(@local.has_core_course > 0)"
+      "value": true
+    },
+    {
+      "type": "end_template",
+      "exclude_from_translation": true
+    },
+    {
+      "type": "end_data_items",
+      "exclude_from_translation": true
+    },
+    {
+      "type": "begin_data_items",
+      "name": "other_courses_unlocked",
+      "value": "@data.courses",
+      "parameter_list": "filter: !@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship));",
+      "condition": "@local.core_counted && @local.uncompleted_core_course_count == 0",
+      "exclude_from_translation": true
+    },
+    {
+      "type": "begin_display_group",
+      "name": "other_unlocked_title",
+      "parameter_list": "style: column",
+      "condition": "@item._first"
+    },
+    {
+      "type": "title",
+      "value": "@global.all_unlock_course_title",
+      "condition": "!!@global.all_unlock_course_title",
+      "style_list": "margin-top: var(--small-padding)"
+    },
+    {
+      "type": "text",
+      "value": "@global.all_unlock_course_text",
+      "condition": "!!@global.all_unlock_course_text"
+    },
+    {
+      "type": "end_display_group"
+    },
+    {
+      "type": "begin_template",
+      "value": "module_group",
+      "exclude_from_translation": true
+    },
+    {
+      "name": "course",
+      "value": "@item.id",
+      "exclude_from_translation": true
+    },
+    {
+      "name": "course_title",
+      "value": "@item.title"
+    },
+    {
+      "name": "course_image",
+      "value": "@item.image_asset"
     },
     {
       "type": "end_template",
@@ -174,8 +187,7 @@
       "name": "completed_courses",
       "value": "@data.courses",
       "parameter_list": "filter: !!@item.completed",
-      "exclude_from_translation": true,
-      "comments": "filter: !([@local.courses_list].includes(@item.id))"
+      "exclude_from_translation": true
     },
     {
       "type": "begin_display_group",
@@ -194,8 +206,7 @@
       "condition": "!!@global.complete_course_text"
     },
     {
-      "type": "end_display_group",
-      "comments": "filter: !([@local.courses_not_done].includes(@item.id))"
+      "type": "end_display_group"
     },
     {
       "type": "begin_template",

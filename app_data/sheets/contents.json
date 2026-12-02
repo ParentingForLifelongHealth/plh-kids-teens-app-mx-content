@@ -3536,6 +3536,9 @@
       "_metadata": {
         "channel_1_value": {
           "type": "number"
+        },
+        "channel_2_value": {
+          "type": "number"
         }
       }
     },
@@ -8172,9 +8175,9 @@
         "url": "https://docs.google.com/spreadsheets/d/13MITRQ3ltpZObRU8Nr3_D-gc-bVX2SvKt1NO-IngD-I"
       }
     },
-    "community_invite_global": {
+    "course_end_pop_up_global": {
       "flow_type": "global",
-      "flow_name": "community_invite_global",
+      "flow_name": "course_end_pop_up_global",
       "_source": {
         "name": "kids_teens_mx",
         "path": "templates/MX community_invitation_pop_up.xlsx",
@@ -8507,12 +8510,12 @@
     }
   },
   "template": {
-    "comm_invite_ab_comm_inv_share": {
+    "comm_invite_ab_comm_inv_fb": {
       "flow_type": "template",
       "flow_subtype": "ab_testing",
-      "flow_name": "comm_invite_ab_comm_inv_share",
+      "flow_name": "comm_invite_ab_comm_inv_fb",
       "override_target": "community_invite",
-      "override_condition": "@fields.ab_mode_comm_inv == \"all_share\" || (@fields.ab_mode_comm_inv == \"test\" && @fields.ab_arm_comm_inv == \"share\")",
+      "override_condition": "@fields.ab_mode_comm_inv == \"all_fb\" || (@fields.ab_mode_comm_inv == \"test\" && @fields.ab_arm_comm_inv == \"fb\")",
       "comment": "B replaces A when the mode is all_B, or the mode is \"test\" and the user's arm is B. \n\nthe condition should be\n@global.ab_mode_ID == \"all_B\" || (@global.ab_mode_ID == \"test\" && @fields.ab_arm_ID == \"B\")\nbut override conditions can only use @fields, so new need to copy the mode global into a field on each app start as defined in the sheet ab_test_assignment_ID",
       "_source": {
         "name": "ab_test_community_invite",
@@ -8669,7 +8672,7 @@
         "url": "https://docs.google.com/spreadsheets/d/1qttoCYUVVPA5ENRWaxen385O4pKai_NQoau8mqcWGdA"
       },
       "_overrides": {
-        "comm_invite_ab_comm_inv_share": "@fields.ab_mode_comm_inv == \"all_share\" || (@fields.ab_mode_comm_inv == \"test\" && @fields.ab_arm_comm_inv == \"share\")"
+        "comm_invite_ab_comm_inv_fb": "@fields.ab_mode_comm_inv == \"all_fb\" || (@fields.ab_mode_comm_inv == \"test\" && @fields.ab_arm_comm_inv == \"fb\")"
       }
     },
     "confirm_exit": {

@@ -197,7 +197,7 @@
       "type": "image",
       "name": "error_profile_image",
       "value": "@global.onboarding_no_connection_image",
-      "condition": "!!@global.onboarding_error_image",
+      "condition": "!!@global.onboarding_no_connection_image",
       "style_list": "width: 48px;\nheight: 48px;"
     },
     {
@@ -311,6 +311,73 @@
       "type": "button",
       "name": "button_retry",
       "value": "@global.onboarding_error_button_text",
+      "action_list": "click | asset_pack: download: @local.asset_pack_id;",
+      "parameter_list": "style: navigation;"
+    },
+    {
+      "type": "end_display_group"
+    },
+    {
+      "type": "end_display_group"
+    },
+    {
+      "type": "begin_display_group",
+      "name": "page_no_space",
+      "parameter_list": "style: column;\nsticky: bottom;",
+      "condition": "@local.download_status == \"insufficient_storage\"",
+      "style_list": "background: #ffffff;\nborder-radius: 12px 12px 0 0;\nbox-shadow: 0 -4px 16px rgba(0, 0, 0, 0.12);\npadding: 16px 24px !important;\nmargin-top: 12px;\nposition: relative;\nz-index: 10;\njustify-items: center;"
+    },
+    {
+      "type": "image",
+      "name": "error_profile_image",
+      "value": "@global.onboarding_no_space_image",
+      "condition": "!!@global.onboarding_no_space_image",
+      "style_list": "width: 48px;\nheight: 48px;"
+    },
+    {
+      "type": "title",
+      "name": "error_profile_title",
+      "value": "@global.onboarding_no_space_title",
+      "parameter_list": "variant: header"
+    },
+    {
+      "type": "text",
+      "name": "error_profile_text",
+      "value": "@global.onboarding_no_space_text",
+      "parameter_list": "text_align: center"
+    },
+    {
+      "type": "begin_display_group",
+      "name": "what_to_do",
+      "parameter_list": "style: column;",
+      "style_list": "background: #F8F9FA;\nborder-radius: 16px;"
+    },
+    {
+      "type": "text",
+      "name": "error_help_title",
+      "value": "@global.onboarding_no_space_troubleshoot_title",
+      "parameter_list": "text_align: center",
+      "style_list": "font-size: 12px;\nfont-weight: 700;\nletter-spacing: 0.07em;\ntext-transform: uppercase;\ncolor: var(--nk-muted);"
+    },
+    {
+      "type": "text",
+      "name": "error_help",
+      "value": "@global.onboarding_no_space_troubleshoot",
+      "parameter_list": "text_align: center"
+    },
+    {
+      "type": "end_display_group"
+    },
+    {
+      "type": "begin_display_group",
+      "name": "dg_footer",
+      "parameter_list": "sticky: bottom;",
+      "style_list": "padding: 12px 24px;"
+    },
+    {
+      "type": "button",
+      "name": "button_retry",
+      "value": "@global.onboarding_no_space_button_text",
       "action_list": "click | asset_pack: download: @local.asset_pack_id;",
       "parameter_list": "style: navigation;"
     },

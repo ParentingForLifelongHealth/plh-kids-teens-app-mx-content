@@ -9,7 +9,7 @@
       "lifecycle_event": "app_start",
       "priority": 0,
       "condition_list": "!@fields.ab_arm_comm_inv",
-      "action_list": "set_field: ab_arm_comm_inv: @calc(pick_random([\"fb\",\"share\"]));\nset_field: ab_assigned_at_comm_inv: @calc(now().toISOString());",
+      "action_list": "set_field: ab_arm_comm_inv: @calc(pick_random([\"share\",\"fb\"]));\nset_field: ab_assigned_at_comm_inv: @calc(now().toISOString());",
       "test": "Response scale in goal and proximal outcome questions",
       "arms": "fb\nshare",
       "comment": "Runs on every app start, before onboarding (priority 0), only while the user has no arm, so the arm is drawn once and never changes. Everyone gets an arm even while the mode is off, so the test can be switched on remotely later. No | or || in the action (it would be cut). For an unequal split repeat an arm: [\"A\",\"A\",\"B\"] = 2:1."
