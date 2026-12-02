@@ -8,7 +8,8 @@
     {
       "id": "emergencias_911",
       "type": "emergency",
-      "name": "Teléfono para emergencias",
+      "name": "Servicios de emergencias",
+      "description": "Llama para recibir atención inmediata.",
       "channel_1_type": "phone",
       "channel_1_value": 911,
       "channel_1_hours": "24/7"
@@ -17,7 +18,7 @@
       "id": "procuraduria_nna",
       "type": "contact",
       "name": "Procuraduría de Protección a Niñas, Niños y Adolescentes",
-      "description": "Atención al reporte de maltrato infantil, asesoría jurídica y medidas de protección.\nBusca la información de contacto de las oficinas en tu estado.",
+      "description": "Atención al reporte de maltrato infantil, asesoría jurídica y medidas de protección.\nBusca la información de contacto de las oficinas en tu estado en esta liga:",
       "channel_1_type": "website",
       "channel_1_value": "https://portusderechos.dif.gob.mx/mapas/"
     },
@@ -25,15 +26,15 @@
       "id": "te_protejo",
       "type": "contact",
       "name": "Te protejo México - Línea de Reporte",
-      "description": "Plataforma para reportar situaciones de violencia sexual en contra de personas menores de 18 años de edad.\nServicio anónimo y gratuito.",
+      "description": "Plataforma para reportar situaciones de violencia sexual en contra de personas menores de 18 años de edad, tales como: contenido de internet, trata de personas o prostitución, ciberacoso, grooming, entre otras.\nServicio anónimo y gratuito.",
       "channel_1_type": "website",
       "channel_1_value": "https://teprotejomexico.org/"
     },
     {
       "id": "alumbra",
       "type": "contact",
-      "name": "Alumbra",
-      "description": "Consulta para saber dónde puedes denunciar y qué organizaciones te pueden acompañar en el proceso.",
+      "name": "Alumbra - Acompañamiento y denuncia de casos",
+      "description": "Consulta para saber dónde puedes denunciar diferentes situaciones de abuso.\nConoce organizaciones que pueden acompañarte y asesorarte desde tu localidad.",
       "channel_1_type": "website",
       "channel_1_value": "https://alumbramx.org/acompanamiento-y-denuncia-de-casos/"
     },
@@ -41,49 +42,70 @@
       "id": "linea_mujeres",
       "type": "contact",
       "name": "Línea de las Mujeres",
-      "description": "Llama para recibir atención inmediata, orientación jurídica y psicológica.\nGratuita y confidencial.",
+      "description": "Llama y marca la opción 1 para recibir atención inmediata, orientación jurídica y psicológica si sufres violencia de cualquier tipo.\nEs un servicio gratuito y confidencial.",
       "channel_1_type": "phone",
       "channel_1_value": "079",
       "channel_1_hours": "24/7"
     },
     {
-      "id": "red_nacional_refugios",
+      "id": "red_refugios",
       "type": "contact",
       "name": "Red Nacional de Refugios",
       "description": "Servicios especializados de prevención, atención, protección y acompañamiento.\nRecursos para identificar las señales de violencia.",
+      "location_exclude_list": [
+        "ciudad_de_méxico"
+      ],
+      "channel_1_type": "phone",
+      "channel_1_value": "800 822 4460",
+      "channel_1_hours": "24/7",
+      "channel_2_type": "whatsapp",
+      "channel_2_value": 5564733004,
+      "channel_3_type": "website",
+      "channel_3_value": "https://rednacionalderefugios.org.mx/linea-de-ayuda/"
+    },
+    {
+      "id": "red_refugios_cdmx",
+      "type": "contact",
+      "name": "Red Nacional de Refugios",
+      "description": "Servicios especializados de prevención, atención, protección y acompañamiento.\nRecursos para identificar las señales de violencia.",
+      "location_list": [
+        "ciudad_de_méxico"
+      ],
       "channel_1_type": "phone",
       "channel_1_value": "55 56 74 96 95",
       "channel_1_hours": "24/7",
-      "channel_2_type": "phone",
-      "channel_2_value": "55 52 43 64 32",
-      "channel_3_type": "phone",
-      "channel_3_value": "800 822 4460",
-      "channel_3_label": "Lada nacional gratuita",
-      "notes": "WhatsApp: 💬 55 64 73 30 04\n\nSitio web: [rednacionalderefugios.org.mx](https://rednacionalderefugios.org.mx/linea-de-ayuda/)"
+      "channel_2_type": "whatsapp",
+      "channel_2_value": 5564733004,
+      "channel_3_type": "website",
+      "channel_3_value": "https://rednacionalderefugios.org.mx/linea-de-ayuda/"
     },
     {
-      "id": "acoso_sexual",
-      "type": "resource",
-      "name": "Qué hacer en casos de acoso sexual",
-      "description": "Información sobre cómo identificar casos de hostigamiento o acoso sexual y qué hacer.",
-      "channel_1_type": "website",
-      "channel_1_value": "http://cerotolerancia.inmujeres.gob.mx/#quehago"
-    },
-    {
-      "id": "gendes",
+      "id": "linea_gendes",
       "type": "contact",
-      "name": "GENDES",
-      "description": "Escribe o llama por WhatsApp o teléfono, sin costo.",
-      "channel_1_type": "phone",
+      "name": "Línea GENDES",
+      "description": "Escucha confidencial y apoyo emocional para hombres que sienten enojo, frustración, tristeza, presión o agobio, o que temen actuar de forma violenta.\nEscribe por WhatsApp o llama, sin costo.",
+      "channel_1_type": "whatsapp",
       "channel_1_value": "55 4757 9288",
       "channel_1_hours": "24/7",
-      "notes": "Si quieres identificar, reconocer y detener tus ejercicios de violencia, y desarrollar formas alternativas de resolver conflictos.\n\nSitio web: [gendes.org.mx](https://gendes.org.mx/nuestra_labor.html#atencion)"
+      "channel_2_type": "phone",
+      "channel_2_value": "55 4757 9288"
+    },
+    {
+      "id": "curso_gendes",
+      "type": "resource",
+      "name": "Programa Hombres Trabajando(se)",
+      "description": "Programa para aprender a identificar, reconocer y detener tus ejercicios de violencia y a desarrollar formas alternativas de resolver conflictos.\nUn espacio seguro para hombres, 24 sesiones una vez a la semana.",
+      "location_list": [
+        "ciudad_de_méxico"
+      ],
+      "channel_1_type": "website",
+      "channel_1_value": "https://gendes.org.mx/nuestra_labor.html#atencion"
     },
     {
       "id": "guardia_nacional_088",
       "type": "contact",
-      "name": "Guardia Nacional",
-      "description": "Atención ciudadana y denuncia de delitos.",
+      "name": "Atención Ciudadana - Guardia Nacional",
+      "description": "Servicio gratuito y confidencial para denunciar posibles delitos o faltas administrativas, o emergencias o incidentes ocurridos en carreteras y zonas de peaje de todo el país.",
       "channel_1_type": "phone",
       "channel_1_value": "088"
     },
@@ -91,39 +113,38 @@
       "id": "denuncia_anonima_089",
       "type": "contact",
       "name": "Denuncia Anónima",
-      "description": "Extorsión y otros delitos.",
+      "description": "Si eres víctima o testigo de delitos como secuestro, violencia intrafamiliar, trata de personas, extorsión, venta de drogas, entre otros, haz tu denuncia de forma anónima.",
       "channel_1_type": "phone",
-      "channel_1_value": "089"
+      "channel_1_value": "089",
+      "channel_1_hours": 46227
     },
     {
       "id": "fgr_cedac",
       "type": "contact",
       "name": "Fiscalía General de la República",
-      "description": "Centro de Denuncia y Atención Ciudadana (CEDAC).",
+      "description": "Denuncia o recibe orientación sobre delitos del orden federal, tales como: delincuencia organizada, narcotráfico, trata de personas, desaparición forzada, delitos electorales o ambientales, entre otros.\nCanaliza reportes e información sobre personas desaparecidas y activaciones de Alerta Amber.",
       "channel_1_type": "phone",
-      "channel_1_value": "800 00 85 400"
+      "channel_1_value": "800 00 85 400",
+      "channel_1_hours": 46227,
+      "channel_2_type": "website",
+      "channel_2_value": "https://fiscanet.fgr.org.mx/"
     },
     {
       "id": "linea_de_la_vida",
       "type": "contact",
       "name": "Línea de la Vida",
-      "description": "Para recibir orientación, apoyo emocional y atención en crisis.",
+      "description": "Apoyo inmediato de psicólogos y especialistas ante ansiedad, depresión, tristeza profunda o pensamientos suicidas.\nAcompañamiento para personas que buscan dejar o reducir el consumo de alcohol, tabaco u otras sustancias.\nServicio gratuito y confidencial.",
       "channel_1_type": "phone",
       "channel_1_value": "800 911 2000",
-      "channel_1_hours": "24/7"
-    },
-    {
-      "id": "unam_atencion_psicologica",
-      "type": "contact",
-      "name": "Línea de Atención Psicológica UNAM",
-      "channel_1_type": "phone",
-      "channel_1_value": "55 5025 0855"
+      "channel_1_hours": "24/7",
+      "channel_2_type": "website",
+      "channel_2_value": "https://www.gob.mx/lineadelavida"
     },
     {
       "id": "saptel",
       "type": "contact",
-      "name": "Sistema Nacional de Apoyo, Consejo Psicológico e Intervención en Crisis por Teléfono (SAPTEL)",
-      "description": "Atención gratuita.",
+      "name": "SAPTEL",
+      "description": "Sistema Nacional de Apoyo, Consejo Psicológico e Intervención en Crisis por Teléfono.\nContención inmediata ante ataques de ansiedad, depresión severa, duelos o pensamientos suicidas.\nAcompañamiento y orientación psicológica.\nAtención gratuita y confidencial.",
       "channel_1_type": "phone",
       "channel_1_value": "55 5259 8121",
       "channel_1_hours": "24/7"
@@ -131,36 +152,48 @@
     {
       "id": "inprf_cdmx",
       "type": "contact",
-      "name": "Instituto Nacional de Psiquiatría",
-      "description": "Estrés, ansiedad, cualquier crisis emocional o situaciones de emergencia.",
+      "name": "Línea de apoyo - Instituto Nacional de Psiquiatría",
+      "description": "Brinda orientación psicológica a distancia ante estrés agudo, ansiedad o crisis emocionales.\nPermite agendar, consultar o cancelar citas para atención psiquiátrica o psicológica presencial en sus instalaciones de Tlalpan, Ciudad de México.",
       "location_list": [
         "ciudad_de_méxico"
       ],
       "channel_1_type": "phone",
-      "channel_1_value": "55 4160 5372"
+      "channel_1_value": "55 4160 5372",
+      "channel_1_hours": 46227
     },
     {
       "id": "inprf",
       "type": "contact",
-      "name": "Instituto Nacional de Psiquiatría",
-      "description": "Estrés, ansiedad, cualquier crisis emocional o situaciones de emergencia.",
+      "name": "Línea de apoyo - Instituto Nacional de Psiquiatría",
+      "description": "Brinda orientación psicológica a distancia ante estrés agudo, ansiedad o crisis emocionales.",
       "location_exclude_list": [
         "ciudad_de_méxico"
       ],
       "channel_1_type": "phone",
-      "channel_1_value": "55 4160 3282"
+      "channel_1_value": "55 4160 3282",
+      "channel_1_hours": 46227
     },
     {
       "id": "planned_parenthood",
       "type": "resource",
+      "name": "Hablar de sexo y sexualidad - Planned Parenthood",
+      "description": "Aprende cómo darle a tu hija o hijo información útil, fáctica y apropiada para su edad según tu escala de valores.",
       "channel_1_type": "website",
       "channel_1_value": "https://www.plannedparenthood.org/es/temas-de-salud/para-padres/sexo-y-sexualidad"
+    },
+    {
+      "id": "sexualidad_ati",
+      "type": "resource",
+      "name": "Sexualidad ATI - Educación Integral en Sexualidad",
+      "description": "Artículos, guías y materiales recomendados para acompañar la educación sexual desde distintos roles: como madre, padre, docente, cuidador o profesional de la comunidad.",
+      "channel_1_type": "website",
+      "channel_1_value": "https://www.sexualidadati.com/familias"
     },
     {
       "id": "pantallas_amigas",
       "type": "resource",
       "name": "Pantallas amigas",
-      "description": "Recursos para seguridad en línea.",
+      "description": "Recursos educativos o videos sobre diversos temas de seguridad en línea, como ciberbullying, privacidad, redes sociales, etc.\nGuías de control parental para familias o docentes.",
       "channel_1_type": "website",
       "channel_1_value": "https://www.pantallasamigas.net/"
     },
@@ -168,7 +201,7 @@
       "id": "alas_y_raices",
       "type": "resource",
       "name": "Programa Alas y Raíces",
-      "description": "Encuentra libros gratuitos en línea.",
+      "description": "Librero digital: encuentra libros, audiolibros y cuadernillos de actividades.\nRecursos gratuitos en línea y descargables.",
       "channel_1_type": "website",
       "channel_1_value": "https://alasyraices.gob.mx/librerogeneral.html"
     },
@@ -176,14 +209,15 @@
       "id": "leoteca",
       "type": "resource",
       "name": "Leoteca",
-      "description": "Libros y cuentos gratuitos en línea.",
+      "description": "Encuentra libros y cuentos recomendados para la edad de tu niña, niño o adolescente.\nRecursos gratuitos en línea.",
       "channel_1_type": "website",
       "channel_1_value": "https://www.leoteca.es/"
     },
     {
       "id": "recursos_aprendizaje",
       "type": "resource",
-      "name": "Recursos de aprendizaje en línea",
+      "name": "@prende.mx",
+      "description": "Encuentra recursos educativos en línea.",
       "channel_1_type": "website",
       "channel_1_value": "https://aprende.gob.mx/"
     },
@@ -191,6 +225,7 @@
       "id": "alcoholicos_anonimos",
       "type": "contact",
       "name": "Alcohólicos Anónimos",
+      "description": "Si tú o alguien que conoces tiene problemas con el consumo de alcohol.\nRecibe ayuda e información sobre grupos de apoyo mutuo en todo México.",
       "channel_1_type": "phone",
       "channel_1_value": "800 216 92 31",
       "channel_2_type": "website",
@@ -200,16 +235,9 @@
       "id": "familia_y_adicciones",
       "type": "contact",
       "name": "Familia y Adicciones",
-      "description": "Ayuda para familiares de consumidores de alcohol y drogas.",
+      "description": "Programa en línea de orientación para las personas que están preocupadas por el consumo de alcohol o drogas de algún integrante de su familia.",
       "channel_1_type": "website",
       "channel_1_value": "https://familiayadicciones.org.mx/"
-    },
-    {
-      "id": "paadd",
-      "type": "contact",
-      "name": "Programa de Ayuda para el Abuso de Drogas y Depresión",
-      "channel_1_type": "website",
-      "channel_1_value": "https://paadd.mx/"
     }
   ],
   "_source": {
@@ -219,6 +247,9 @@
   },
   "_metadata": {
     "channel_1_value": {
+      "type": "number"
+    },
+    "channel_2_value": {
       "type": "number"
     }
   }

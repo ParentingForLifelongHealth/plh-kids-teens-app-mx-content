@@ -1,0 +1,21 @@
+{
+  "flow_type": "global",
+  "flow_name": "course_end_pop_up_global",
+  "status": "released",
+  "rows": [
+    {
+      "type": "declare_global_constant",
+      "name": "course_end_pop_up_template",
+      "value": "community_invite",
+      "_translations": {
+        "value": {}
+      },
+      "exclude_from_translation": true
+    }
+  ],
+  "_source": {
+    "name": "kids_teens_mx",
+    "path": "templates/MX community_invitation_pop_up.xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/1qttoCYUVVPA5ENRWaxen385O4pKai_NQoau8mqcWGdA"
+  }
+}

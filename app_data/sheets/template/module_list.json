@@ -4,34 +4,19 @@
   "status": "released",
   "rows": [
     {
-      "name": "current_module_id",
-      "type": "set_variable",
-      "_nested_name": "current_module_id"
-    },
-    {
-      "name": "has_completed",
+      "name": "uncompleted_core_course_count",
       "value": 0,
       "type": "set_variable",
-      "_nested_name": "has_completed"
+      "_nested_name": "uncompleted_core_course_count"
     },
     {
-      "name": "has_core_course",
-      "value": 0,
+      "name": "core_counted",
       "type": "set_variable",
-      "_nested_name": "has_core_course"
-    },
-    {
-      "name": "courses_not_done",
-      "type": "set_variable",
-      "_nested_name": "courses_not_done"
-    },
-    {
-      "name": "has_other_course",
-      "type": "set_variable",
-      "_nested_name": "has_other_course"
+      "_nested_name": "core_counted"
     },
     {
       "type": "data_items",
+      "name": "count_core_courses",
       "value": "@data.courses",
       "_translations": {
         "value": {}
@@ -41,17 +26,25 @@
           "trigger": "data_changed",
           "action_id": "set_local",
           "args": [
-            "has_core_course",
+            "uncompleted_core_course_count",
             "@items.length"
           ],
-          "_raw": "data_changed | set_local : has_core_course: @items.length"
+          "_raw": "data_changed | set_local : uncompleted_core_course_count: @items.length"
+        },
+        {
+          "trigger": "data_changed",
+          "action_id": "set_local",
+          "args": [
+            "core_counted",
+            true
+          ],
+          "_raw": "data_changed | set_local : core_counted: true"
         }
       ],
       "parameter_list": {
         "filter": "@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))"
       },
-      "name": "data_items_7",
-      "_nested_name": "data_items_7",
+      "_nested_name": "count_core_courses",
       "_dynamicFields": {
         "value": [
           {
@@ -227,426 +220,115 @@
     },
     {
       "type": "data_items",
-      "value": "@data.courses",
-      "_translations": {
-        "value": {}
-      },
-      "action_list": [
-        {
-          "trigger": "data_changed",
-          "action_id": "set_local",
-          "args": [
-            "has_other_course",
-            "@items.length"
-          ],
-          "_raw": "data_changed | set_local : has_other_course: @items.length"
-        }
-      ],
-      "parameter_list": {
-        "filter": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))"
-      },
-      "name": "data_items_8",
-      "_nested_name": "data_items_8",
-      "_dynamicFields": {
-        "value": [
-          {
-            "fullExpression": "@data.courses",
-            "matchedExpression": "@data.courses",
-            "type": "data",
-            "fieldName": "courses"
-          }
-        ],
-        "parameter_list": {
-          "filter": [
-            {
-              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
-              "matchedExpression": "!@item.core",
-              "type": "item",
-              "fieldName": "core"
-            },
-            {
-              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
-              "matchedExpression": "!@item.completed",
-              "type": "item",
-              "fieldName": "completed"
-            },
-            {
-              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
-              "matchedExpression": "!@item.tag_list",
-              "type": "item",
-              "fieldName": "tag_list"
-            },
-            {
-              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
-              "matchedExpression": "@item.tag_list.includes",
-              "type": "item",
-              "fieldName": "tag_list"
-            },
-            {
-              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
-              "matchedExpression": "@fields.child_age_tag",
-              "type": "fields",
-              "fieldName": "child_age_tag"
-            },
-            {
-              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
-              "matchedExpression": "!@item.age_list",
-              "type": "item",
-              "fieldName": "age_list"
-            },
-            {
-              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
-              "matchedExpression": "@item.age_list.includes",
-              "type": "item",
-              "fieldName": "age_list"
-            },
-            {
-              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
-              "matchedExpression": "@fields.child_age",
-              "type": "fields",
-              "fieldName": "child_age"
-            },
-            {
-              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
-              "matchedExpression": "!@item.child_gender_list",
-              "type": "item",
-              "fieldName": "child_gender_list"
-            },
-            {
-              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
-              "matchedExpression": "@item.child_gender_list.includes",
-              "type": "item",
-              "fieldName": "child_gender_list"
-            },
-            {
-              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
-              "matchedExpression": "@fields.child_gender",
-              "type": "fields",
-              "fieldName": "child_gender"
-            },
-            {
-              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
-              "matchedExpression": "!@item.user_gender_list",
-              "type": "item",
-              "fieldName": "user_gender_list"
-            },
-            {
-              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
-              "matchedExpression": "@item.user_gender_list.includes",
-              "type": "item",
-              "fieldName": "user_gender_list"
-            },
-            {
-              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
-              "matchedExpression": "@fields.user_gender",
-              "type": "fields",
-              "fieldName": "user_gender"
-            },
-            {
-              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
-              "matchedExpression": "!@item.caregiver_relationship_list",
-              "type": "item",
-              "fieldName": "caregiver_relationship_list"
-            },
-            {
-              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
-              "matchedExpression": "@item.caregiver_relationship_list.includes",
-              "type": "item",
-              "fieldName": "caregiver_relationship_list"
-            },
-            {
-              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
-              "matchedExpression": "@fields.user_relationship",
-              "type": "fields",
-              "fieldName": "user_relationship"
-            }
-          ]
-        }
-      },
-      "_dynamicDependencies": {
-        "@data.courses": [
-          "value"
-        ],
-        "!@item.core": [
-          "parameter_list.filter"
-        ],
-        "!@item.completed": [
-          "parameter_list.filter"
-        ],
-        "!@item.tag_list": [
-          "parameter_list.filter"
-        ],
-        "@item.tag_list.includes": [
-          "parameter_list.filter"
-        ],
-        "@fields.child_age_tag": [
-          "parameter_list.filter"
-        ],
-        "!@item.age_list": [
-          "parameter_list.filter"
-        ],
-        "@item.age_list.includes": [
-          "parameter_list.filter"
-        ],
-        "@fields.child_age": [
-          "parameter_list.filter"
-        ],
-        "!@item.child_gender_list": [
-          "parameter_list.filter"
-        ],
-        "@item.child_gender_list.includes": [
-          "parameter_list.filter"
-        ],
-        "@fields.child_gender": [
-          "parameter_list.filter"
-        ],
-        "!@item.user_gender_list": [
-          "parameter_list.filter"
-        ],
-        "@item.user_gender_list.includes": [
-          "parameter_list.filter"
-        ],
-        "@fields.user_gender": [
-          "parameter_list.filter"
-        ],
-        "!@item.caregiver_relationship_list": [
-          "parameter_list.filter"
-        ],
-        "@item.caregiver_relationship_list.includes": [
-          "parameter_list.filter"
-        ],
-        "@fields.user_relationship": [
-          "parameter_list.filter"
-        ]
-      }
-    },
-    {
-      "type": "display_group",
-      "name": "core_title",
-      "parameter_list": {
-        "style": "column"
-      },
-      "condition": "@local.has_core_course > 0",
-      "rows": [
-        {
-          "type": "title",
-          "value": "@global.unlock_course_title",
-          "_translations": {
-            "value": {}
-          },
-          "condition": "!!@global.unlock_course_title",
-          "style_list": [
-            "margin-top: var(--small-padding)"
-          ],
-          "name": "title_1",
-          "_nested_name": "core_title.title_1",
-          "_dynamicFields": {
-            "value": [
-              {
-                "fullExpression": "@global.unlock_course_title",
-                "matchedExpression": "@global.unlock_course_title",
-                "type": "global",
-                "fieldName": "unlock_course_title"
-              }
-            ],
-            "condition": [
-              {
-                "fullExpression": "!!@global.unlock_course_title",
-                "matchedExpression": "!@global.unlock_course_title",
-                "type": "global",
-                "fieldName": "unlock_course_title"
-              }
-            ]
-          },
-          "_dynamicDependencies": {
-            "@global.unlock_course_title": [
-              "value"
-            ],
-            "!@global.unlock_course_title": [
-              "condition"
-            ]
-          }
-        },
-        {
-          "type": "text",
-          "value": "@global.unlock_course_text",
-          "_translations": {
-            "value": {}
-          },
-          "condition": "!!@global.unlock_course_text",
-          "style_list": [
-            "margin-bottom: -8px"
-          ],
-          "name": "text_2",
-          "_nested_name": "core_title.text_2",
-          "_dynamicFields": {
-            "value": [
-              {
-                "fullExpression": "@global.unlock_course_text",
-                "matchedExpression": "@global.unlock_course_text",
-                "type": "global",
-                "fieldName": "unlock_course_text"
-              }
-            ],
-            "condition": [
-              {
-                "fullExpression": "!!@global.unlock_course_text",
-                "matchedExpression": "!@global.unlock_course_text",
-                "type": "global",
-                "fieldName": "unlock_course_text"
-              }
-            ]
-          },
-          "_dynamicDependencies": {
-            "@global.unlock_course_text": [
-              "value"
-            ],
-            "!@global.unlock_course_text": [
-              "condition"
-            ]
-          }
-        }
-      ],
-      "_nested_name": "core_title",
-      "_dynamicFields": {
-        "condition": [
-          {
-            "fullExpression": "@local.has_core_course > 0",
-            "matchedExpression": "@local.has_core_course",
-            "type": "local",
-            "fieldName": "has_core_course"
-          }
-        ]
-      },
-      "_dynamicDependencies": {
-        "@local.has_core_course": [
-          "condition"
-        ]
-      }
-    },
-    {
-      "type": "display_group",
-      "name": "unlocked_title",
-      "parameter_list": {
-        "style": "column"
-      },
-      "condition": "@local.has_core_course == 0 && @local.has_other_course > 0",
-      "rows": [
-        {
-          "type": "title",
-          "value": "@global.all_unlock_course_title",
-          "_translations": {
-            "value": {}
-          },
-          "condition": "!!@global.all_unlock_course_title",
-          "style_list": [
-            "margin-top: var(--small-padding)"
-          ],
-          "name": "title_1",
-          "_nested_name": "unlocked_title.title_1",
-          "_dynamicFields": {
-            "value": [
-              {
-                "fullExpression": "@global.all_unlock_course_title",
-                "matchedExpression": "@global.all_unlock_course_title",
-                "type": "global",
-                "fieldName": "all_unlock_course_title"
-              }
-            ],
-            "condition": [
-              {
-                "fullExpression": "!!@global.all_unlock_course_title",
-                "matchedExpression": "!@global.all_unlock_course_title",
-                "type": "global",
-                "fieldName": "all_unlock_course_title"
-              }
-            ]
-          },
-          "_dynamicDependencies": {
-            "@global.all_unlock_course_title": [
-              "value"
-            ],
-            "!@global.all_unlock_course_title": [
-              "condition"
-            ]
-          }
-        },
-        {
-          "type": "text",
-          "value": "@global.all_unlock_course_text",
-          "_translations": {
-            "value": {}
-          },
-          "condition": "!!@global.all_unlock_course_text",
-          "style_list": [
-            "margin-bottom: -8px"
-          ],
-          "name": "text_2",
-          "_nested_name": "unlocked_title.text_2",
-          "_dynamicFields": {
-            "value": [
-              {
-                "fullExpression": "@global.all_unlock_course_text",
-                "matchedExpression": "@global.all_unlock_course_text",
-                "type": "global",
-                "fieldName": "all_unlock_course_text"
-              }
-            ],
-            "condition": [
-              {
-                "fullExpression": "!!@global.all_unlock_course_text",
-                "matchedExpression": "!@global.all_unlock_course_text",
-                "type": "global",
-                "fieldName": "all_unlock_course_text"
-              }
-            ]
-          },
-          "_dynamicDependencies": {
-            "@global.all_unlock_course_text": [
-              "value"
-            ],
-            "!@global.all_unlock_course_text": [
-              "condition"
-            ]
-          }
-        }
-      ],
-      "_nested_name": "unlocked_title",
-      "_dynamicFields": {
-        "condition": [
-          {
-            "fullExpression": "@local.has_core_course == 0 && @local.has_other_course > 0",
-            "matchedExpression": "@local.has_core_course",
-            "type": "local",
-            "fieldName": "has_core_course"
-          },
-          {
-            "fullExpression": "@local.has_core_course == 0 && @local.has_other_course > 0",
-            "matchedExpression": "@local.has_other_course",
-            "type": "local",
-            "fieldName": "has_other_course"
-          }
-        ]
-      },
-      "_dynamicDependencies": {
-        "@local.has_core_course": [
-          "condition"
-        ],
-        "@local.has_other_course": [
-          "condition"
-        ]
-      }
-    },
-    {
-      "type": "data_items",
       "name": "core_courses",
       "value": "@data.courses",
       "parameter_list": {
         "filter": "@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))"
       },
-      "condition": "@local.has_core_course > 0",
+      "condition": "@local.uncompleted_core_course_count > 0",
       "exclude_from_translation": true,
       "rows": [
+        {
+          "type": "display_group",
+          "name": "core_title",
+          "parameter_list": {
+            "style": "column"
+          },
+          "condition": "@item._first",
+          "rows": [
+            {
+              "type": "title",
+              "value": "@global.unlock_course_title",
+              "_translations": {
+                "value": {}
+              },
+              "condition": "!!@global.unlock_course_title",
+              "style_list": [
+                "margin-top: var(--small-padding)"
+              ],
+              "name": "title_1",
+              "_nested_name": "core_courses.core_title.title_1",
+              "_dynamicFields": {
+                "value": [
+                  {
+                    "fullExpression": "@global.unlock_course_title",
+                    "matchedExpression": "@global.unlock_course_title",
+                    "type": "global",
+                    "fieldName": "unlock_course_title"
+                  }
+                ],
+                "condition": [
+                  {
+                    "fullExpression": "!!@global.unlock_course_title",
+                    "matchedExpression": "!@global.unlock_course_title",
+                    "type": "global",
+                    "fieldName": "unlock_course_title"
+                  }
+                ]
+              },
+              "_dynamicDependencies": {
+                "@global.unlock_course_title": [
+                  "value"
+                ],
+                "!@global.unlock_course_title": [
+                  "condition"
+                ]
+              }
+            },
+            {
+              "type": "text",
+              "value": "@global.unlock_course_text",
+              "_translations": {
+                "value": {}
+              },
+              "condition": "!!@global.unlock_course_text",
+              "name": "text_2",
+              "_nested_name": "core_courses.core_title.text_2",
+              "_dynamicFields": {
+                "value": [
+                  {
+                    "fullExpression": "@global.unlock_course_text",
+                    "matchedExpression": "@global.unlock_course_text",
+                    "type": "global",
+                    "fieldName": "unlock_course_text"
+                  }
+                ],
+                "condition": [
+                  {
+                    "fullExpression": "!!@global.unlock_course_text",
+                    "matchedExpression": "!@global.unlock_course_text",
+                    "type": "global",
+                    "fieldName": "unlock_course_text"
+                  }
+                ]
+              },
+              "_dynamicDependencies": {
+                "@global.unlock_course_text": [
+                  "value"
+                ],
+                "!@global.unlock_course_text": [
+                  "condition"
+                ]
+              }
+            }
+          ],
+          "_nested_name": "core_courses.core_title",
+          "_dynamicFields": {
+            "condition": [
+              {
+                "fullExpression": "@item._first",
+                "matchedExpression": "@item._first",
+                "type": "item",
+                "fieldName": "_first"
+              }
+            ]
+          },
+          "_dynamicDependencies": {
+            "@item._first": [
+              "condition"
+            ]
+          }
+        },
         {
           "type": "template",
           "value": "module_group",
@@ -905,10 +587,10 @@
         },
         "condition": [
           {
-            "fullExpression": "@local.has_core_course > 0",
-            "matchedExpression": "@local.has_core_course",
+            "fullExpression": "@local.uncompleted_core_course_count > 0",
+            "matchedExpression": "@local.uncompleted_core_course_count",
             "type": "local",
-            "fieldName": "has_core_course"
+            "fieldName": "uncompleted_core_course_count"
           }
         ]
       },
@@ -967,82 +649,119 @@
         "@fields.user_relationship": [
           "parameter_list.filter"
         ],
-        "@local.has_core_course": [
+        "@local.uncompleted_core_course_count": [
           "condition"
         ]
       }
     },
     {
-      "type": "display_group",
-      "name": "upcoming_title",
+      "type": "data_items",
+      "name": "other_courses_locked",
+      "value": "@data.courses",
       "parameter_list": {
-        "style": "column"
+        "filter": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))"
       },
-      "condition": "@local.has_core_course > 0 && @local.has_other_course > 0 && (!!@global.lock_course_title || !!@global.lock_course_text)",
+      "condition": "@local.uncompleted_core_course_count > 0",
+      "exclude_from_translation": true,
       "rows": [
         {
-          "type": "title",
-          "value": "@global.lock_course_title",
-          "_translations": {
-            "value": {}
+          "type": "display_group",
+          "name": "other_locked_title",
+          "parameter_list": {
+            "style": "column"
           },
-          "condition": "!!@global.lock_course_title",
-          "style_list": [
-            "margin-top: var(--small-padding)"
-          ],
-          "name": "title_1",
-          "_nested_name": "upcoming_title.title_1",
-          "_dynamicFields": {
-            "value": [
-              {
-                "fullExpression": "@global.lock_course_title",
-                "matchedExpression": "@global.lock_course_title",
-                "type": "global",
-                "fieldName": "lock_course_title"
+          "condition": "@item._first && (!!@global.lock_course_title || !!@global.lock_course_text)",
+          "rows": [
+            {
+              "type": "title",
+              "value": "@global.lock_course_title",
+              "_translations": {
+                "value": {}
+              },
+              "condition": "!!@global.lock_course_title",
+              "name": "title_1",
+              "_nested_name": "other_courses_locked.other_locked_title.title_1",
+              "_dynamicFields": {
+                "value": [
+                  {
+                    "fullExpression": "@global.lock_course_title",
+                    "matchedExpression": "@global.lock_course_title",
+                    "type": "global",
+                    "fieldName": "lock_course_title"
+                  }
+                ],
+                "condition": [
+                  {
+                    "fullExpression": "!!@global.lock_course_title",
+                    "matchedExpression": "!@global.lock_course_title",
+                    "type": "global",
+                    "fieldName": "lock_course_title"
+                  }
+                ]
+              },
+              "_dynamicDependencies": {
+                "@global.lock_course_title": [
+                  "value"
+                ],
+                "!@global.lock_course_title": [
+                  "condition"
+                ]
               }
-            ],
+            },
+            {
+              "type": "text",
+              "value": "@global.lock_course_text",
+              "_translations": {
+                "value": {}
+              },
+              "condition": "!!@global.lock_course_text",
+              "name": "text_2",
+              "_nested_name": "other_courses_locked.other_locked_title.text_2",
+              "_dynamicFields": {
+                "value": [
+                  {
+                    "fullExpression": "@global.lock_course_text",
+                    "matchedExpression": "@global.lock_course_text",
+                    "type": "global",
+                    "fieldName": "lock_course_text"
+                  }
+                ],
+                "condition": [
+                  {
+                    "fullExpression": "!!@global.lock_course_text",
+                    "matchedExpression": "!@global.lock_course_text",
+                    "type": "global",
+                    "fieldName": "lock_course_text"
+                  }
+                ]
+              },
+              "_dynamicDependencies": {
+                "@global.lock_course_text": [
+                  "value"
+                ],
+                "!@global.lock_course_text": [
+                  "condition"
+                ]
+              }
+            }
+          ],
+          "_nested_name": "other_courses_locked.other_locked_title",
+          "_dynamicFields": {
             "condition": [
               {
-                "fullExpression": "!!@global.lock_course_title",
+                "fullExpression": "@item._first && (!!@global.lock_course_title || !!@global.lock_course_text)",
+                "matchedExpression": "@item._first",
+                "type": "item",
+                "fieldName": "_first"
+              },
+              {
+                "fullExpression": "@item._first && (!!@global.lock_course_title || !!@global.lock_course_text)",
                 "matchedExpression": "!@global.lock_course_title",
                 "type": "global",
                 "fieldName": "lock_course_title"
-              }
-            ]
-          },
-          "_dynamicDependencies": {
-            "@global.lock_course_title": [
-              "value"
-            ],
-            "!@global.lock_course_title": [
-              "condition"
-            ]
-          }
-        },
-        {
-          "type": "text",
-          "value": "@global.lock_course_text",
-          "_translations": {
-            "value": {}
-          },
-          "condition": "!!@global.lock_course_text",
-          "style_list": [
-            "margin-bottom: -8px"
-          ],
-          "name": "text_2",
-          "_nested_name": "upcoming_title.text_2",
-          "_dynamicFields": {
-            "value": [
+              },
               {
-                "fullExpression": "@global.lock_course_text",
-                "matchedExpression": "@global.lock_course_text",
-                "type": "global",
-                "fieldName": "lock_course_text"
-              }
-            ],
-            "condition": [
-              {
-                "fullExpression": "!!@global.lock_course_text",
+                "fullExpression": "@item._first && (!!@global.lock_course_title || !!@global.lock_course_text)",
                 "matchedExpression": "!@global.lock_course_text",
                 "type": "global",
                 "fieldName": "lock_course_text"
@@ -1050,68 +769,17 @@
             ]
           },
           "_dynamicDependencies": {
-            "@global.lock_course_text": [
-              "value"
+            "@item._first": [
+              "condition"
+            ],
+            "!@global.lock_course_title": [
+              "condition"
             ],
             "!@global.lock_course_text": [
               "condition"
             ]
           }
-        }
-      ],
-      "_nested_name": "upcoming_title",
-      "_dynamicFields": {
-        "condition": [
-          {
-            "fullExpression": "@local.has_core_course > 0 && @local.has_other_course > 0 && (!!@global.lock_course_title || !!@global.lock_course_text)",
-            "matchedExpression": "@local.has_core_course",
-            "type": "local",
-            "fieldName": "has_core_course"
-          },
-          {
-            "fullExpression": "@local.has_core_course > 0 && @local.has_other_course > 0 && (!!@global.lock_course_title || !!@global.lock_course_text)",
-            "matchedExpression": "@local.has_other_course",
-            "type": "local",
-            "fieldName": "has_other_course"
-          },
-          {
-            "fullExpression": "@local.has_core_course > 0 && @local.has_other_course > 0 && (!!@global.lock_course_title || !!@global.lock_course_text)",
-            "matchedExpression": "!@global.lock_course_title",
-            "type": "global",
-            "fieldName": "lock_course_title"
-          },
-          {
-            "fullExpression": "@local.has_core_course > 0 && @local.has_other_course > 0 && (!!@global.lock_course_title || !!@global.lock_course_text)",
-            "matchedExpression": "!@global.lock_course_text",
-            "type": "global",
-            "fieldName": "lock_course_text"
-          }
-        ]
-      },
-      "_dynamicDependencies": {
-        "@local.has_core_course": [
-          "condition"
-        ],
-        "@local.has_other_course": [
-          "condition"
-        ],
-        "!@global.lock_course_title": [
-          "condition"
-        ],
-        "!@global.lock_course_text": [
-          "condition"
-        ]
-      }
-    },
-    {
-      "type": "data_items",
-      "name": "other_courses",
-      "value": "@data.courses",
-      "parameter_list": {
-        "filter": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))"
-      },
-      "exclude_from_translation": true,
-      "rows": [
+        },
         {
           "type": "template",
           "value": "module_group",
@@ -1125,7 +793,7 @@
               },
               "exclude_from_translation": true,
               "type": "set_variable",
-              "_nested_name": "other_courses.module_group_@item.id.course",
+              "_nested_name": "other_courses_locked.module_group_@item.id.course",
               "_dynamicFields": {
                 "value": [
                   {
@@ -1137,7 +805,7 @@
                 ],
                 "_nested_name": [
                   {
-                    "fullExpression": "other_courses.module_group_@item.id.course",
+                    "fullExpression": "other_courses_locked.module_group_@item.id.course",
                     "matchedExpression": "@item.id.course",
                     "type": "item",
                     "fieldName": "id"
@@ -1160,7 +828,7 @@
                 "value": {}
               },
               "type": "set_variable",
-              "_nested_name": "other_courses.module_group_@item.id.course_title",
+              "_nested_name": "other_courses_locked.module_group_@item.id.course_title",
               "_dynamicFields": {
                 "value": [
                   {
@@ -1172,7 +840,7 @@
                 ],
                 "_nested_name": [
                   {
-                    "fullExpression": "other_courses.module_group_@item.id.course_title",
+                    "fullExpression": "other_courses_locked.module_group_@item.id.course_title",
                     "matchedExpression": "@item.id.course_title",
                     "type": "item",
                     "fieldName": "id"
@@ -1195,7 +863,7 @@
                 "value": {}
               },
               "type": "set_variable",
-              "_nested_name": "other_courses.module_group_@item.id.course_image",
+              "_nested_name": "other_courses_locked.module_group_@item.id.course_image",
               "_dynamicFields": {
                 "value": [
                   {
@@ -1207,7 +875,7 @@
                 ],
                 "_nested_name": [
                   {
-                    "fullExpression": "other_courses.module_group_@item.id.course_image",
+                    "fullExpression": "other_courses_locked.module_group_@item.id.course_image",
                     "matchedExpression": "@item.id.course_image",
                     "type": "item",
                     "fieldName": "id"
@@ -1225,24 +893,13 @@
             },
             {
               "name": "all_locked",
-              "value": "(@local.has_core_course > 0)",
-              "_translations": {
-                "value": {}
-              },
+              "value": true,
               "type": "set_variable",
-              "_nested_name": "other_courses.module_group_@item.id.all_locked",
+              "_nested_name": "other_courses_locked.module_group_@item.id.all_locked",
               "_dynamicFields": {
-                "value": [
-                  {
-                    "fullExpression": "(@local.has_core_course > 0)",
-                    "matchedExpression": "@local.has_core_course",
-                    "type": "local",
-                    "fieldName": "has_core_course"
-                  }
-                ],
                 "_nested_name": [
                   {
-                    "fullExpression": "other_courses.module_group_@item.id.all_locked",
+                    "fullExpression": "other_courses_locked.module_group_@item.id.all_locked",
                     "matchedExpression": "@item.id.all_locked",
                     "type": "item",
                     "fieldName": "id"
@@ -1250,9 +907,6 @@
                 ]
               },
               "_dynamicDependencies": {
-                "@local.has_core_course": [
-                  "value"
-                ],
                 "@item.id.all_locked": [
                   "_nested_name"
                 ]
@@ -1260,7 +914,7 @@
             }
           ],
           "name": "module_group_@item.id",
-          "_nested_name": "other_courses.module_group_@item.id",
+          "_nested_name": "other_courses_locked.module_group_@item.id",
           "_dynamicFields": {
             "name": [
               {
@@ -1272,7 +926,7 @@
             ],
             "_nested_name": [
               {
-                "fullExpression": "other_courses.module_group_@item.id",
+                "fullExpression": "other_courses_locked.module_group_@item.id",
                 "matchedExpression": "@item.id",
                 "type": "item",
                 "fieldName": "id"
@@ -1287,7 +941,7 @@
           }
         }
       ],
-      "_nested_name": "other_courses",
+      "_nested_name": "other_courses_locked",
       "_dynamicFields": {
         "value": [
           {
@@ -1402,7 +1056,15 @@
               "fieldName": "user_relationship"
             }
           ]
-        }
+        },
+        "condition": [
+          {
+            "fullExpression": "@local.uncompleted_core_course_count > 0",
+            "matchedExpression": "@local.uncompleted_core_course_count",
+            "type": "local",
+            "fieldName": "uncompleted_core_course_count"
+          }
+        ]
       },
       "_dynamicDependencies": {
         "@data.courses": [
@@ -1458,6 +1120,454 @@
         ],
         "@fields.user_relationship": [
           "parameter_list.filter"
+        ],
+        "@local.uncompleted_core_course_count": [
+          "condition"
+        ]
+      }
+    },
+    {
+      "type": "data_items",
+      "name": "other_courses_unlocked",
+      "value": "@data.courses",
+      "parameter_list": {
+        "filter": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))"
+      },
+      "condition": "@local.core_counted && @local.uncompleted_core_course_count == 0",
+      "exclude_from_translation": true,
+      "rows": [
+        {
+          "type": "display_group",
+          "name": "other_unlocked_title",
+          "parameter_list": {
+            "style": "column"
+          },
+          "condition": "@item._first",
+          "rows": [
+            {
+              "type": "title",
+              "value": "@global.all_unlock_course_title",
+              "_translations": {
+                "value": {}
+              },
+              "condition": "!!@global.all_unlock_course_title",
+              "style_list": [
+                "margin-top: var(--small-padding)"
+              ],
+              "name": "title_1",
+              "_nested_name": "other_courses_unlocked.other_unlocked_title.title_1",
+              "_dynamicFields": {
+                "value": [
+                  {
+                    "fullExpression": "@global.all_unlock_course_title",
+                    "matchedExpression": "@global.all_unlock_course_title",
+                    "type": "global",
+                    "fieldName": "all_unlock_course_title"
+                  }
+                ],
+                "condition": [
+                  {
+                    "fullExpression": "!!@global.all_unlock_course_title",
+                    "matchedExpression": "!@global.all_unlock_course_title",
+                    "type": "global",
+                    "fieldName": "all_unlock_course_title"
+                  }
+                ]
+              },
+              "_dynamicDependencies": {
+                "@global.all_unlock_course_title": [
+                  "value"
+                ],
+                "!@global.all_unlock_course_title": [
+                  "condition"
+                ]
+              }
+            },
+            {
+              "type": "text",
+              "value": "@global.all_unlock_course_text",
+              "_translations": {
+                "value": {}
+              },
+              "condition": "!!@global.all_unlock_course_text",
+              "name": "text_2",
+              "_nested_name": "other_courses_unlocked.other_unlocked_title.text_2",
+              "_dynamicFields": {
+                "value": [
+                  {
+                    "fullExpression": "@global.all_unlock_course_text",
+                    "matchedExpression": "@global.all_unlock_course_text",
+                    "type": "global",
+                    "fieldName": "all_unlock_course_text"
+                  }
+                ],
+                "condition": [
+                  {
+                    "fullExpression": "!!@global.all_unlock_course_text",
+                    "matchedExpression": "!@global.all_unlock_course_text",
+                    "type": "global",
+                    "fieldName": "all_unlock_course_text"
+                  }
+                ]
+              },
+              "_dynamicDependencies": {
+                "@global.all_unlock_course_text": [
+                  "value"
+                ],
+                "!@global.all_unlock_course_text": [
+                  "condition"
+                ]
+              }
+            }
+          ],
+          "_nested_name": "other_courses_unlocked.other_unlocked_title",
+          "_dynamicFields": {
+            "condition": [
+              {
+                "fullExpression": "@item._first",
+                "matchedExpression": "@item._first",
+                "type": "item",
+                "fieldName": "_first"
+              }
+            ]
+          },
+          "_dynamicDependencies": {
+            "@item._first": [
+              "condition"
+            ]
+          }
+        },
+        {
+          "type": "template",
+          "value": "module_group",
+          "exclude_from_translation": true,
+          "rows": [
+            {
+              "name": "course",
+              "value": "@item.id",
+              "_translations": {
+                "value": {}
+              },
+              "exclude_from_translation": true,
+              "type": "set_variable",
+              "_nested_name": "other_courses_unlocked.module_group_@item.id.course",
+              "_dynamicFields": {
+                "value": [
+                  {
+                    "fullExpression": "@item.id",
+                    "matchedExpression": "@item.id",
+                    "type": "item",
+                    "fieldName": "id"
+                  }
+                ],
+                "_nested_name": [
+                  {
+                    "fullExpression": "other_courses_unlocked.module_group_@item.id.course",
+                    "matchedExpression": "@item.id.course",
+                    "type": "item",
+                    "fieldName": "id"
+                  }
+                ]
+              },
+              "_dynamicDependencies": {
+                "@item.id": [
+                  "value"
+                ],
+                "@item.id.course": [
+                  "_nested_name"
+                ]
+              }
+            },
+            {
+              "name": "course_title",
+              "value": "@item.title",
+              "_translations": {
+                "value": {}
+              },
+              "type": "set_variable",
+              "_nested_name": "other_courses_unlocked.module_group_@item.id.course_title",
+              "_dynamicFields": {
+                "value": [
+                  {
+                    "fullExpression": "@item.title",
+                    "matchedExpression": "@item.title",
+                    "type": "item",
+                    "fieldName": "title"
+                  }
+                ],
+                "_nested_name": [
+                  {
+                    "fullExpression": "other_courses_unlocked.module_group_@item.id.course_title",
+                    "matchedExpression": "@item.id.course_title",
+                    "type": "item",
+                    "fieldName": "id"
+                  }
+                ]
+              },
+              "_dynamicDependencies": {
+                "@item.title": [
+                  "value"
+                ],
+                "@item.id.course_title": [
+                  "_nested_name"
+                ]
+              }
+            },
+            {
+              "name": "course_image",
+              "value": "@item.image_asset",
+              "_translations": {
+                "value": {}
+              },
+              "type": "set_variable",
+              "_nested_name": "other_courses_unlocked.module_group_@item.id.course_image",
+              "_dynamicFields": {
+                "value": [
+                  {
+                    "fullExpression": "@item.image_asset",
+                    "matchedExpression": "@item.image_asset",
+                    "type": "item",
+                    "fieldName": "image_asset"
+                  }
+                ],
+                "_nested_name": [
+                  {
+                    "fullExpression": "other_courses_unlocked.module_group_@item.id.course_image",
+                    "matchedExpression": "@item.id.course_image",
+                    "type": "item",
+                    "fieldName": "id"
+                  }
+                ]
+              },
+              "_dynamicDependencies": {
+                "@item.image_asset": [
+                  "value"
+                ],
+                "@item.id.course_image": [
+                  "_nested_name"
+                ]
+              }
+            }
+          ],
+          "name": "module_group_@item.id",
+          "_nested_name": "other_courses_unlocked.module_group_@item.id",
+          "_dynamicFields": {
+            "name": [
+              {
+                "fullExpression": "module_group_@item.id",
+                "matchedExpression": "@item.id",
+                "type": "item",
+                "fieldName": "id"
+              }
+            ],
+            "_nested_name": [
+              {
+                "fullExpression": "other_courses_unlocked.module_group_@item.id",
+                "matchedExpression": "@item.id",
+                "type": "item",
+                "fieldName": "id"
+              }
+            ]
+          },
+          "_dynamicDependencies": {
+            "@item.id": [
+              "name",
+              "_nested_name"
+            ]
+          }
+        }
+      ],
+      "_nested_name": "other_courses_unlocked",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "@data.courses",
+            "matchedExpression": "@data.courses",
+            "type": "data",
+            "fieldName": "courses"
+          }
+        ],
+        "parameter_list": {
+          "filter": [
+            {
+              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
+              "matchedExpression": "!@item.core",
+              "type": "item",
+              "fieldName": "core"
+            },
+            {
+              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
+              "matchedExpression": "!@item.completed",
+              "type": "item",
+              "fieldName": "completed"
+            },
+            {
+              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
+              "matchedExpression": "!@item.tag_list",
+              "type": "item",
+              "fieldName": "tag_list"
+            },
+            {
+              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
+              "matchedExpression": "@item.tag_list.includes",
+              "type": "item",
+              "fieldName": "tag_list"
+            },
+            {
+              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
+              "matchedExpression": "@fields.child_age_tag",
+              "type": "fields",
+              "fieldName": "child_age_tag"
+            },
+            {
+              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
+              "matchedExpression": "!@item.age_list",
+              "type": "item",
+              "fieldName": "age_list"
+            },
+            {
+              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
+              "matchedExpression": "@item.age_list.includes",
+              "type": "item",
+              "fieldName": "age_list"
+            },
+            {
+              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
+              "matchedExpression": "@fields.child_age",
+              "type": "fields",
+              "fieldName": "child_age"
+            },
+            {
+              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
+              "matchedExpression": "!@item.child_gender_list",
+              "type": "item",
+              "fieldName": "child_gender_list"
+            },
+            {
+              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
+              "matchedExpression": "@item.child_gender_list.includes",
+              "type": "item",
+              "fieldName": "child_gender_list"
+            },
+            {
+              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
+              "matchedExpression": "@fields.child_gender",
+              "type": "fields",
+              "fieldName": "child_gender"
+            },
+            {
+              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
+              "matchedExpression": "!@item.user_gender_list",
+              "type": "item",
+              "fieldName": "user_gender_list"
+            },
+            {
+              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
+              "matchedExpression": "@item.user_gender_list.includes",
+              "type": "item",
+              "fieldName": "user_gender_list"
+            },
+            {
+              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
+              "matchedExpression": "@fields.user_gender",
+              "type": "fields",
+              "fieldName": "user_gender"
+            },
+            {
+              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
+              "matchedExpression": "!@item.caregiver_relationship_list",
+              "type": "item",
+              "fieldName": "caregiver_relationship_list"
+            },
+            {
+              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
+              "matchedExpression": "@item.caregiver_relationship_list.includes",
+              "type": "item",
+              "fieldName": "caregiver_relationship_list"
+            },
+            {
+              "fullExpression": "!@item.core && !@item.completed && (!@item.tag_list || @item.tag_list.includes(@fields.child_age_tag)) && (!@item.age_list || @item.age_list.includes(@fields.child_age)) && (!@item.child_gender_list || @item.child_gender_list.includes(@fields.child_gender)) && (!@item.user_gender_list || @item.user_gender_list.includes(@fields.user_gender)) && (!@item.caregiver_relationship_list || @item.caregiver_relationship_list.includes(@fields.user_relationship))",
+              "matchedExpression": "@fields.user_relationship",
+              "type": "fields",
+              "fieldName": "user_relationship"
+            }
+          ]
+        },
+        "condition": [
+          {
+            "fullExpression": "@local.core_counted && @local.uncompleted_core_course_count == 0",
+            "matchedExpression": "@local.core_counted",
+            "type": "local",
+            "fieldName": "core_counted"
+          },
+          {
+            "fullExpression": "@local.core_counted && @local.uncompleted_core_course_count == 0",
+            "matchedExpression": "@local.uncompleted_core_course_count",
+            "type": "local",
+            "fieldName": "uncompleted_core_course_count"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@data.courses": [
+          "value"
+        ],
+        "!@item.core": [
+          "parameter_list.filter"
+        ],
+        "!@item.completed": [
+          "parameter_list.filter"
+        ],
+        "!@item.tag_list": [
+          "parameter_list.filter"
+        ],
+        "@item.tag_list.includes": [
+          "parameter_list.filter"
+        ],
+        "@fields.child_age_tag": [
+          "parameter_list.filter"
+        ],
+        "!@item.age_list": [
+          "parameter_list.filter"
+        ],
+        "@item.age_list.includes": [
+          "parameter_list.filter"
+        ],
+        "@fields.child_age": [
+          "parameter_list.filter"
+        ],
+        "!@item.child_gender_list": [
+          "parameter_list.filter"
+        ],
+        "@item.child_gender_list.includes": [
+          "parameter_list.filter"
+        ],
+        "@fields.child_gender": [
+          "parameter_list.filter"
+        ],
+        "!@item.user_gender_list": [
+          "parameter_list.filter"
+        ],
+        "@item.user_gender_list.includes": [
+          "parameter_list.filter"
+        ],
+        "@fields.user_gender": [
+          "parameter_list.filter"
+        ],
+        "!@item.caregiver_relationship_list": [
+          "parameter_list.filter"
+        ],
+        "@item.caregiver_relationship_list.includes": [
+          "parameter_list.filter"
+        ],
+        "@fields.user_relationship": [
+          "parameter_list.filter"
+        ],
+        "@local.core_counted": [
+          "condition"
+        ],
+        "@local.uncompleted_core_course_count": [
+          "condition"
         ]
       }
     },

@@ -1,0 +1,30 @@
+{
+  "flow_type": "data_pipe",
+  "flow_name": "course_end_pop_up_tracking_pipe",
+  "status": "released",
+  "rows": [
+    {
+      "operation": "map",
+      "args_list": [
+        "id: @row.id",
+        "shown_ts: \"\"",
+        "clicked_ts: \"\"",
+        "later_ts: \"\""
+      ],
+      "input_source": "courses",
+      "output_target": "course_end_pop_up_tracking"
+    }
+  ],
+  "_source": {
+    "name": "kids_teens_global V3",
+    "path": "templates/PLH module_navigation.xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/1OrFP6fI6mwuL-ZMvzWh2Qf36Fdm_pwXNdthubmh9tQA"
+  },
+  "_output_flows": [
+    {
+      "flow_name": "course_end_pop_up_tracking",
+      "flow_subtype": "generated",
+      "flow_type": "data_list"
+    }
+  ]
+}

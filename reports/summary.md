@@ -9,16 +9,16 @@
 | animated_slides | 1 |
 | apple_sign_in_button | 2 |
 | audio | 4 |
-| button | 142 |
+| button | 147 |
 | combo_box | 26 |
-| data_items | 251 |
+| data_items | 326 |
 | date_time_picker | 2 |
 | debug_toggle | 1 |
 | display_grid | 4 |
-| display_group | 150 |
+| display_group | 153 |
 | drawer | 1 |
 | google_sign_in_button | 2 |
-| image | 28 |
+| image | 31 |
 | items | 18 |
 | lottie (lottie_animation) | 1 |
 | lottie_animation | 9 |
@@ -40,20 +40,20 @@
 | round_button | 35 |
 | select_text | 1 |
 | set_field | 4 |
-| set_variable | 5269 |
+| set_variable | 5564 |
 | simple_checkbox | 3 |
 | task_card | 4 |
 | task_progress_bar | 5 |
-| template | 830 |
-| text | 335 |
+| template | 831 |
+| text | 341 |
 | text_area | 4 |
 | text_box | 24 |
 | text_bubble | 34 |
-| title | 73 |
+| title | 76 |
 | toggle_bar | 5 |
-| update_action_list | 5 |
+| update_action_list | 7 |
 | video | 4 |
-| youtube | 8 |
+| youtube | 9 |
 </details>
 
 <details >
@@ -64,31 +64,32 @@
 | <br>changed | 4 |
 | add_data | 17 |
 | app_update | 1 |
-| asset_pack | 4 |
+| asset_pack | 5 |
 | auth | 3 |
 | emit: changed | 7 |
-| emit: completed | 202 |
+| emit: completed | 204 |
 | emit: force_reload | 3 |
 | emit: force_reprocess | 15 |
 | emit: force_restart | 3 |
 | emit: server_sync | 9 |
 | emit: set_language | 2 |
-| emit: uncompleted | 187 |
+| emit: uncompleted | 189 |
 | feedback | 13 |
 | go_to | 34 |
+| go_to_url | 1 |
 | nav | 1 |
 | nav_stack | 1032 |
 | notification | 1 |
 | plh_certificate | 23 |
-| pop_up | 457 |
+| pop_up | 458 |
 | reset_app | 4 |
 | reset_data | 3 |
 | save_to_device | 3 |
-| set_data | 483 |
-| set_field | 537 |
+| set_data | 488 |
+| set_field | 1274 |
 | set_item | 30 |
-| set_local | 717 |
-| share | 3 |
+| set_local | 790 |
+| share | 4 |
 | task | 2 |
 | toast | 78 |
 | user | 3 |
@@ -102,9 +103,9 @@ Estimated space the app takes up on an Android or iOS device.
 | item | download | on_device |
 | --- | --- | --- |
 | App code (estimate) | - | 16.2 MB |
-| App content (sheets and translations) | - | 17 MB |
-| Bundled assets | - | 113.7 MB |
-| Total | - | 146.8 MB |
+| App content (sheets and translations) | - | 18.8 MB |
+| Bundled assets | - | 84.1 MB |
+| Total | - | 119.1 MB |
 
 App code is a fixed estimate and excludes native Android and iOS code.
 </details>
@@ -114,8 +115,8 @@ App code is a fixed estimate and excludes native Android and iOS code.
 
 | assets | KB | MB |
 | --- | --- | --- |
-| total | 102214 KB | 102.2 MB |
-| unused | 11440 KB | 11.4 MB |
+| total | 77568 KB | 77.6 MB |
+| unused | 6534 KB | 6.5 MB |
 </details>
 
 <details open>
@@ -125,10 +126,10 @@ Assets that appear in app-data but do not have references within sheets
 
 | path | size_kb |
 | --- | --- |
-| certificates/CERTIFICATE1_FORTALECER_RELACIÓN.png | 305 |
-| certificates/CERTIFICATE2_CRIANZA_COMPARTIDA.png | 284.9 |
-| certificates/CERTIFICATE3_CUIDADOS_LÍMITES_SEGURIDAD.png | 287.1 |
-| certificates/CERTIFICATE4_GUIAR_COMPORTAMIENTO.png | 277.7 |
+| certificates/CERTIFICATE1_FORTALECER_RELACIÓN.png | 339.8 |
+| certificates/CERTIFICATE2_CRIANZA_COMPARTIDA.png | 315.9 |
+| certificates/CERTIFICATE3_CUIDADOS_LÍMITES_SEGURIDAD.png | 321.3 |
+| certificates/CERTIFICATE4_GUIAR_COMPORTAMIENTO.png | 316.8 |
 | images/backgrounds/FOOTER3E.png | 5.6 |
 | images/backgrounds/FOOTER5A.png | 4.9 |
 | images/backgrounds/FOOTER5E.png | 8.1 |
@@ -142,6 +143,7 @@ Assets that appear in app-data but do not have references within sheets
 | images/badges/badge_6.svg | 42.3 |
 | images/badges/badge_7.svg | 25.4 |
 | images/badges/badge_8.svg | 27.4 |
+| images/character_icons/facilitator_female.svg | 3196.4 |
 | images/comic/mental_health/strengths/strenghts_1.svg | 62.2 |
 | images/comic/mental_health/strengths/strenghts_2.svg | 59.2 |
 | images/comic/mental_health/strengths/strenghts_3.svg | 59.4 |
@@ -149,8 +151,14 @@ Assets that appear in app-data but do not have references within sheets
 | images/faces/confused.svg | 2 |
 | images/faces/flushed_face.svg | 4.9 |
 | images/faces/tired.svg | 3.3 |
-| images/homescreen/aprendizaje_c.svg | 5721.1 |
-| images/homescreen/aprendizaje_t.svg | 2592.9 |
+| images/homescreen/aprendizaje.svg | 13.1 |
+| images/homescreen/comportamiento.svg | 6.6 |
+| images/homescreen/comportamiento_noback.svg | 5.8 |
+| images/homescreen/crianza_compartida_noback.svg | 3.6 |
+| images/homescreen/desarrollo.svg | 5.7 |
+| images/homescreen/desarrollo_noback.svg | 4.9 |
+| images/homescreen/fortalecer_relacion.svg | 19.3 |
+| images/homescreen/seguridad.svg | 13.5 |
 | images/icons/ABRAZO2.png | 5.8 |
 | images/icons/AFECTO.png | 3.7 |
 | images/icons/ALEGRIA.png | 5.1 |
@@ -245,10 +253,17 @@ Assets that have references within sheets but do not appear in app-data
 | path | count |
 | --- | --- |
 | images/backgrounds/mountains_trees.svg | 1 |
+| images/character_icons/facilitator_female.png | 2 |
 | images/comic/learn/language_yc_1.svg | 1 |
 | images/comic/learn/language_yc_2.svg | 1 |
 | images/comic/learn/language_yc_3.svg | 1 |
 | images/comic/learn/language_yc_4.svg | 1 |
+| images/homescreen/cuidados_limites_seguridad_c.svg | 21 |
+| images/homescreen/cuidados_limites_seguridad_t.svg | 21 |
+| images/homescreen/fortalecer_relacion_c.svg | 23 |
+| images/homescreen/fortalecer_relacion_t.svg | 23 |
+| images/homescreen/guiar_comportamiento_c.svg | 21 |
+| images/homescreen/guiar_comportamiento_t.svg | 21 |
 | images/icons/docs.svg | 1 |
 | images/icons/visibility.svg | 1 |
 | images/logos/ARIADNE.png | 1 |
@@ -323,7 +338,6 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | images/character_icons/F3_MADRE.svg | 4.6 | 1 |
 | images/character_icons/F3_PADRE.svg | 5.2 | 1 |
 | images/character_icons/PROFESOR_1.svg | 5.9 | 1 |
-| images/character_icons/facilitator_female.png | 2354 | 2 |
 | images/character_icons/facilitator_male.png | 4012.9 | 2 |
 | images/comic/behave/consequences/consequences_t_1.svg | 21.8 | 4 |
 | images/comic/behave/consequences/consequences_t_2.svg | 21.2 | 2 |
@@ -609,13 +623,7 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | images/faces/stressed.svg | 3.5 | 153 |
 | images/facilitators/avatar_femenino.png | 1067.5 | 1 |
 | images/facilitators/avatar_masculino.png | 1408 | 1 |
-| images/homescreen/crianza_compartida.svg | 1890.5 | 23 |
-| images/homescreen/cuidados_limites_seguridad_c.svg | 4606.2 | 21 |
-| images/homescreen/cuidados_limites_seguridad_t.svg | 2821.8 | 21 |
-| images/homescreen/fortalecer_relacion_c.svg | 3774.6 | 23 |
-| images/homescreen/fortalecer_relacion_t.svg | 3161.8 | 23 |
-| images/homescreen/guiar_comportamiento_c.svg | 2648.5 | 21 |
-| images/homescreen/guiar_comportamiento_t.svg | 3419.8 | 21 |
+| images/homescreen/crianza_compartida.svg | 4.1 | 23 |
 | images/icons/ABRAZO1.png | 5.2 | 6 |
 | images/icons/ACOMPAÑA.png | 4.8 | 16 |
 | images/icons/ACTUA.png | 5.3 | 12 |
@@ -630,8 +638,8 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | images/icons/COLABORA.png | 4 | 14 |
 | images/icons/COMPARTE.png | 5.4 | 8 |
 | images/icons/COMPARTE_TIEMPO.png | 5.3 | 4 |
-| images/icons/CONECTA.png | 4.1 | 8 |
-| images/icons/CONVERSA.png | 6.3 | 12 |
+| images/icons/CONECTA.png | 4.1 | 15 |
+| images/icons/CONVERSA.png | 6.3 | 19 |
 | images/icons/CONVIVE.png | 5.9 | 6 |
 | images/icons/CREA.png | 4.8 | 6 |
 | images/icons/DESCUBRE.png | 3.8 | 84 |
@@ -669,7 +677,7 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | images/icons/SOLUCIONES.png | 4.4 | 4 |
 | images/icons/TIEMPO_EN_PANTALLA.png | 3.5 | 6 |
 | images/icons/VALIDA_EMOCIONES.png | 5.2 | 94 |
-| images/icons/bug.svg | 1.2 | 4 |
+| images/icons/bug.svg | 1.2 | 5 |
 | images/icons/caution.svg | 1.9 | 75 |
 | images/icons/celebration.svg | 70.4 | 1 |
 | images/icons/chatbubble-ellipses-outline.svg | 0.8 | 1 |
@@ -740,7 +748,7 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | lottie/relax/looping_rings.json | 10.4 | 27 |
 | lottie/relax/soothing_waves.json | 7.6 | 22 |
 | lottie/ux/bulging_circles.json | 11.8 | 1 |
-| lottie/ux/checkmark.json | 24.6 | 2 |
+| lottie/ux/checkmark.json | 52.3 | 2 |
 | lottie/ux/congrats.json | 55.2 | 1 |
 </details>
 
@@ -749,18 +757,18 @@ Assets that are used within sheets and also can be found in the synced asset dat
 
 | type | subtype | total |
 | --- | --- | --- |
-| data_list |  | 22 |
+| data_list |  | 24 |
 | data_list | ab_testing | 1 |
 | data_list | activities | 2 |
 | data_list | app_config_language_list | 1 |
 | data_list | campaign_rows | 2 |
 | data_list | campaign_schedule | 2 |
 | data_list | check_in | 1 |
-| data_list | generated | 151 |
+| data_list | generated | 152 |
 | data_list | hp_review | 2 |
 | data_list | legal_terms | 2 |
 | data_list | library | 2 |
-| data_list | lifecycle_actions | 4 |
+| data_list | lifecycle_actions | 5 |
 | data_list | modules | 3 |
 | data_list | modules_calm_t_fc | 1 |
 | data_list | modules_calm_t_mc | 1 |
@@ -841,15 +849,15 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | data_list | proximal_outcomes | 10 |
 | data_list | relax | 1 |
 | data_list | support | 2 |
-| data_pipe |  | 5 |
+| data_pipe |  | 6 |
 | data_pipe | generated | 146 |
 | generator |  | 9 |
-| global |  | 14 |
+| global |  | 16 |
 | global | ab_testing | 3 |
 | global | onboarding | 18 |
 | global | proximal_outcomes | 4 |
-| template |  | 117 |
-| template | ab_testing | 1 |
+| template |  | 118 |
+| template | ab_testing | 2 |
 | template | generated | 350 |
 | template | legal_terms | 4 |
 | template | proximal_outcomes | 19 |

@@ -4,10 +4,26 @@
   "status": "released",
   "rows": [
     {
+      "name": "notification_due",
+      "value": "(@fields._notification_permission_status =='prompt-with-rationale' || @fields._notification_permission_status =='prompt') && !@fields.notification_permission_shown && @fields.n_modules_completed > 0"
+    },
+    {
       "type": "update_action_list",
-      "name": "update_action_list_1",
-      "action_list": "nav_resume | pop_up: notification_permission;\nnav_resume | set_field: notification_permission_shown: true;",
-      "condition": "(@fields._notification_permission_status =='prompt-with-rationale' || @fields._notification_permission_status =='prompt') && !@fields.notification_permission_shown && @fields.n_modules_completed > 0"
+      "name": "notification_permission_pop_up",
+      "action_list": "nav_enter | pop_up: notification_permission; \nnav_enter | set_field: notification_permission_shown: true",
+      "condition": "@local.notification_due && !@fields.home_hold"
+    },
+    {
+      "type": "update_action_list",
+      "name": "home_hold_clear",
+      "action_list": "nav_enter | set_field: home_hold: false;",
+      "condition": "@fields.home_hold"
+    },
+    {
+      "type": "update_action_list",
+      "name": "course_end_pop_up",
+      "action_list": "nav_enter | set_field: course_end_current: @fields.course_end_pending;\nnav_enter | set_data | _list_id: course_end_pop_up_tracking, _id: @fields.course_end_pending, shown_ts: @calc(now());\nnav_enter | pop_up: @global.course_end_pop_up_template;\nnav_enter | set_field: course_end_pending: false;",
+      "condition": "!!@global.course_end_pop_up_template && !!@fields.course_end_pending && !@local.notification_due && !@fields.home_hold"
     },
     {
       "name": "home_screen_logo",

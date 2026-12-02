@@ -27,7 +27,7 @@
       },
       {
         "type": "button",
-        "count": 142
+        "count": 147
       },
       {
         "type": "combo_box",
@@ -35,7 +35,7 @@
       },
       {
         "type": "data_items",
-        "count": 251
+        "count": 326
       },
       {
         "type": "date_time_picker",
@@ -51,7 +51,7 @@
       },
       {
         "type": "display_group",
-        "count": 150
+        "count": 153
       },
       {
         "type": "drawer",
@@ -63,7 +63,7 @@
       },
       {
         "type": "image",
-        "count": 28
+        "count": 31
       },
       {
         "type": "items",
@@ -151,7 +151,7 @@
       },
       {
         "type": "set_variable",
-        "count": 5269
+        "count": 5564
       },
       {
         "type": "simple_checkbox",
@@ -167,11 +167,11 @@
       },
       {
         "type": "template",
-        "count": 830
+        "count": 831
       },
       {
         "type": "text",
-        "count": 335
+        "count": 341
       },
       {
         "type": "text_area",
@@ -187,7 +187,7 @@
       },
       {
         "type": "title",
-        "count": 73
+        "count": 76
       },
       {
         "type": "toggle_bar",
@@ -195,7 +195,7 @@
       },
       {
         "type": "update_action_list",
-        "count": 5
+        "count": 7
       },
       {
         "type": "video",
@@ -203,7 +203,7 @@
       },
       {
         "type": "youtube",
-        "count": 8
+        "count": 9
       }
     ]
   },
@@ -223,7 +223,7 @@
       },
       {
         "type": "asset_pack",
-        "count": 4
+        "count": 5
       },
       {
         "type": "auth",
@@ -235,7 +235,7 @@
       },
       {
         "type": "emit: completed",
-        "count": 202
+        "count": 204
       },
       {
         "type": "emit: force_reload",
@@ -259,7 +259,7 @@
       },
       {
         "type": "emit: uncompleted",
-        "count": 187
+        "count": 189
       },
       {
         "type": "feedback",
@@ -268,6 +268,10 @@
       {
         "type": "go_to",
         "count": 34
+      },
+      {
+        "type": "go_to_url",
+        "count": 1
       },
       {
         "type": "nav",
@@ -287,7 +291,7 @@
       },
       {
         "type": "pop_up",
-        "count": 457
+        "count": 458
       },
       {
         "type": "reset_app",
@@ -303,11 +307,11 @@
       },
       {
         "type": "set_data",
-        "count": 483
+        "count": 488
       },
       {
         "type": "set_field",
-        "count": 537
+        "count": 1274
       },
       {
         "type": "set_item",
@@ -315,11 +319,11 @@
       },
       {
         "type": "set_local",
-        "count": 717
+        "count": 790
       },
       {
         "type": "share",
-        "count": 3
+        "count": 4
       },
       {
         "type": "task",
@@ -345,17 +349,17 @@
       {
         "item": "App content (sheets and translations)",
         "download": "-",
-        "on_device": "17 MB"
+        "on_device": "18.8 MB"
       },
       {
         "item": "Bundled assets",
         "download": "-",
-        "on_device": "113.7 MB"
+        "on_device": "84.1 MB"
       },
       {
         "item": "Total",
         "download": "-",
-        "on_device": "146.8 MB"
+        "on_device": "119.1 MB"
       }
     ]
   },
@@ -363,13 +367,13 @@
     "data": [
       {
         "assets": "total",
-        "KB": "102214 KB",
-        "MB": "102.2 MB"
+        "KB": "77568 KB",
+        "MB": "77.6 MB"
       },
       {
         "assets": "unused",
-        "KB": "11440 KB",
-        "MB": "11.4 MB"
+        "KB": "6534 KB",
+        "MB": "6.5 MB"
       }
     ]
   },
@@ -377,19 +381,19 @@
     "data": [
       {
         "path": "certificates/CERTIFICATE1_FORTALECER_RELACIÓN.png",
-        "size_kb": 305
+        "size_kb": 339.8
       },
       {
         "path": "certificates/CERTIFICATE2_CRIANZA_COMPARTIDA.png",
-        "size_kb": 284.9
+        "size_kb": 315.9
       },
       {
         "path": "certificates/CERTIFICATE3_CUIDADOS_LÍMITES_SEGURIDAD.png",
-        "size_kb": 287.1
+        "size_kb": 321.3
       },
       {
         "path": "certificates/CERTIFICATE4_GUIAR_COMPORTAMIENTO.png",
-        "size_kb": 277.7
+        "size_kb": 316.8
       },
       {
         "path": "images/backgrounds/FOOTER3E.png",
@@ -444,6 +448,10 @@
         "size_kb": 27.4
       },
       {
+        "path": "images/character_icons/facilitator_female.svg",
+        "size_kb": 3196.4
+      },
+      {
         "path": "images/comic/mental_health/strengths/strenghts_1.svg",
         "size_kb": 62.2
       },
@@ -472,12 +480,36 @@
         "size_kb": 3.3
       },
       {
-        "path": "images/homescreen/aprendizaje_c.svg",
-        "size_kb": 5721.1
+        "path": "images/homescreen/aprendizaje.svg",
+        "size_kb": 13.1
       },
       {
-        "path": "images/homescreen/aprendizaje_t.svg",
-        "size_kb": 2592.9
+        "path": "images/homescreen/comportamiento.svg",
+        "size_kb": 6.6
+      },
+      {
+        "path": "images/homescreen/comportamiento_noback.svg",
+        "size_kb": 5.8
+      },
+      {
+        "path": "images/homescreen/crianza_compartida_noback.svg",
+        "size_kb": 3.6
+      },
+      {
+        "path": "images/homescreen/desarrollo.svg",
+        "size_kb": 5.7
+      },
+      {
+        "path": "images/homescreen/desarrollo_noback.svg",
+        "size_kb": 4.9
+      },
+      {
+        "path": "images/homescreen/fortalecer_relacion.svg",
+        "size_kb": 19.3
+      },
+      {
+        "path": "images/homescreen/seguridad.svg",
+        "size_kb": 13.5
       },
       {
         "path": "images/icons/ABRAZO2.png",
@@ -825,6 +857,11 @@
         "missing": true
       },
       {
+        "path": "images/character_icons/facilitator_female.png",
+        "count": 2,
+        "missing": true
+      },
+      {
         "path": "images/comic/learn/language_yc_1.svg",
         "count": 1,
         "missing": true
@@ -842,6 +879,36 @@
       {
         "path": "images/comic/learn/language_yc_4.svg",
         "count": 1,
+        "missing": true
+      },
+      {
+        "path": "images/homescreen/cuidados_limites_seguridad_c.svg",
+        "count": 21,
+        "missing": true
+      },
+      {
+        "path": "images/homescreen/cuidados_limites_seguridad_t.svg",
+        "count": 21,
+        "missing": true
+      },
+      {
+        "path": "images/homescreen/fortalecer_relacion_c.svg",
+        "count": 23,
+        "missing": true
+      },
+      {
+        "path": "images/homescreen/fortalecer_relacion_t.svg",
+        "count": 23,
+        "missing": true
+      },
+      {
+        "path": "images/homescreen/guiar_comportamiento_c.svg",
+        "count": 21,
+        "missing": true
+      },
+      {
+        "path": "images/homescreen/guiar_comportamiento_t.svg",
+        "count": 21,
         "missing": true
       },
       {
@@ -1172,11 +1239,6 @@
         "path": "images/character_icons/PROFESOR_1.svg",
         "count": 1,
         "size_kb": 5.9
-      },
-      {
-        "path": "images/character_icons/facilitator_female.png",
-        "count": 2,
-        "size_kb": 2354
       },
       {
         "path": "images/character_icons/facilitator_male.png",
@@ -2606,37 +2668,7 @@
       {
         "path": "images/homescreen/crianza_compartida.svg",
         "count": 23,
-        "size_kb": 1890.5
-      },
-      {
-        "path": "images/homescreen/cuidados_limites_seguridad_c.svg",
-        "count": 21,
-        "size_kb": 4606.2
-      },
-      {
-        "path": "images/homescreen/cuidados_limites_seguridad_t.svg",
-        "count": 21,
-        "size_kb": 2821.8
-      },
-      {
-        "path": "images/homescreen/fortalecer_relacion_c.svg",
-        "count": 23,
-        "size_kb": 3774.6
-      },
-      {
-        "path": "images/homescreen/fortalecer_relacion_t.svg",
-        "count": 23,
-        "size_kb": 3161.8
-      },
-      {
-        "path": "images/homescreen/guiar_comportamiento_c.svg",
-        "count": 21,
-        "size_kb": 2648.5
-      },
-      {
-        "path": "images/homescreen/guiar_comportamiento_t.svg",
-        "count": 21,
-        "size_kb": 3419.8
+        "size_kb": 4.1
       },
       {
         "path": "images/icons/ABRAZO1.png",
@@ -2710,12 +2742,12 @@
       },
       {
         "path": "images/icons/CONECTA.png",
-        "count": 8,
+        "count": 15,
         "size_kb": 4.1
       },
       {
         "path": "images/icons/CONVERSA.png",
-        "count": 12,
+        "count": 19,
         "size_kb": 6.3
       },
       {
@@ -2905,7 +2937,7 @@
       },
       {
         "path": "images/icons/bug.svg",
-        "count": 4,
+        "count": 5,
         "size_kb": 1.2
       },
       {
@@ -3261,7 +3293,7 @@
       {
         "path": "lottie/ux/checkmark.json",
         "count": 2,
-        "size_kb": 24.6
+        "size_kb": 52.3
       },
       {
         "path": "lottie/ux/congrats.json",
@@ -3275,7 +3307,7 @@
       {
         "type": "data_list",
         "subtype": null,
-        "total": 22
+        "total": 24
       },
       {
         "type": "data_list",
@@ -3310,7 +3342,7 @@
       {
         "type": "data_list",
         "subtype": "generated",
-        "total": 151
+        "total": 152
       },
       {
         "type": "data_list",
@@ -3330,7 +3362,7 @@
       {
         "type": "data_list",
         "subtype": "lifecycle_actions",
-        "total": 4
+        "total": 5
       },
       {
         "type": "data_list",
@@ -3735,7 +3767,7 @@
       {
         "type": "data_pipe",
         "subtype": null,
-        "total": 5
+        "total": 6
       },
       {
         "type": "data_pipe",
@@ -3750,7 +3782,7 @@
       {
         "type": "global",
         "subtype": null,
-        "total": 14
+        "total": 16
       },
       {
         "type": "global",
@@ -3770,12 +3802,12 @@
       {
         "type": "template",
         "subtype": null,
-        "total": 117
+        "total": 118
       },
       {
         "type": "template",
         "subtype": "ab_testing",
-        "total": 1
+        "total": 2
       },
       {
         "type": "template",
