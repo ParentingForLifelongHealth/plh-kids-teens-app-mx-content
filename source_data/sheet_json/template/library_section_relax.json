@@ -90,12 +90,21 @@
       "condition": "!!@item.tag_list && @global.has_multiple_content_packages"
     },
     {
+      "type": "begin_display_group",
+      "name": "card_@item.id",
+      "exclude_from_translation": "style: column;",
+      "condition": " @local.condition_package",
+      "style_list": "background-color: var(--ion-color-primary-variant-100); border-radius: var(--ion-border-radius-rounded);"
+    },
+    {
       "type": "button",
       "name": "button_@item.id",
       "value": "@item.title",
       "action_list": "click | nav_stack: open | template: @local.article_prefix@item.id, header: false;",
-      "parameter_list": "variant: faq;",
-      "condition": " @local.condition_package"
+      "parameter_list": "variant: card; style: no-background; text_align: left; icon_secondary_asset: chevron-forward;"
+    },
+    {
+      "type": "end_display_group"
     },
     {
       "type": "end_items"
