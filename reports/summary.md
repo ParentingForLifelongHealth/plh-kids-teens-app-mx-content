@@ -104,8 +104,8 @@ Estimated space the app takes up on an Android or iOS device.
 | --- | --- | --- |
 | App code (estimate) | - | 16.2 MB |
 | App content (sheets and translations) | - | 18.8 MB |
-| Bundled assets | - | 83.2 MB |
-| Total | - | 118.1 MB |
+| Bundled assets | - | 51.4 MB |
+| Total | - | 86.4 MB |
 
 App code is a fixed estimate and excludes native Android and iOS code.
 </details>
@@ -115,8 +115,8 @@ App code is a fixed estimate and excludes native Android and iOS code.
 
 | assets | KB | MB |
 | --- | --- | --- |
-| total | 77562 KB | 77.6 MB |
-| unused | 5595 KB | 5.6 MB |
+| total | 48997 KB | 49 MB |
+| unused | 2399 KB | 2.4 MB |
 </details>
 
 <details open>
@@ -140,7 +140,6 @@ Assets that appear in app-data but do not have references within sheets
 | images/badges/badge_6.svg | 42.3 |
 | images/badges/badge_7.svg | 25.4 |
 | images/badges/badge_8.svg | 27.4 |
-| images/character_icons/facilitator_female.svg | 3196.4 |
 | images/comic/mental_health/strengths/strenghts_1.svg | 62.2 |
 | images/comic/mental_health/strengths/strenghts_2.svg | 59.2 |
 | images/comic/mental_health/strengths/strenghts_3.svg | 59.4 |
@@ -252,7 +251,6 @@ Assets that have references within sheets but do not appear in app-data
 | path | count |
 | --- | --- |
 | images/backgrounds/mountains_trees.svg | 1 |
-| images/character_icons/facilitator_female.png | 2 |
 | images/comic/learn/language/language_yc_1.svg | 1 |
 | images/comic/learn/language/language_yc_2.svg | 1 |
 | images/comic/learn/language/language_yc_3.svg | 1 |
@@ -295,16 +293,16 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | audio/relax/male/relax_5_m.mp3 | 1492.4 | 8 |
 | audio/relax/male/relax_7_m.mp3 | 1819.4 | 6 |
 | audio/relax/male/relax_9_m.mp3 | 1572.6 | 6 |
-| images/activities/activity1.svg | 1634 | 20 |
-| images/activities/activity10.svg | 1568.7 | 16 |
-| images/activities/activity2.svg | 2508.6 | 20 |
-| images/activities/activity3.svg | 2109.6 | 22 |
-| images/activities/activity4.svg | 2438.1 | 22 |
-| images/activities/activity5.svg | 2364.9 | 22 |
-| images/activities/activity6.svg | 1972.9 | 22 |
-| images/activities/activity7.svg | 1744 | 18 |
-| images/activities/activity8.svg | 1644.3 | 18 |
-| images/activities/activity9.svg | 1607.2 | 16 |
+| images/activities/activity1.webp | 14.5 | 20 |
+| images/activities/activity10.webp | 12.9 | 16 |
+| images/activities/activity2.webp | 13.3 | 20 |
+| images/activities/activity3.webp | 14 | 22 |
+| images/activities/activity4.webp | 22.2 | 22 |
+| images/activities/activity5.webp | 18 | 22 |
+| images/activities/activity6.webp | 15 | 22 |
+| images/activities/activity7.webp | 22.8 | 18 |
+| images/activities/activity8.webp | 18.4 | 18 |
+| images/activities/activity9.webp | 21.4 | 16 |
 | images/backgrounds/bottom_banner.png | 8 | 1 |
 | images/backgrounds/complete_module.svg | 30.6 | 1 |
 | images/backgrounds/lesson-cta-bg.svg | 13.1 | 4 |
@@ -337,7 +335,8 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | images/character_icons/F3_MADRE.svg | 4.6 | 1 |
 | images/character_icons/F3_PADRE.svg | 5.2 | 1 |
 | images/character_icons/PROFESOR_1.svg | 5.9 | 1 |
-| images/character_icons/facilitator_male.png | 4012.9 | 2 |
+| images/character_icons/facilitator_female.png | 79.9 | 2 |
+| images/character_icons/facilitator_male.png | 78.1 | 2 |
 | images/comic/behave/consequences/consequences_t_1.svg | 21.8 | 4 |
 | images/comic/behave/consequences/consequences_t_2.svg | 21.2 | 2 |
 | images/comic/behave/consequences/consequences_t_3.svg | 21.7 | 2 |
@@ -737,9 +736,9 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | images/onboarding/online_safety.png | 72.7 | 1 |
 | images/onboarding/parent_wellbeing.png | 76.3 | 1 |
 | images/onboarding/school.png | 102.8 | 1 |
-| images/onboarding/welcome_screen_1.svg | 1576.7 | 1 |
-| images/onboarding/welcome_screen_2.svg | 1915.6 | 1 |
-| images/onboarding/welcome_screen_3.svg | 1843.3 | 1 |
+| images/onboarding/welcome_screen_1.webp | 14 | 1 |
+| images/onboarding/welcome_screen_2.webp | 17.5 | 1 |
+| images/onboarding/welcome_screen_3.webp | 13.7 | 1 |
 | lottie/relax/blue_dots.json | 14.7 | 26 |
 | lottie/relax/heart.json | 46.7 | 22 |
 | lottie/relax/looping_rings.json | 10.4 | 27 |
