@@ -5,21 +5,19 @@
 | --- | --- |
 | accordion | 3 |
 | accordion_section | 6 |
-| animated_section | 1 |
-| animated_slides | 1 |
 | apple_sign_in_button | 2 |
 | audio | 4 |
-| button | 146 |
+| button | 147 |
 | combo_box | 26 |
 | data_items | 326 |
 | date_time_picker | 2 |
 | debug_toggle | 1 |
 | display_grid | 4 |
-| display_group | 153 |
+| display_group | 154 |
 | drawer | 1 |
 | google_sign_in_button | 2 |
 | image | 31 |
-| items | 17 |
+| items | 16 |
 | lottie (lottie_animation) | 1 |
 | lottie_animation | 9 |
 | nested_properties | 519 |
@@ -40,11 +38,11 @@
 | round_button | 35 |
 | select_text | 1 |
 | set_field | 4 |
-| set_variable | 5550 |
+| set_variable | 5547 |
 | simple_checkbox | 3 |
 | task_card | 4 |
 | task_progress_bar | 5 |
-| template | 831 |
+| template | 830 |
 | text | 340 |
 | text_area | 4 |
 | text_box | 24 |
@@ -53,7 +51,7 @@
 | toggle_bar | 5 |
 | update_action_list | 7 |
 | video | 4 |
-| youtube | 9 |
+| youtube | 10 |
 </details>
 
 <details >
@@ -73,7 +71,7 @@
 | emit: force_restart | 3 |
 | emit: server_sync | 9 |
 | emit: set_language | 2 |
-| emit: uncompleted | 189 |
+| emit: uncompleted | 188 |
 | feedback | 13 |
 | go_to | 33 |
 | go_to_url | 1 |
