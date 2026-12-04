@@ -1,0 +1,19 @@
+{
+  "flow_type": "global",
+  "flow_subtype": "onboarding",
+  "flow_name": "onboarding_page_0_video",
+  "status": "released",
+  "rows": [
+    {
+      "type": "declare_global_constant",
+      "name": "onboarding_video_intro",
+      "value": "**¡Te damos la bienvenida a @global.app_name! Nos da mucha alegría que estés aquí.**\n\n¡Mira este video para conocer más sobre @global.app_name."
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "onboarding_video_url",
+      "value": "https://www.youtube.com/watch?v=uiMR8RfJzyM",
+      "exclude_from_translation": true
+    }
+  ]
+}

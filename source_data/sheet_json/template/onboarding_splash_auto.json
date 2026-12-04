@@ -4,17 +4,49 @@
   "status": "released",
   "rows": [
     {
-      "type": "youtube",
-      "name": "onboarding_video",
-      "value": "https://www.youtube.com/watch?v=uiMR8RfJzyM",
-      "parameter_list": "orientation: portrait;"
+      "name": "skip_text",
+      "value": "@global.onboarding_splash_skip"
     },
     {
-      "type": "button",
-      "name": "button_skip",
-      "value": "@global.onboarding_splash_skip",
-      "action_list": "click | emit: completed",
-      "parameter_list": "style: navigation;"
+      "type": "begin_animated_slides",
+      "action_list": "completed | emit:completed;\nuncompleted | emit:uncompleted",
+      "parameter_list": "skip_text: @local.skip_text; \nstyle: light"
+    },
+    {
+      "type": "begin_items",
+      "name": "loop_slides",
+      "value": "@data.onboarding_splash_slides"
+    },
+    {
+      "type": "begin_animated_section",
+      "parameter_list": "duration: @item.duration_sec"
+    },
+    {
+      "type": "begin_template",
+      "name": "onboarding_splash_slide",
+      "value": "onboarding_splash_slide",
+      "condition": "!!@global.onboarding_footer_image_asset"
+    },
+    {
+      "name": "image",
+      "value": "@item.image_asset"
+    },
+    {
+      "name": "text",
+      "value": "@item.text",
+      "parameter_list": "style: center"
+    },
+    {
+      "type": "end_template"
+    },
+    {
+      "type": "end_animated_section"
+    },
+    {
+      "type": "end_items"
+    },
+    {
+      "type": "end_animated_slides"
     }
   ]
 }

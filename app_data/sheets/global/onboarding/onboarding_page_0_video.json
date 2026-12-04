@@ -1,0 +1,30 @@
+{
+  "flow_type": "global",
+  "flow_subtype": "onboarding",
+  "flow_name": "onboarding_page_0_video",
+  "status": "released",
+  "rows": [
+    {
+      "type": "declare_global_constant",
+      "name": "onboarding_video_intro",
+      "value": "**¡Te damos la bienvenida a @global.app_name! Nos da mucha alegría que estés aquí.**\n\n¡Mira este video para conocer más sobre @global.app_name.",
+      "_translations": {
+        "value": {}
+      }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "onboarding_video_url",
+      "value": "https://www.youtube.com/watch?v=uiMR8RfJzyM",
+      "_translations": {
+        "value": {}
+      },
+      "exclude_from_translation": true
+    }
+  ],
+  "_source": {
+    "name": "kids_teens_mx",
+    "path": "data/MX onboarding.xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/1VOolSeQCn71-GP1JbiDp2zqWg4ZZYqrtHIAjY7h4A-A"
+  }
+}

@@ -5,6 +5,8 @@
 | --- | --- |
 | accordion | 3 |
 | accordion_section | 6 |
+| animated_section | 1 |
+| animated_slides | 1 |
 | apple_sign_in_button | 2 |
 | audio | 4 |
 | button | 147 |
@@ -13,11 +15,11 @@
 | date_time_picker | 2 |
 | debug_toggle | 1 |
 | display_grid | 4 |
-| display_group | 154 |
+| display_group | 155 |
 | drawer | 1 |
 | google_sign_in_button | 2 |
 | image | 31 |
-| items | 16 |
+| items | 17 |
 | lottie (lottie_animation) | 1 |
 | lottie_animation | 9 |
 | nested_properties | 519 |
@@ -38,12 +40,12 @@
 | round_button | 35 |
 | select_text | 1 |
 | set_field | 4 |
-| set_variable | 5547 |
+| set_variable | 5550 |
 | simple_checkbox | 3 |
 | task_card | 4 |
 | task_progress_bar | 5 |
-| template | 830 |
-| text | 340 |
+| template | 831 |
+| text | 341 |
 | text_area | 4 |
 | text_box | 24 |
 | text_bubble | 34 |
@@ -65,13 +67,13 @@
 | asset_pack | 5 |
 | auth | 3 |
 | emit: changed | 7 |
-| emit: completed | 204 |
+| emit: completed | 205 |
 | emit: force_reload | 3 |
 | emit: force_reprocess | 15 |
 | emit: force_restart | 3 |
 | emit: server_sync | 9 |
 | emit: set_language | 2 |
-| emit: uncompleted | 188 |
+| emit: uncompleted | 189 |
 | feedback | 13 |
 | go_to | 33 |
 | go_to_url | 1 |
@@ -848,9 +850,9 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | generator |  | 9 |
 | global |  | 16 |
 | global | ab_testing | 3 |
-| global | onboarding | 18 |
+| global | onboarding | 19 |
 | global | proximal_outcomes | 4 |
-| template |  | 118 |
+| template |  | 119 |
 | template | ab_testing | 2 |
 | template | generated | 350 |
 | template | legal_terms | 4 |
