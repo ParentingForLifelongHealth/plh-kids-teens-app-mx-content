@@ -1,0 +1,119 @@
+{
+  "flow_type": "template",
+  "flow_name": "onboarding_settings_page_0",
+  "status": "released",
+  "rows": [
+    {
+      "type": "text",
+      "name": "text_intro",
+      "value": "@global.onboarding_video_intro",
+      "_translations": {
+        "value": {}
+      },
+      "exclude_from_translation": true,
+      "_nested_name": "text_intro",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "@global.onboarding_video_intro",
+            "matchedExpression": "@global.onboarding_video_intro",
+            "type": "global",
+            "fieldName": "onboarding_video_intro"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@global.onboarding_video_intro": [
+          "value"
+        ]
+      }
+    },
+    {
+      "type": "youtube",
+      "name": "onboarding_video",
+      "value": "@global.onboarding_video_url",
+      "_translations": {
+        "value": {}
+      },
+      "parameter_list": {
+        "orientation": "portrait"
+      },
+      "_nested_name": "onboarding_video",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "@global.onboarding_video_url",
+            "matchedExpression": "@global.onboarding_video_url",
+            "type": "global",
+            "fieldName": "onboarding_video_url"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@global.onboarding_video_url": [
+          "value"
+        ]
+      }
+    },
+    {
+      "type": "display_group",
+      "name": "dg_footer",
+      "parameter_list": {
+        "sticky": "bottom"
+      },
+      "style_list": [
+        "padding: 12px 24px"
+      ],
+      "exclude_from_translation": true,
+      "rows": [
+        {
+          "type": "button",
+          "name": "button_completed_2",
+          "value": "@global.continue",
+          "_translations": {
+            "value": {}
+          },
+          "action_list": [
+            {
+              "trigger": "click",
+              "action_id": "emit",
+              "args": [
+                "completed"
+              ],
+              "_raw": "click | emit: completed"
+            }
+          ],
+          "parameter_list": {
+            "style": "navigation"
+          },
+          "style_list": [
+            "flex: 1"
+          ],
+          "exclude_from_translation": true,
+          "_nested_name": "dg_footer.button_completed_2",
+          "_dynamicFields": {
+            "value": [
+              {
+                "fullExpression": "@global.continue",
+                "matchedExpression": "@global.continue",
+                "type": "global",
+                "fieldName": "continue"
+              }
+            ]
+          },
+          "_dynamicDependencies": {
+            "@global.continue": [
+              "value"
+            ]
+          }
+        }
+      ],
+      "_nested_name": "dg_footer"
+    }
+  ],
+  "_source": {
+    "name": "kids_teens_mx",
+    "path": "templates/MX onboarding templates.xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/1UZOzsoJsHd5-bzV7TF9qBroPO7tPh4JOsn-f4U8atBk"
+  }
+}

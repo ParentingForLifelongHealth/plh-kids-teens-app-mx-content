@@ -1,0 +1,38 @@
+{
+  "flow_type": "template",
+  "flow_name": "onboarding_settings_page_0",
+  "status": "released",
+  "rows": [
+    {
+      "type": "text",
+      "name": "text_intro",
+      "value": "@global.onboarding_video_intro",
+      "exclude_from_translation": true
+    },
+    {
+      "type": "youtube",
+      "name": "onboarding_video",
+      "value": "@global.onboarding_video_url",
+      "parameter_list": "orientation: portrait;"
+    },
+    {
+      "type": "begin_display_group",
+      "name": "dg_footer",
+      "parameter_list": "sticky: bottom;",
+      "style_list": "padding: 12px 24px;",
+      "exclude_from_translation": true
+    },
+    {
+      "type": "button",
+      "name": "button_completed_2",
+      "value": "@global.continue",
+      "action_list": "click | emit: completed;",
+      "parameter_list": "style: navigation;",
+      "style_list": "flex: 1",
+      "exclude_from_translation": true
+    },
+    {
+      "type": "end_display_group"
+    }
+  ]
+}
