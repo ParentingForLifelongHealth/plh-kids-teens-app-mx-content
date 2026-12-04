@@ -1,0 +1,841 @@
+{
+  "flow_type": "template",
+  "flow_subtype": "proximal_outcomes",
+  "flow_name": "onboarding_po_baseline_bars",
+  "status": "released",
+  "rows": [
+    {
+      "type": "update_action_list",
+      "action_list": [
+        {
+          "trigger": "nav_resume",
+          "action_id": "set_local",
+          "args": [
+            "start",
+            true
+          ],
+          "_raw": "nav_resume | set_local: start: true"
+        }
+      ],
+      "name": "update_action_list_3",
+      "_nested_name": "update_action_list_3"
+    },
+    {
+      "name": "start",
+      "value": true,
+      "type": "set_variable",
+      "_nested_name": "start"
+    },
+    {
+      "name": "tag_sensitive_value",
+      "value": "yes",
+      "_translations": {
+        "value": {}
+      },
+      "exclude_from_translation": true,
+      "type": "set_variable",
+      "_nested_name": "tag_sensitive_value"
+    },
+    {
+      "type": "data_items",
+      "name": "pick_base_1",
+      "value": "@data.proximal_outcomes",
+      "_translations": {
+        "value": {}
+      },
+      "action_list": [
+        {
+          "trigger": "data_changed",
+          "action_id": "set_field",
+          "args": [
+            "proximal_outcome_base_1_id",
+            "@items[0]?.id"
+          ],
+          "_raw": "data_changed | set_field: proximal_outcome_base_1_id: @items[0]?.id"
+        },
+        {
+          "trigger": "data_changed",
+          "action_id": "set_field",
+          "args": [
+            "proximal_outcome_base_1_domain",
+            "@items[0]?.domain"
+          ],
+          "_raw": "data_changed | set_field: proximal_outcome_base_1_domain: @items[0]?.domain"
+        }
+      ],
+      "parameter_list": {
+        "filter": "@item.tag_sensitive != @local.tag_sensitive_value",
+        "shuffle": "true",
+        "limit": "1"
+      },
+      "condition": "!@fields.proximal_outcome_base_1_id",
+      "exclude_from_translation": true,
+      "_nested_name": "pick_base_1",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "@data.proximal_outcomes",
+            "matchedExpression": "@data.proximal_outcomes",
+            "type": "data",
+            "fieldName": "proximal_outcomes"
+          }
+        ],
+        "parameter_list": {
+          "filter": [
+            {
+              "fullExpression": "@item.tag_sensitive != @local.tag_sensitive_value",
+              "matchedExpression": "@item.tag_sensitive",
+              "type": "item",
+              "fieldName": "tag_sensitive"
+            },
+            {
+              "fullExpression": "@item.tag_sensitive != @local.tag_sensitive_value",
+              "matchedExpression": "@local.tag_sensitive_value",
+              "type": "local",
+              "fieldName": "tag_sensitive_value"
+            }
+          ]
+        },
+        "condition": [
+          {
+            "fullExpression": "!@fields.proximal_outcome_base_1_id",
+            "matchedExpression": "!@fields.proximal_outcome_base_1_id",
+            "type": "fields",
+            "fieldName": "proximal_outcome_base_1_id"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@data.proximal_outcomes": [
+          "value"
+        ],
+        "@item.tag_sensitive": [
+          "parameter_list.filter"
+        ],
+        "@local.tag_sensitive_value": [
+          "parameter_list.filter"
+        ],
+        "!@fields.proximal_outcome_base_1_id": [
+          "condition"
+        ]
+      }
+    },
+    {
+      "type": "data_items",
+      "name": "pick_base_2",
+      "value": "@data.proximal_outcomes",
+      "_translations": {
+        "value": {}
+      },
+      "action_list": [
+        {
+          "trigger": "data_changed",
+          "action_id": "set_field",
+          "args": [
+            "proximal_outcome_base_2_id",
+            "@items[0]?.id"
+          ],
+          "_raw": "data_changed | set_field: proximal_outcome_base_2_id: @items[0]?.id"
+        }
+      ],
+      "parameter_list": {
+        "filter": "(@item.id != @fields.proximal_outcome_base_1_id && @item.domain != @fields.proximal_outcome_base_1_domain)",
+        "shuffle": "true",
+        "limit": "1"
+      },
+      "condition": "!!@fields.proximal_outcome_base_1_id && !@fields.proximal_outcome_base_2_id",
+      "exclude_from_translation": true,
+      "_nested_name": "pick_base_2",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "@data.proximal_outcomes",
+            "matchedExpression": "@data.proximal_outcomes",
+            "type": "data",
+            "fieldName": "proximal_outcomes"
+          }
+        ],
+        "parameter_list": {
+          "filter": [
+            {
+              "fullExpression": "(@item.id != @fields.proximal_outcome_base_1_id && @item.domain != @fields.proximal_outcome_base_1_domain)",
+              "matchedExpression": "@item.id",
+              "type": "item",
+              "fieldName": "id"
+            },
+            {
+              "fullExpression": "(@item.id != @fields.proximal_outcome_base_1_id && @item.domain != @fields.proximal_outcome_base_1_domain)",
+              "matchedExpression": "@fields.proximal_outcome_base_1_id",
+              "type": "fields",
+              "fieldName": "proximal_outcome_base_1_id"
+            },
+            {
+              "fullExpression": "(@item.id != @fields.proximal_outcome_base_1_id && @item.domain != @fields.proximal_outcome_base_1_domain)",
+              "matchedExpression": "@item.domain",
+              "type": "item",
+              "fieldName": "domain"
+            },
+            {
+              "fullExpression": "(@item.id != @fields.proximal_outcome_base_1_id && @item.domain != @fields.proximal_outcome_base_1_domain)",
+              "matchedExpression": "@fields.proximal_outcome_base_1_domain",
+              "type": "fields",
+              "fieldName": "proximal_outcome_base_1_domain"
+            }
+          ]
+        },
+        "condition": [
+          {
+            "fullExpression": "!!@fields.proximal_outcome_base_1_id && !@fields.proximal_outcome_base_2_id",
+            "matchedExpression": "!@fields.proximal_outcome_base_1_id",
+            "type": "fields",
+            "fieldName": "proximal_outcome_base_1_id"
+          },
+          {
+            "fullExpression": "!!@fields.proximal_outcome_base_1_id && !@fields.proximal_outcome_base_2_id",
+            "matchedExpression": "!@fields.proximal_outcome_base_2_id",
+            "type": "fields",
+            "fieldName": "proximal_outcome_base_2_id"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@data.proximal_outcomes": [
+          "value"
+        ],
+        "@item.id": [
+          "parameter_list.filter"
+        ],
+        "@fields.proximal_outcome_base_1_id": [
+          "parameter_list.filter"
+        ],
+        "@item.domain": [
+          "parameter_list.filter"
+        ],
+        "@fields.proximal_outcome_base_1_domain": [
+          "parameter_list.filter"
+        ],
+        "!@fields.proximal_outcome_base_1_id": [
+          "condition"
+        ],
+        "!@fields.proximal_outcome_base_2_id": [
+          "condition"
+        ]
+      }
+    },
+    {
+      "type": "plh_progress_bar",
+      "name": "bar_1",
+      "action_list": [
+        {
+          "trigger": "on_progress",
+          "action_id": "set_local",
+          "args": [
+            "start",
+            false
+          ],
+          "_raw": "on_progress: 50 | set_local: start: false",
+          "trigger_args": [
+            "50"
+          ]
+        },
+        {
+          "trigger": "on_progress",
+          "action_id": "add_data",
+          "args": [],
+          "_raw": "on_progress: 50 | add_data |\n_list_id: proximal_outcome_data,\nentry_point_count: @fields.proximal_outcome_time_point_count,\nentry_point: @fields.proximal_outcome_time_point,\nentered_ts: @calc(now()),\nquestion_type: goal",
+          "trigger_args": [
+            "50"
+          ],
+          "params": {
+            "_list_id": "proximal_outcome_data",
+            "entry_point_count": "@fields.proximal_outcome_time_point_count",
+            "entry_point": "@fields.proximal_outcome_time_point",
+            "entered_ts": "@calc(now())",
+            "question_type": "goal"
+          }
+        },
+        {
+          "trigger": "on_progress",
+          "action_id": "set_field",
+          "args": [
+            "curr_prox_out_row_id",
+            "new"
+          ],
+          "_raw": "on_progress: 50 | set_field: curr_prox_out_row_id: new",
+          "trigger_args": [
+            "50"
+          ]
+        },
+        {
+          "trigger": "on_progress",
+          "action_id": "pop_up",
+          "args": [
+            "proximal_outcome_qs_goal"
+          ],
+          "_raw": "on_progress: 50 | pop_up: proximal_outcome_qs_goal",
+          "trigger_args": [
+            "50"
+          ]
+        }
+      ],
+      "parameter_list": {
+        "title": "@data.onboarding_progress_bars.id_1.text",
+        "duration": "@data.onboarding_progress_bars.id_1.timespan",
+        "auto_play": "@local.start",
+        "color": "@data.onboarding_progress_bars.id_1.colour",
+        "show_percentage": "true"
+      },
+      "style_list": [
+        "margin-top: 28px"
+      ],
+      "exclude_from_translation": true,
+      "_nested_name": "bar_1",
+      "_dynamicFields": {
+        "action_list": {
+          "1": {
+            "_raw": [
+              {
+                "fullExpression": "on_progress: 50 | add_data |\n_list_id: proximal_outcome_data,\nentry_point_count: @fields.proximal_outcome_time_point_count,\nentry_point: @fields.proximal_outcome_time_point,\nentered_ts: @calc(now()),\nquestion_type: goal",
+                "matchedExpression": "@fields.proximal_outcome_time_point_count",
+                "type": "fields",
+                "fieldName": "proximal_outcome_time_point_count"
+              },
+              {
+                "fullExpression": "on_progress: 50 | add_data |\n_list_id: proximal_outcome_data,\nentry_point_count: @fields.proximal_outcome_time_point_count,\nentry_point: @fields.proximal_outcome_time_point,\nentered_ts: @calc(now()),\nquestion_type: goal",
+                "matchedExpression": "@fields.proximal_outcome_time_point",
+                "type": "fields",
+                "fieldName": "proximal_outcome_time_point"
+              }
+            ],
+            "params": {
+              "entry_point_count": [
+                {
+                  "fullExpression": "@fields.proximal_outcome_time_point_count",
+                  "matchedExpression": "@fields.proximal_outcome_time_point_count",
+                  "type": "fields",
+                  "fieldName": "proximal_outcome_time_point_count"
+                }
+              ],
+              "entry_point": [
+                {
+                  "fullExpression": "@fields.proximal_outcome_time_point",
+                  "matchedExpression": "@fields.proximal_outcome_time_point",
+                  "type": "fields",
+                  "fieldName": "proximal_outcome_time_point"
+                }
+              ],
+              "entered_ts": [
+                {
+                  "fullExpression": "@calc(now())",
+                  "matchedExpression": "@calc(now())",
+                  "type": "calc",
+                  "fieldName": "now()"
+                }
+              ]
+            }
+          }
+        },
+        "parameter_list": {
+          "title": [
+            {
+              "fullExpression": "@data.onboarding_progress_bars.id_1.text",
+              "matchedExpression": "@data.onboarding_progress_bars.id_1.text",
+              "type": "data",
+              "fieldName": "onboarding_progress_bars"
+            }
+          ],
+          "duration": [
+            {
+              "fullExpression": "@data.onboarding_progress_bars.id_1.timespan",
+              "matchedExpression": "@data.onboarding_progress_bars.id_1.timespan",
+              "type": "data",
+              "fieldName": "onboarding_progress_bars"
+            }
+          ],
+          "auto_play": [
+            {
+              "fullExpression": "@local.start",
+              "matchedExpression": "@local.start",
+              "type": "local",
+              "fieldName": "start"
+            }
+          ],
+          "color": [
+            {
+              "fullExpression": "@data.onboarding_progress_bars.id_1.colour",
+              "matchedExpression": "@data.onboarding_progress_bars.id_1.colour",
+              "type": "data",
+              "fieldName": "onboarding_progress_bars"
+            }
+          ]
+        }
+      },
+      "_dynamicDependencies": {
+        "@fields.proximal_outcome_time_point_count": [
+          "action_list.1._raw",
+          "action_list.1.params.entry_point_count"
+        ],
+        "@fields.proximal_outcome_time_point": [
+          "action_list.1._raw",
+          "action_list.1.params.entry_point"
+        ],
+        "@calc(now())": [
+          "action_list.1.params.entered_ts"
+        ],
+        "@data.onboarding_progress_bars.id_1.text": [
+          "parameter_list.title"
+        ],
+        "@data.onboarding_progress_bars.id_1.timespan": [
+          "parameter_list.duration"
+        ],
+        "@local.start": [
+          "parameter_list.auto_play"
+        ],
+        "@data.onboarding_progress_bars.id_1.colour": [
+          "parameter_list.color"
+        ]
+      }
+    },
+    {
+      "type": "plh_progress_bar",
+      "name": "bar_2",
+      "action_list": [
+        {
+          "trigger": "on_progress",
+          "action_id": "set_local",
+          "args": [
+            "start",
+            false
+          ],
+          "_raw": "on_progress: 50 | set_local: start: false",
+          "trigger_args": [
+            "50"
+          ]
+        },
+        {
+          "trigger": "on_progress",
+          "action_id": "add_data",
+          "args": [],
+          "_raw": "on_progress: 50 | add_data |\n_list_id: proximal_outcome_data,\nentry_point_count: @fields.proximal_outcome_time_point_count,\nentry_point: @fields.proximal_outcome_time_point,\nentered_ts: @calc(now()),\nquestion_type: qs1",
+          "trigger_args": [
+            "50"
+          ],
+          "params": {
+            "_list_id": "proximal_outcome_data",
+            "entry_point_count": "@fields.proximal_outcome_time_point_count",
+            "entry_point": "@fields.proximal_outcome_time_point",
+            "entered_ts": "@calc(now())",
+            "question_type": "qs1"
+          }
+        },
+        {
+          "trigger": "on_progress",
+          "action_id": "set_field",
+          "args": [
+            "curr_prox_out_row_id",
+            "new"
+          ],
+          "_raw": "on_progress: 50 | set_field: curr_prox_out_row_id: new",
+          "trigger_args": [
+            "50"
+          ]
+        },
+        {
+          "trigger": "on_progress",
+          "action_id": "pop_up",
+          "args": [
+            "proximal_outcome_qs_base_1"
+          ],
+          "_raw": "on_progress: 50 | pop_up: proximal_outcome_qs_base_1",
+          "trigger_args": [
+            "50"
+          ]
+        }
+      ],
+      "parameter_list": {
+        "title": "@data.onboarding_progress_bars.id_2.text",
+        "duration": "@data.onboarding_progress_bars.id_2.timespan",
+        "auto_play": "@local.bar_1 == 100 && @local.start",
+        "color": "@data.onboarding_progress_bars.id_2.colour",
+        "show_percentage": "true"
+      },
+      "exclude_from_translation": true,
+      "_nested_name": "bar_2",
+      "_dynamicFields": {
+        "action_list": {
+          "1": {
+            "_raw": [
+              {
+                "fullExpression": "on_progress: 50 | add_data |\n_list_id: proximal_outcome_data,\nentry_point_count: @fields.proximal_outcome_time_point_count,\nentry_point: @fields.proximal_outcome_time_point,\nentered_ts: @calc(now()),\nquestion_type: qs1",
+                "matchedExpression": "@fields.proximal_outcome_time_point_count",
+                "type": "fields",
+                "fieldName": "proximal_outcome_time_point_count"
+              },
+              {
+                "fullExpression": "on_progress: 50 | add_data |\n_list_id: proximal_outcome_data,\nentry_point_count: @fields.proximal_outcome_time_point_count,\nentry_point: @fields.proximal_outcome_time_point,\nentered_ts: @calc(now()),\nquestion_type: qs1",
+                "matchedExpression": "@fields.proximal_outcome_time_point",
+                "type": "fields",
+                "fieldName": "proximal_outcome_time_point"
+              }
+            ],
+            "params": {
+              "entry_point_count": [
+                {
+                  "fullExpression": "@fields.proximal_outcome_time_point_count",
+                  "matchedExpression": "@fields.proximal_outcome_time_point_count",
+                  "type": "fields",
+                  "fieldName": "proximal_outcome_time_point_count"
+                }
+              ],
+              "entry_point": [
+                {
+                  "fullExpression": "@fields.proximal_outcome_time_point",
+                  "matchedExpression": "@fields.proximal_outcome_time_point",
+                  "type": "fields",
+                  "fieldName": "proximal_outcome_time_point"
+                }
+              ],
+              "entered_ts": [
+                {
+                  "fullExpression": "@calc(now())",
+                  "matchedExpression": "@calc(now())",
+                  "type": "calc",
+                  "fieldName": "now()"
+                }
+              ]
+            }
+          }
+        },
+        "parameter_list": {
+          "title": [
+            {
+              "fullExpression": "@data.onboarding_progress_bars.id_2.text",
+              "matchedExpression": "@data.onboarding_progress_bars.id_2.text",
+              "type": "data",
+              "fieldName": "onboarding_progress_bars"
+            }
+          ],
+          "duration": [
+            {
+              "fullExpression": "@data.onboarding_progress_bars.id_2.timespan",
+              "matchedExpression": "@data.onboarding_progress_bars.id_2.timespan",
+              "type": "data",
+              "fieldName": "onboarding_progress_bars"
+            }
+          ],
+          "auto_play": [
+            {
+              "fullExpression": "@local.bar_1 == 100 && @local.start",
+              "matchedExpression": "@local.bar_1",
+              "type": "local",
+              "fieldName": "bar_1"
+            },
+            {
+              "fullExpression": "@local.bar_1 == 100 && @local.start",
+              "matchedExpression": "@local.start",
+              "type": "local",
+              "fieldName": "start"
+            }
+          ],
+          "color": [
+            {
+              "fullExpression": "@data.onboarding_progress_bars.id_2.colour",
+              "matchedExpression": "@data.onboarding_progress_bars.id_2.colour",
+              "type": "data",
+              "fieldName": "onboarding_progress_bars"
+            }
+          ]
+        }
+      },
+      "_dynamicDependencies": {
+        "@fields.proximal_outcome_time_point_count": [
+          "action_list.1._raw",
+          "action_list.1.params.entry_point_count"
+        ],
+        "@fields.proximal_outcome_time_point": [
+          "action_list.1._raw",
+          "action_list.1.params.entry_point"
+        ],
+        "@calc(now())": [
+          "action_list.1.params.entered_ts"
+        ],
+        "@data.onboarding_progress_bars.id_2.text": [
+          "parameter_list.title"
+        ],
+        "@data.onboarding_progress_bars.id_2.timespan": [
+          "parameter_list.duration"
+        ],
+        "@local.bar_1": [
+          "parameter_list.auto_play"
+        ],
+        "@local.start": [
+          "parameter_list.auto_play"
+        ],
+        "@data.onboarding_progress_bars.id_2.colour": [
+          "parameter_list.color"
+        ]
+      }
+    },
+    {
+      "type": "plh_progress_bar",
+      "name": "bar_3",
+      "action_list": [
+        {
+          "trigger": "on_progress",
+          "action_id": "set_local",
+          "args": [
+            "start",
+            false
+          ],
+          "_raw": "on_progress: 50 | set_local: start: false",
+          "trigger_args": [
+            "50"
+          ]
+        },
+        {
+          "trigger": "on_progress",
+          "action_id": "add_data",
+          "args": [],
+          "_raw": "on_progress: 50 | add_data |\n_list_id: proximal_outcome_data,\nentry_point_count: @fields.proximal_outcome_time_point_count,\nentry_point: @fields.proximal_outcome_time_point,\nentered_ts: @calc(now()),\nquestion_type: qs2",
+          "trigger_args": [
+            "50"
+          ],
+          "params": {
+            "_list_id": "proximal_outcome_data",
+            "entry_point_count": "@fields.proximal_outcome_time_point_count",
+            "entry_point": "@fields.proximal_outcome_time_point",
+            "entered_ts": "@calc(now())",
+            "question_type": "qs2"
+          }
+        },
+        {
+          "trigger": "on_progress",
+          "action_id": "set_field",
+          "args": [
+            "curr_prox_out_row_id",
+            "new"
+          ],
+          "_raw": "on_progress: 50 | set_field: curr_prox_out_row_id: new",
+          "trigger_args": [
+            "50"
+          ]
+        },
+        {
+          "trigger": "on_progress",
+          "action_id": "set_field",
+          "args": [
+            "prox_7d_last_ts",
+            "@calc(now())"
+          ],
+          "_raw": "on_progress: 50 | set_field: prox_7d_last_ts: @calc(now())",
+          "trigger_args": [
+            "50"
+          ]
+        },
+        {
+          "trigger": "on_progress",
+          "action_id": "set_field",
+          "args": [
+            "prox_14d_last_ts",
+            "@calc(now())"
+          ],
+          "_raw": "on_progress: 50 | set_field: prox_14d_last_ts: @calc(now())",
+          "trigger_args": [
+            "50"
+          ]
+        },
+        {
+          "trigger": "on_progress",
+          "action_id": "pop_up",
+          "args": [
+            "proximal_outcome_qs_base_2"
+          ],
+          "_raw": "on_progress: 50 | pop_up: proximal_outcome_qs_base_2",
+          "trigger_args": [
+            "50"
+          ]
+        },
+        {
+          "trigger": "completed",
+          "action_id": "emit",
+          "args": [
+            "completed"
+          ],
+          "_raw": "completed | emit: completed"
+        }
+      ],
+      "parameter_list": {
+        "title": "@data.onboarding_progress_bars.id_3.text",
+        "duration": "@data.onboarding_progress_bars.id_3.timespan",
+        "auto_play": "@local.bar_2 == 100 && @local.start",
+        "color": "@data.onboarding_progress_bars.id_3.colour",
+        "show_percentage": "true"
+      },
+      "exclude_from_translation": true,
+      "_nested_name": "bar_3",
+      "_dynamicFields": {
+        "action_list": {
+          "1": {
+            "_raw": [
+              {
+                "fullExpression": "on_progress: 50 | add_data |\n_list_id: proximal_outcome_data,\nentry_point_count: @fields.proximal_outcome_time_point_count,\nentry_point: @fields.proximal_outcome_time_point,\nentered_ts: @calc(now()),\nquestion_type: qs2",
+                "matchedExpression": "@fields.proximal_outcome_time_point_count",
+                "type": "fields",
+                "fieldName": "proximal_outcome_time_point_count"
+              },
+              {
+                "fullExpression": "on_progress: 50 | add_data |\n_list_id: proximal_outcome_data,\nentry_point_count: @fields.proximal_outcome_time_point_count,\nentry_point: @fields.proximal_outcome_time_point,\nentered_ts: @calc(now()),\nquestion_type: qs2",
+                "matchedExpression": "@fields.proximal_outcome_time_point",
+                "type": "fields",
+                "fieldName": "proximal_outcome_time_point"
+              }
+            ],
+            "params": {
+              "entry_point_count": [
+                {
+                  "fullExpression": "@fields.proximal_outcome_time_point_count",
+                  "matchedExpression": "@fields.proximal_outcome_time_point_count",
+                  "type": "fields",
+                  "fieldName": "proximal_outcome_time_point_count"
+                }
+              ],
+              "entry_point": [
+                {
+                  "fullExpression": "@fields.proximal_outcome_time_point",
+                  "matchedExpression": "@fields.proximal_outcome_time_point",
+                  "type": "fields",
+                  "fieldName": "proximal_outcome_time_point"
+                }
+              ],
+              "entered_ts": [
+                {
+                  "fullExpression": "@calc(now())",
+                  "matchedExpression": "@calc(now())",
+                  "type": "calc",
+                  "fieldName": "now()"
+                }
+              ]
+            }
+          },
+          "3": {
+            "args": {
+              "1": [
+                {
+                  "fullExpression": "@calc(now())",
+                  "matchedExpression": "@calc(now())",
+                  "type": "calc",
+                  "fieldName": "now()"
+                }
+              ]
+            },
+            "_raw": [
+              {
+                "fullExpression": "on_progress: 50 | set_field: prox_7d_last_ts: @calc(now())",
+                "matchedExpression": "@calc(now())",
+                "type": "calc",
+                "fieldName": "now()"
+              }
+            ]
+          },
+          "4": {
+            "args": {
+              "1": [
+                {
+                  "fullExpression": "@calc(now())",
+                  "matchedExpression": "@calc(now())",
+                  "type": "calc",
+                  "fieldName": "now()"
+                }
+              ]
+            },
+            "_raw": [
+              {
+                "fullExpression": "on_progress: 50 | set_field: prox_14d_last_ts: @calc(now())",
+                "matchedExpression": "@calc(now())",
+                "type": "calc",
+                "fieldName": "now()"
+              }
+            ]
+          }
+        },
+        "parameter_list": {
+          "title": [
+            {
+              "fullExpression": "@data.onboarding_progress_bars.id_3.text",
+              "matchedExpression": "@data.onboarding_progress_bars.id_3.text",
+              "type": "data",
+              "fieldName": "onboarding_progress_bars"
+            }
+          ],
+          "duration": [
+            {
+              "fullExpression": "@data.onboarding_progress_bars.id_3.timespan",
+              "matchedExpression": "@data.onboarding_progress_bars.id_3.timespan",
+              "type": "data",
+              "fieldName": "onboarding_progress_bars"
+            }
+          ],
+          "auto_play": [
+            {
+              "fullExpression": "@local.bar_2 == 100 && @local.start",
+              "matchedExpression": "@local.bar_2",
+              "type": "local",
+              "fieldName": "bar_2"
+            },
+            {
+              "fullExpression": "@local.bar_2 == 100 && @local.start",
+              "matchedExpression": "@local.start",
+              "type": "local",
+              "fieldName": "start"
+            }
+          ],
+          "color": [
+            {
+              "fullExpression": "@data.onboarding_progress_bars.id_3.colour",
+              "matchedExpression": "@data.onboarding_progress_bars.id_3.colour",
+              "type": "data",
+              "fieldName": "onboarding_progress_bars"
+            }
+          ]
+        }
+      },
+      "_dynamicDependencies": {
+        "@fields.proximal_outcome_time_point_count": [
+          "action_list.1._raw",
+          "action_list.1.params.entry_point_count"
+        ],
+        "@fields.proximal_outcome_time_point": [
+          "action_list.1._raw",
+          "action_list.1.params.entry_point"
+        ],
+        "@calc(now())": [
+          "action_list.1.params.entered_ts",
+          "action_list.3.args.1",
+          "action_list.3._raw",
+          "action_list.4.args.1",
+          "action_list.4._raw"
+        ],
+        "@data.onboarding_progress_bars.id_3.text": [
+          "parameter_list.title"
+        ],
+        "@data.onboarding_progress_bars.id_3.timespan": [
+          "parameter_list.duration"
+        ],
+        "@local.bar_2": [
+          "parameter_list.auto_play"
+        ],
+        "@local.start": [
+          "parameter_list.auto_play"
+        ],
+        "@data.onboarding_progress_bars.id_3.colour": [
+          "parameter_list.color"
+        ]
+      }
+    }
+  ],
+  "_source": {
+    "name": "kids_teens_global V3",
+    "path": "templates/PLH proximal outcomes.xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/17Ti5gmQDWeKBrprr75UlTLVG7VCdYXQtLG31Ch8O4JE"
+  }
+}

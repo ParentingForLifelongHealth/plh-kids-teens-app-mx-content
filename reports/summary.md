@@ -9,16 +9,16 @@
 | animated_slides | 1 |
 | apple_sign_in_button | 2 |
 | audio | 4 |
-| button | 147 |
+| button | 148 |
 | combo_box | 26 |
-| data_items | 326 |
+| data_items | 328 |
 | date_time_picker | 2 |
 | debug_toggle | 1 |
 | display_grid | 4 |
-| display_group | 155 |
+| display_group | 160 |
 | drawer | 1 |
 | google_sign_in_button | 2 |
-| image | 31 |
+| image | 32 |
 | items | 17 |
 | lottie (lottie_animation) | 1 |
 | lottie_animation | 9 |
@@ -32,7 +32,7 @@
 | plh_lesson_cta | 4 |
 | plh_module_details_header | 1 |
 | plh_module_list_item | 2 |
-| plh_progress_bar | 8 |
+| plh_progress_bar | 15 |
 | plh_progress_summary | 1 |
 | qr_code | 1 |
 | radio_button_grid | 10 |
@@ -40,18 +40,18 @@
 | round_button | 35 |
 | select_text | 1 |
 | set_field | 4 |
-| set_variable | 5550 |
+| set_variable | 5570 |
 | simple_checkbox | 3 |
 | task_card | 4 |
 | task_progress_bar | 5 |
-| template | 831 |
-| text | 341 |
+| template | 835 |
+| text | 345 |
 | text_area | 4 |
 | text_box | 24 |
 | text_bubble | 34 |
-| title | 76 |
+| title | 77 |
 | toggle_bar | 5 |
-| update_action_list | 7 |
+| update_action_list | 8 |
 | video | 4 |
 | youtube | 10 |
 </details>
@@ -62,12 +62,12 @@
 | type | count |
 | --- | --- |
 | <br>changed | 4 |
-| add_data | 17 |
+| add_data | 20 |
 | app_update | 1 |
-| asset_pack | 5 |
+| asset_pack | 6 |
 | auth | 3 |
 | emit: changed | 7 |
-| emit: completed | 205 |
+| emit: completed | 208 |
 | emit: force_reload | 3 |
 | emit: force_reprocess | 15 |
 | emit: force_restart | 3 |
@@ -81,14 +81,14 @@
 | nav_stack | 1032 |
 | notification | 1 |
 | plh_certificate | 23 |
-| pop_up | 458 |
+| pop_up | 461 |
 | reset_app | 4 |
 | reset_data | 3 |
 | save_to_device | 3 |
 | set_data | 488 |
-| set_field | 1274 |
+| set_field | 1285 |
 | set_item | 30 |
-| set_local | 790 |
+| set_local | 804 |
 | share | 4 |
 | task | 2 |
 | toast | 78 |
@@ -98,16 +98,19 @@
 <details open>
 <summary><h2>Estimated App Size on Device</h2></summary>
 
-Estimated space the app takes up on an Android or iOS device.
+Estimated space the app takes up on an Android or iOS device. Asset packs are unzipped once downloaded and the zip is not kept, so each pack takes up its unzipped size. Users only have the packs the app has downloaded for them, so the actual size on a device falls between the two totals.
 
 | item | download | on_device |
 | --- | --- | --- |
 | App code (estimate) | - | 16.2 MB |
-| App content (sheets and translations) | - | 18.8 MB |
-| Bundled assets | - | 51.4 MB |
-| Total | - | 86.4 MB |
+| App content (sheets and translations) | - | 18.9 MB |
+| Bundled assets | - | 28.4 MB |
+| Total without asset packs | - | 63.5 MB |
+| Asset pack: assets_child | 6.1 MB | 18.5 MB |
+| Asset pack: assets_teen | 3.1 MB | 10.2 MB |
+| Total with all asset packs | 9.1 MB | 86.4 MB |
 
-App code is a fixed estimate and excludes native Android and iOS code.
+App code is a fixed estimate and excludes native Android and iOS code. Files that appear in more than one asset pack are stored once and counted once.
 </details>
 
 <details open>
@@ -115,7 +118,7 @@ App code is a fixed estimate and excludes native Android and iOS code.
 
 | assets | KB | MB |
 | --- | --- | --- |
-| total | 48997 KB | 49 MB |
+| total | 48986 KB | 49 MB |
 | unused | 2399 KB | 2.4 MB |
 </details>
 
@@ -140,10 +143,6 @@ Assets that appear in app-data but do not have references within sheets
 | images/badges/badge_6.svg | 42.3 |
 | images/badges/badge_7.svg | 25.4 |
 | images/badges/badge_8.svg | 27.4 |
-| images/comic/mental_health/strengths/strenghts_1.svg | 62.2 |
-| images/comic/mental_health/strengths/strenghts_2.svg | 59.2 |
-| images/comic/mental_health/strengths/strenghts_3.svg | 59.4 |
-| images/comic/mental_health/strengths/strenghts_4.svg | 36.1 |
 | images/faces/confused.svg | 2 |
 | images/faces/flushed_face.svg | 4.9 |
 | images/faces/tired.svg | 3.3 |
@@ -240,7 +239,10 @@ Assets that appear in app-data but do not have references within sheets
 | images/rewards/reward_3_familia_naranja.webp | 149.2 |
 | images/rewards/reward_4_familia_turquesa.webp | 131.8 |
 | lottie/relax/square_flow.json | 5.9 |
-| lottie/ux/bulging_circles.txt | 0.2 |
+| images/comic/mental_health/strengths/strenghts_1.svg | 62.2 |
+| images/comic/mental_health/strengths/strenghts_2.svg | 59.2 |
+| images/comic/mental_health/strengths/strenghts_3.svg | 59.4 |
+| images/comic/mental_health/strengths/strenghts_4.svg | 36.1 |
 </details>
 
 <details open>
@@ -676,7 +678,7 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | images/icons/SOLUCIONES.png | 4.4 | 4 |
 | images/icons/TIEMPO_EN_PANTALLA.png | 3.5 | 6 |
 | images/icons/VALIDA_EMOCIONES.png | 5.2 | 94 |
-| images/icons/bug.svg | 1.2 | 5 |
+| images/icons/bug.svg | 1.2 | 7 |
 | images/icons/caution.svg | 1.9 | 75 |
 | images/icons/celebration.svg | 70.4 | 1 |
 | images/icons/chatbubble-ellipses-outline.svg | 0.8 | 1 |
@@ -743,7 +745,6 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | lottie/relax/heart.json | 46.7 | 22 |
 | lottie/relax/looping_rings.json | 10.4 | 27 |
 | lottie/relax/soothing_waves.json | 7.6 | 22 |
-| lottie/ux/bulging_circles.json | 11.8 | 1 |
 | lottie/ux/checkmark.json | 52.3 | 2 |
 | lottie/ux/congrats.json | 55.2 | 1 |
 </details>
@@ -841,7 +842,7 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | data_list | modules_thoughts_feelings_t | 1 |
 | data_list | modules_thoughts_feelings_yc | 1 |
 | data_list | notifications | 1 |
-| data_list | onboarding | 2 |
+| data_list | onboarding | 3 |
 | data_list | proximal_outcomes | 10 |
 | data_list | relax | 1 |
 | data_list | support | 2 |
@@ -852,9 +853,9 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | global | ab_testing | 3 |
 | global | onboarding | 19 |
 | global | proximal_outcomes | 4 |
-| template |  | 119 |
+| template |  | 122 |
 | template | ab_testing | 2 |
 | template | generated | 350 |
 | template | legal_terms | 4 |
-| template | proximal_outcomes | 19 |
+| template | proximal_outcomes | 20 |
 </details>

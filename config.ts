@@ -4,7 +4,7 @@ const config = generateDeploymentConfig("plh_kids_teens_mx");
 
 config.git = {
   content_repo: "https://github.com/ParentingForLifelongHealth/plh-kids-teens-app-mx-content.git",
-  content_tag_latest: "1.4.3",
+  content_tag_latest: "1.5.0",
 };
 
 config.google_drive.sheets_folders = [
@@ -19,36 +19,31 @@ config.google_drive.sheets_folders = [
   { id: "1hgONPg9pMhIBgJjZVbX-n3USz-7dRKOf", name: "kids_teens_mx" }  
 ];
 
-config.google_drive.assets_folders = [
-  //{ id: "1abaL1QGd33NqqLoKuo2t9fVWKmh5ouM9", name: "kids_global_assets" },
-  //{ id: "11FFBdMbwQ8aiUkprH-qXYC-uONXmJLHs", name: "kids_teens_global V2 assets" },
-  //{ id: "18QBUUI7k9KYKCJHWCnNAHo-_9z1oDf3G", name: "temp_assets_mx"}
-];
+config.google_drive.assets_folders = [];
 
 config.canto = {
   url: "https://parentingforlifelonghealth.canto.com",
   sourceFolders: [
     {
-      id: "VSU1U", name: "Mexico Canto Assets" /*,
+      id: "VSU1U", name: "Mexico Canto Assets",
       remote_assets: [
         {
-          name: "assets_facilitator_female",
+          name: "assets_child",
           condition: {
             type: "custom_field",
-            field: "Facilitator Gender",
-            value: "F",
+            field: "Child Age Category",
+            value: "Child",
           },
         },
         {
-          name: "assets_facilitator_male",
+          name: "assets_teen",
           condition: {
             type: "custom_field",
-            field: "Facilitator Gender",
-            value: "M",
+            field: "Child Age Category",
+            value: "Teen",
           },
         }
-      ],
-      */
+      ]
     }
   ],
   languageMappings: {

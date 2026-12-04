@@ -1,0 +1,159 @@
+{
+  "flow_type": "template",
+  "flow_name": "onboarding_loading",
+  "status": "released",
+  "rows": [
+    {
+      "name": "show_success_page",
+      "value": false,
+      "exclude_from_translation": true
+    },
+    {
+      "name": "bars_done",
+      "value": false,
+      "exclude_from_translation": true,
+      "comments": "Set to true when bars 1-3 (either version) have finished"
+    },
+    {
+      "name": "po_answered_now",
+      "value": false,
+      "exclude_from_translation": true,
+      "comments": "true once the questions were answered on this visit; keeps the question bars on screen"
+    },
+    {
+      "name": "ask_po",
+      "value": "@global.has_proximal_outcomes && @fields.proximal_outcome_time_point == \"baseline\" && (!@fields.proximal_outcome_baseline_completed || @local.po_answered_now)",
+      "exclude_from_translation": true,
+      "comments": "Ask the baseline questions only once: proximal_outcome_time_point is set by the final button.\nStops a reopened onboarding (app restarted mid-download, pack update) from asking them again."
+    },
+    {
+      "name": "asset_pack_id",
+      "value": "@global.asset_pack_id",
+      "exclude_from_translation": true
+    },
+    {
+      "name": "download_status",
+      "exclude_from_translation": true,
+      "comments": "From _asset_packs: in_progress, waiting_for_connection, cancelled, completed, error"
+    },
+    {
+      "name": "download_progress_percent",
+      "value": 0,
+      "exclude_from_translation": true
+    },
+    {
+      "name": "bar_4_gate",
+      "value": 0,
+      "exclude_from_translation": true,
+      "comments": "bar_4 may only run while the download is at least this far. Raised by bar_4 at 25 / 50 / 75 / 95%."
+    },
+    {
+      "type": "data_items",
+      "name": "asset_pack_status",
+      "value": "_asset_packs",
+      "action_list": "data_changed | set_local: download_status: @items[0]?.download_status;\ndata_changed | set_local: download_progress_percent: @items[0]?.download_progress_percent",
+      "parameter_list": "filter: @item.id == @local.asset_pack_id",
+      "condition": "@global.has_remote_assets && @local.bars_done",
+      "exclude_from_translation": true,
+      "comments": "Live status of this user's pack (updates ~twice a second).\nOnly from the 4th bar on: the download keeps running in the background before that, and this keeps the page from redrawing during the questions."
+    },
+    {
+      "name": "download_ready",
+      "value": "!@global.has_remote_assets || @local.download_status == \"completed\" || Number(@local.download_progress_percent) >= Number(@local.bar_4_gate)",
+      "exclude_from_translation": true,
+      "comments": "Always true without remote assets. Number() because set_local values can be text (\"100\" >= \"75\" is false as text)."
+    },
+    {
+      "type": "begin_display_group",
+      "name": "page_downloading",
+      "parameter_list": "style: column",
+      "condition": "!@local.show_success_page"
+    },
+    {
+      "type": "text",
+      "name": "loading_profile_title",
+      "value": "**@global.onboarding_loading_title**",
+      "style_list": "font-size: 28px;\nfont-weight: 700;\nline-height: 1.25;\nmargin: 0;",
+      "exclude_from_translation": true
+    },
+    {
+      "type": "begin_template",
+      "name": "baseline_bars",
+      "value": "onboarding_po_baseline_bars",
+      "action_list": "completed | set_local: bars_done: true;\ncompleted | set_local: po_answered_now: true;\ncompleted | set_field: proximal_outcome_baseline_completed: true;",
+      "condition": "@local.ask_po",
+      "comments": "Bars 1-3 with the baseline proximal outcome questions (template in V3, next to the question pop-ups)"
+    },
+    {
+      "type": "end_template"
+    },
+    {
+      "type": "plh_progress_bar",
+      "name": "bar_1",
+      "parameter_list": "title: @data.onboarding_progress_bars.id_1.text;\nduration: @data.onboarding_progress_bars.id_1.timespan;\nauto_play: true;\ncolor: @data.onboarding_progress_bars.id_1.colour;\nshow_percentage: true;",
+      "condition": "!@local.ask_po",
+      "style_list": "margin-top: 28px;",
+      "exclude_from_translation": true,
+      "comments": "Bars 1-3 without questions (no proximal outcomes, or already answered)"
+    },
+    {
+      "type": "plh_progress_bar",
+      "name": "bar_2",
+      "parameter_list": "title: @data.onboarding_progress_bars.id_2.text;\nduration: @data.onboarding_progress_bars.id_2.timespan;\nauto_play: @local.bar_1 == 100;\ncolor: @data.onboarding_progress_bars.id_2.colour;\nshow_percentage: true;",
+      "condition": "!@local.ask_po",
+      "exclude_from_translation": true
+    },
+    {
+      "type": "plh_progress_bar",
+      "name": "bar_3",
+      "action_list": "completed | set_local: bars_done: true;",
+      "parameter_list": "title: @data.onboarding_progress_bars.id_3.text;\nduration: @data.onboarding_progress_bars.id_3.timespan;\nauto_play: @local.bar_2 == 100;\ncolor: @data.onboarding_progress_bars.id_3.colour;\nshow_percentage: true;",
+      "condition": "!@local.ask_po",
+      "exclude_from_translation": true
+    },
+    {
+      "type": "plh_progress_bar",
+      "name": "bar_4",
+      "action_list": "on_progress: 25 | set_local: bar_4_gate: 25;\non_progress: 50 | set_local: bar_4_gate: 50;\non_progress: 75 | set_local: bar_4_gate: 75;\non_progress: 95 | set_local: bar_4_gate: 100;\ncompleted | set_local: show_success_page: true;",
+      "parameter_list": "title: @data.onboarding_progress_bars.id_4.text;\nduration: @data.onboarding_progress_bars.id_4.timespan;\nauto_play: @local.bars_done && @local.download_ready;\ncolor: @data.onboarding_progress_bars.id_4.colour;\nshow_percentage: true;",
+      "exclude_from_translation": true,
+      "comments": "Normal speed (timespan of id_4), but never more than 25% ahead of the download: pauses at 25/50/75% until the download catches up, and at 95% until it is complete.\nWithout remote assets download_ready is always true."
+    },
+    {
+      "type": "end_display_group"
+    },
+    {
+      "type": "begin_template",
+      "name": "download_problem",
+      "value": "onboarding_download_problem",
+      "condition": "@local.bars_done && !@local.download_ready && !!@data.download_problems_data[@local.download_status]"
+    },
+    {
+      "name": "problem_id",
+      "value": "@local.download_status"
+    },
+    {
+      "type": "end_template"
+    },
+    {
+      "type": "begin_template",
+      "name": "success",
+      "value": "onboarding_success",
+      "action_list": "completed | emit: completed;",
+      "condition": "@local.show_success_page && !@global.has_proximal_outcomes "
+    },
+    {
+      "type": "end_template"
+    },
+    {
+      "type": "begin_template",
+      "name": "success_po",
+      "value": "onboarding_success",
+      "action_list": "completed | set_field: proximal_outcome_time_point: during;\ncompleted | emit: completed;",
+      "condition": "@local.show_success_page && @global.has_proximal_outcomes "
+    },
+    {
+      "type": "end_template"
+    }
+  ]
+}
