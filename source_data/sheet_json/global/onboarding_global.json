@@ -7,17 +7,26 @@
     {
       "type": "declare_global_constant",
       "name": "has_onboarding_language_select",
-      "value": false
+      "value": false,
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
       "name": "has_remote_assets",
-      "value": false
+      "value": false,
+      "exclude_from_translation": true
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "has_proximal_outcomes",
+      "value": false,
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
       "name": "asset_pack_prefix",
-      "value": "assets_"
+      "value": "assets_",
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
@@ -33,32 +42,38 @@
     {
       "type": "declare_global_constant",
       "name": "has_onboarding_splash",
-      "value": false
+      "value": false,
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
       "name": "onboarding_splash_manual_advance",
-      "value": false
+      "value": false,
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
       "name": "has_onboarding_terms_login",
-      "value": false
+      "value": false,
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
       "name": "login_is_mandatory",
-      "value": false
+      "value": false,
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
       "name": "has_onboarding_data_consent",
-      "value": false
+      "value": false,
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
       "name": "has_onboarding_settings",
-      "value": false
+      "value": false,
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
@@ -75,11 +90,13 @@
     {
       "type": "declare_global_constant",
       "name": "onboarding_header_image_height",
-      "value": "200px"
+      "value": "200px",
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
-      "name": "onboarding_footer_image_asset"
+      "name": "onboarding_footer_image_asset",
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
@@ -158,7 +175,8 @@
     },
     {
       "type": "declare_global_constant",
-      "name": "onboarding_completed_lottie_asset"
+      "name": "onboarding_completed_lottie_asset",
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
@@ -169,6 +187,17 @@
       "type": "declare_global_constant",
       "name": "onboarding_completed_text",
       "value": "Your profile is complete, and you’re ready to begin!"
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "onboarding_completed_button",
+      "value": "Continue"
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "onboarding_completed_background_colour",
+      "value": "var(--ion-background-color)",
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
@@ -265,11 +294,13 @@
     },
     {
       "type": "declare_global_constant",
-      "name": "onboarding_data_consent_lottie_asset"
+      "name": "onboarding_data_consent_lottie_asset",
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
-      "name": "onboarding_data_consent_image_asset"
+      "name": "onboarding_data_consent_image_asset",
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",

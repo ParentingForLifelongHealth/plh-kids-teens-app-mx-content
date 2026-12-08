@@ -205,7 +205,7 @@
     {
       "type": "declare_global_constant",
       "name": "onboarding_completed_text",
-      "value": "Obtén certificados para celebrar cómo crecen y aprenden en familia",
+      "value": "¡Con solo 5 minutos al día podrás empezar a notar cambios!",
       "_translations": {
         "value": {}
       }
@@ -237,17 +237,19 @@
     {
       "type": "declare_global_constant",
       "name": "has_remote_assets",
-      "value": false
+      "value": false,
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
       "name": "has_proximal_outcomes",
-      "value": true
+      "value": true,
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
       "name": "asset_pack_id",
-      "value": "assets_@fields.facilitator_id",
+      "value": "assets_@fields.child_age_tag",
       "_translations": {
         "value": {}
       },
@@ -293,104 +295,6 @@
       "type": "declare_global_constant",
       "name": "onboarding_data_consent_required_text",
       "value": "Para continuar, marca la casilla obligatoria.",
-      "_translations": {
-        "value": {}
-      }
-    },
-    {
-      "type": "declare_global_constant",
-      "name": "onboarding_error_image",
-      "value": "images/icons/bug.svg",
-      "_translations": {
-        "value": {}
-      },
-      "exclude_from_translation": true
-    },
-    {
-      "type": "declare_global_constant",
-      "name": "onboarding_error_title",
-      "value": "Ups",
-      "_translations": {
-        "value": {}
-      }
-    },
-    {
-      "type": "declare_global_constant",
-      "name": "onboarding_error_text",
-      "value": "Algo salió mal.",
-      "_translations": {
-        "value": {}
-      }
-    },
-    {
-      "type": "declare_global_constant",
-      "name": "onboarding_error_troubleshoot_title",
-      "value": "QUÉ HACER:",
-      "_translations": {
-        "value": {}
-      }
-    },
-    {
-      "type": "declare_global_constant",
-      "name": "onboarding_error_troubleshoot",
-      "value": "Asegúrate de tener conexión a internet y espacio en tu teléfono, luego intenta de nuevo.",
-      "_translations": {
-        "value": {}
-      }
-    },
-    {
-      "type": "declare_global_constant",
-      "name": "onboarding_error_button_text",
-      "value": "Intenta de nuevo",
-      "_translations": {
-        "value": {}
-      }
-    },
-    {
-      "type": "declare_global_constant",
-      "name": "onboarding_no_connection_image",
-      "value": "images/icons/bug.svg",
-      "_translations": {
-        "value": {}
-      },
-      "exclude_from_translation": true
-    },
-    {
-      "type": "declare_global_constant",
-      "name": "onboarding_no_connection_title",
-      "value": "Ups",
-      "_translations": {
-        "value": {}
-      }
-    },
-    {
-      "type": "declare_global_constant",
-      "name": "onboarding_no_connection_text",
-      "value": "Algo salió mal.",
-      "_translations": {
-        "value": {}
-      }
-    },
-    {
-      "type": "declare_global_constant",
-      "name": "onboarding_no_connection_button_text",
-      "value": "Intenta de nuevo",
-      "_translations": {
-        "value": {}
-      }
-    },
-    {
-      "type": "declare_global_constant",
-      "name": "onboarding_no_connection_troubleshoot_title",
-      "value": "QUÉ HACER:",
-      "_translations": {
-        "value": {}
-      }
-    },
-    {
-      "type": "declare_global_constant",
-      "name": "onboarding_no_connection_troubleshoot",
-      "value": "📱 Abre Ajustes en tu teléfono\n\n📶 Activa el Wi-Fi o los datos móviles\n\n↩️ Vuelve y toca el botón de abajo",
       "_translations": {
         "value": {}
       }

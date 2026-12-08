@@ -156,13 +156,18 @@
       "attached_single_doc": "https://docs.google.com/document/d/1-tg-SOLlmRdOvDnL5KJQSkXQ2eD6NAzEKZq3fQfX86E",
       "text_1_facilitator": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes empezar a reconocer lo que hace @fields.child_name.\n\nEn este video te compartimos cuatro estrategias recomendadas por especialistas:\n\n1️⃣ OBSERVA\n2️⃣ COMUNICA\n3️⃣ MOTIVA\n4️⃣ REPITE",
       "_translations": {
-        "text_1_facilitator": {}
+        "text_1_facilitator": {},
+        "text_2": {}
       },
       "_translatedFields": {
         "text_1_facilitator": {
           "eng": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes empezar a reconocer lo que hace @fields.child_name.\n\nEn este video te compartimos cuatro estrategias recomendadas por especialistas:\n\n1️⃣ OBSERVA\n2️⃣ COMUNICA\n3️⃣ MOTIVA\n4️⃣ REPITE"
+        },
+        "text_2": {
+          "eng": "@data.characters.f3_madre.name está pasando tiempo para conectar con su hija @data.characters.f3_hija_12.name."
         }
-      }
+      },
+      "text_2": "@data.characters.f3_madre.name está pasando tiempo para conectar con su hija @data.characters.f3_hija_12.name."
     },
     {
       "id": "explore_2",
@@ -186,7 +191,7 @@
           "eng": "Veamos cómo @data.characters.f3_padre.name usa estas estrategias en la práctica:"
         },
         "text_2": {
-          "eng": "Vamos a ver cómo @data.characters.f3_padre.name reconoce a @data.characters.f3_hija_12.name durante su tiempo para conectar."
+          "eng": "@data.characters.f3_padre.name está pasando tiempo para conectar con su hija @data.characters.f3_hija_12.name."
         },
         "character_1_text": {
           "eng": "Tengo unos minutos para pasar un rato contigo, @data.characters.f3_hija_12.name. ¿Qué te gustaría hacer?"
@@ -198,7 +203,7 @@
           "eng": "Claro que sí. Si nos atoramos, buscamos juntos en el libro."
         }
       },
-      "text_2": "Vamos a ver cómo @data.characters.f3_padre.name reconoce a @data.characters.f3_hija_12.name durante su tiempo para conectar.",
+      "text_2": "@data.characters.f3_padre.name está pasando tiempo para conectar con su hija @data.characters.f3_hija_12.name.",
       "character_1_text": "Tengo unos minutos para pasar un rato contigo, @data.characters.f3_hija_12.name. ¿Qué te gustaría hacer?",
       "character_2_text": "Mmm… ¿Me podrías ayudar con mi tarea de matemáticas?",
       "character_3_text": "Claro que sí. Si nos atoramos, buscamos juntos en el libro."
