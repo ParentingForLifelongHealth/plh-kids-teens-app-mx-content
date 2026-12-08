@@ -360,6 +360,26 @@
       "exclude_from_translation": true,
       "rows": [
         {
+          "type": "round_button",
+          "name": "button_back",
+          "action_list": [
+            {
+              "trigger": "click",
+              "action_id": "emit",
+              "args": [
+                "uncompleted"
+              ],
+              "_raw": "click | emit: uncompleted"
+            }
+          ],
+          "parameter_list": {
+            "icon_src": "arrow-back",
+            "variant": "no-background"
+          },
+          "exclude_from_translation": true,
+          "_nested_name": "dg_footer.button_back"
+        },
+        {
           "type": "button",
           "name": "button_completed_2",
           "value": "@global.continue",

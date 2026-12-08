@@ -94,7 +94,7 @@
           "eng": "¡Una pregunta más! Visualiza esta situación:"
         },
         "text_2": {
-          "eng": "Llegas a casa con mucho cansancio y @fields.child_name te pide jugar. En tu mente te dices: \"Ya no tengo energía\" y le respondes con un tono de voz serio."
+          "eng": "Llegas a casa con mucho cansancio y @fields.child_name te pide que le ayudes con su tarea o le acompañes a comprar algo que necesita. En tu mente te dices: \"Ya no tengo energía\" y le respondes con un tono de voz serio."
         },
         "quiz_1_question": {
           "eng": "¿Cuál de estas opciones es una _acción_?"
@@ -118,7 +118,7 @@
           "eng": "🎉 ¡Muy bien!\n\nEl cansancio es una sensación. Y decirte en tu mente \"ya no tengo energía\" es un pensamiento. Ambos pueden influir en cómo actúas.\n\n\nResponder con un tono de voz serio es una acción: es algo que haces y que otras personas pueden escuchar."
         }
       },
-      "text_2": "Llegas a casa con mucho cansancio y @fields.child_name te pide jugar. En tu mente te dices: \"Ya no tengo energía\" y le respondes con un tono de voz serio.",
+      "text_2": "Llegas a casa con mucho cansancio y @fields.child_name te pide que le ayudes con su tarea o le acompañes a comprar algo que necesita. En tu mente te dices: \"Ya no tengo energía\" y le respondes con un tono de voz serio.",
       "quiz_1_question": "¿Cuál de estas opciones es una _acción_?",
       "quiz_1_option_1_text": "Sentir cansancio",
       "quiz_1_feedback_1": "👀 ¡Ups! ¡Revisemos esta idea!\n\nEl cansancio es una sensación. Y decirte en tu mente \"ya no tengo energía\" es un pensamiento. Ambos pueden influir en cómo actúas.\n\n\nResponder con un tono de voz serio es una acción: es algo que haces y que otras personas pueden escuchar.",
@@ -188,14 +188,14 @@
       "image_asset": "images/comic/mental_health/thoughts_feelings/thoughts_feelings_2.svg",
       "character_1_id": "f2_padre",
       "nested": false,
-      "text_2": "Fíjate cómo @data.characters.f3_padre.name nombra cómo se siente y detecta lo que está pensando.",
+      "text_2": "Fíjate cómo @data.characters.f2_padre.name nombra cómo se siente y detecta lo que está pensando.",
       "_translations": {
         "text_2": {},
         "character_1_text": {}
       },
       "_translatedFields": {
         "text_2": {
-          "eng": "Fíjate cómo @data.characters.f3_padre.name nombra cómo se siente y detecta lo que está pensando."
+          "eng": "Fíjate cómo @data.characters.f2_padre.name nombra cómo se siente y detecta lo que está pensando."
         },
         "character_1_text": {
           "eng": "(Pensando) Estoy muy cansado y me siento irritado. No dejo de pensar: \"¡No tengo ni un minuto para descansar!\"."
@@ -211,7 +211,7 @@
       "character_2_id": "f2_hija_3",
       "character_3_id": "f2_hijo_15",
       "nested": false,
-      "text_2": "Observa cómo @data.characters.f3_padre.name elige cómo responder. Aunque sigue cansado, habla con calma, explica lo que necesita y les propone otro momento para atenderles.",
+      "text_2": "Observa cómo @data.characters.f2_padre.name elige cómo responder. Aunque sigue cansado, habla con calma, explica lo que necesita y les propone otro momento para atenderles.",
       "_translations": {
         "text_2": {},
         "character_1_text": {},
@@ -220,7 +220,7 @@
       },
       "_translatedFields": {
         "text_2": {
-          "eng": "Observa cómo @data.characters.f3_padre.name elige cómo responder. Aunque sigue cansado, habla con calma, explica lo que necesita y les propone otro momento para atenderles."
+          "eng": "Observa cómo @data.characters.f2_padre.name elige cómo responder. Aunque sigue cansado, habla con calma, explica lo que necesita y les propone otro momento para atenderles."
         },
         "character_1_text": {
           "eng": "Perdón por hablarles así. Tuve un día pesado y necesito descansar un poco. Denme unos minutos y después jugamos y revisamos lo de la escuela, ¿les parece?"
@@ -244,7 +244,7 @@
       "character_2_id": "f2_hija_3",
       "character_3_id": "f2_padre",
       "nested": false,
-      "text_2": "@data.characters.f3_padre.name sigue sintiendo algo de cansancio, pero eligió responder de otra manera.",
+      "text_2": "@data.characters.f2_padre.name sigue sintiendo algo de cansancio, pero eligió responder de otra manera.",
       "_translations": {
         "text_2": {},
         "character_1_text": {},
@@ -253,7 +253,7 @@
       },
       "_translatedFields": {
         "text_2": {
-          "eng": "@data.characters.f3_padre.name sigue sintiendo algo de cansancio, pero eligió responder de otra manera."
+          "eng": "@data.characters.f2_padre.name sigue sintiendo algo de cansancio, pero eligió responder de otra manera."
         },
         "character_1_text": {
           "eng": "¡Ahora sí! Cuéntenme, ¿qué me querían mostrar?"

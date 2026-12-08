@@ -1,0 +1,65 @@
+{
+  "flow_type": "template",
+  "flow_subtype": "proximal_outcomes",
+  "flow_name": "onboarding_po_baseline_bars",
+  "status": "released",
+  "rows": [
+    {
+      "comments": "Bars 1-3 of onboarding_loading with the baseline proximal outcome questions (pop-ups at 50% of each bar).\nEmits completed when bar 3 finishes. Taken from onboarding_baseline_questions."
+    },
+    {
+      "type": "update_action_list",
+      "action_list": "nav_resume | set_local: start: true;",
+      "comments": "Resumes the bars when a question pop-up closes"
+    },
+    {
+      "name": "start",
+      "value": true
+    },
+    {
+      "name": "tag_sensitive_value",
+      "value": "yes",
+      "exclude_from_translation": true
+    },
+    {
+      "type": "data_items",
+      "name": "pick_base_1",
+      "value": "@data.proximal_outcomes",
+      "action_list": "data_changed | set_field: proximal_outcome_base_1_id: @items[0]?.id;\ndata_changed | set_field: proximal_outcome_base_1_domain: @items[0]?.domain",
+      "parameter_list": "filter: @item.tag_sensitive != @local.tag_sensitive_value;shuffle;limit: 1;",
+      "condition": "!@fields.proximal_outcome_base_1_id",
+      "exclude_from_translation": true
+    },
+    {
+      "type": "data_items",
+      "name": "pick_base_2",
+      "value": "@data.proximal_outcomes",
+      "action_list": "data_changed | set_field: proximal_outcome_base_2_id: @items[0]?.id",
+      "parameter_list": "filter: (@item.id != @fields.proximal_outcome_base_1_id && @item.domain != @fields.proximal_outcome_base_1_domain);shuffle;limit: 1;",
+      "condition": "!!@fields.proximal_outcome_base_1_id && !@fields.proximal_outcome_base_2_id",
+      "exclude_from_translation": true
+    },
+    {
+      "type": "plh_progress_bar",
+      "name": "bar_1",
+      "action_list": "on_progress: 50 | set_local: start: false;\non_progress: 50 | add_data |\n_list_id: proximal_outcome_data,\nentry_point_count: @fields.proximal_outcome_time_point_count,\nentry_point: @fields.proximal_outcome_time_point,\nentered_ts: @calc(now()),\nquestion_type: goal;\non_progress: 50 | set_field: curr_prox_out_row_id: new;\non_progress: 50 | pop_up: proximal_outcome_qs_goal;",
+      "parameter_list": "title: @data.onboarding_progress_bars.id_1.text;\nduration: @data.onboarding_progress_bars.id_1.timespan;\nauto_play: @local.start;\ncolor: @data.onboarding_progress_bars.id_1.colour;\nshow_percentage: true;",
+      "style_list": "margin-top: 28px;",
+      "exclude_from_translation": true
+    },
+    {
+      "type": "plh_progress_bar",
+      "name": "bar_2",
+      "action_list": "on_progress: 50 | set_local: start: false;\non_progress: 50 | add_data |\n_list_id: proximal_outcome_data,\nentry_point_count: @fields.proximal_outcome_time_point_count,\nentry_point: @fields.proximal_outcome_time_point,\nentered_ts: @calc(now()),\nquestion_type: qs1;\non_progress: 50 | set_field: curr_prox_out_row_id: new;\non_progress: 50 | pop_up: proximal_outcome_qs_base_1;",
+      "parameter_list": "title: @data.onboarding_progress_bars.id_2.text;\nduration: @data.onboarding_progress_bars.id_2.timespan;\nauto_play: @local.bar_1 == 100 && @local.start;\ncolor: @data.onboarding_progress_bars.id_2.colour;\nshow_percentage: true;",
+      "exclude_from_translation": true
+    },
+    {
+      "type": "plh_progress_bar",
+      "name": "bar_3",
+      "action_list": "on_progress: 50 | set_local: start: false;\non_progress: 50 | add_data |\n_list_id: proximal_outcome_data,\nentry_point_count: @fields.proximal_outcome_time_point_count,\nentry_point: @fields.proximal_outcome_time_point,\nentered_ts: @calc(now()),\nquestion_type: qs2;\non_progress: 50 | set_field: curr_prox_out_row_id: new;\non_progress: 50 | set_field: prox_7d_last_ts: @calc(now());\non_progress: 50 | set_field: prox_14d_last_ts: @calc(now());\non_progress: 50 | pop_up: proximal_outcome_qs_base_2;\ncompleted | emit: completed;",
+      "parameter_list": "title: @data.onboarding_progress_bars.id_3.text;\nduration: @data.onboarding_progress_bars.id_3.timespan;\nauto_play: @local.bar_2 == 100 && @local.start;\ncolor: @data.onboarding_progress_bars.id_3.colour;\nshow_percentage: true;",
+      "exclude_from_translation": true
+    }
+  ]
+}

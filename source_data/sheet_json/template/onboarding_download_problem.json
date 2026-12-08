@@ -1,0 +1,115 @@
+{
+  "flow_type": "template",
+  "flow_name": "onboarding_download_problem",
+  "status": "released",
+  "rows": [
+    {
+      "name": "asset_pack_id",
+      "value": "@global.asset_pack_id",
+      "exclude_from_translation": true
+    },
+    {
+      "name": "problem_id",
+      "value": "error",
+      "exclude_from_translation": true
+    },
+    {
+      "name": "image",
+      "value": "@data.download_problems_data[@local.problem_id]?.image",
+      "exclude_from_translation": true
+    },
+    {
+      "name": "title",
+      "value": "@data.download_problems_data[@local.problem_id]?.title",
+      "exclude_from_translation": true
+    },
+    {
+      "name": "text",
+      "value": "@data.download_problems_data[@local.problem_id]?.text",
+      "exclude_from_translation": true
+    },
+    {
+      "name": "help_title",
+      "value": "@data.download_problems_data[@local.problem_id]?.help_title",
+      "exclude_from_translation": true
+    },
+    {
+      "name": "help",
+      "value": "@data.download_problems_data[@local.problem_id]?.help",
+      "exclude_from_translation": true
+    },
+    {
+      "name": "button_text",
+      "value": "@data.download_problems_data[@local.problem_id]?.button_text",
+      "exclude_from_translation": true
+    },
+    {
+      "type": "begin_display_group",
+      "name": "panel",
+      "parameter_list": "style: column;\nsticky: bottom;",
+      "style_list": "background: #ffffff; border-radius: 12px 12px 0 0; border-top: 1px solid #E6E6E6; padding: 16px 24px;"
+    },
+    {
+      "type": "image",
+      "name": "problem_image",
+      "value": "@local.image",
+      "condition": "!!@local.image",
+      "style_list": "width: 48px;\nheight: 48px;",
+      "exclude_from_translation": true
+    },
+    {
+      "type": "title",
+      "name": "problem_title",
+      "value": "@local.title",
+      "parameter_list": "variant: header"
+    },
+    {
+      "type": "text",
+      "name": "problem_text",
+      "value": "@local.text",
+      "parameter_list": "text_align: center"
+    },
+    {
+      "type": "begin_display_group",
+      "name": "what_to_do",
+      "parameter_list": "style: column;",
+      "condition": "!!@local.help",
+      "style_list": "background: #F8F9FA;\nborder-radius: 16px;"
+    },
+    {
+      "type": "text",
+      "name": "problem_help_title",
+      "value": "@local.help_title",
+      "parameter_list": "text_align: center",
+      "style_list": "font-size: var(--font-size-text-tiny);\nfont-weight: 700;\nletter-spacing: 0.07em;\ntext-transform: uppercase;\ncolor: var(--nk-muted);"
+    },
+    {
+      "type": "text",
+      "name": "problem_help",
+      "value": "@local.help",
+      "parameter_list": "text_align: center"
+    },
+    {
+      "type": "end_display_group"
+    },
+    {
+      "type": "begin_display_group",
+      "name": "dg_footer",
+      "parameter_list": "style: column;",
+      "style_list": "padding-top: 6px;"
+    },
+    {
+      "type": "button",
+      "name": "button_retry",
+      "value": "@local.button_text",
+      "action_list": "click | asset_pack: download: @local.asset_pack_id;",
+      "parameter_list": "style: navigation;"
+    },
+    {
+      "type": "end_display_group"
+    },
+    {
+      "type": "end_display_group"
+    }
+  ]
+}

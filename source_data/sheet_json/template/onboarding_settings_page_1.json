@@ -69,6 +69,13 @@
       "exclude_from_translation": true
     },
     {
+      "type": "round_button",
+      "name": "button_back",
+      "action_list": "click | emit: uncompleted",
+      "parameter_list": "icon_src: arrow-back;\nvariant: no-background;",
+      "exclude_from_translation": true
+    },
+    {
       "type": "button",
       "name": "button_completed_2",
       "value": "@global.continue",
