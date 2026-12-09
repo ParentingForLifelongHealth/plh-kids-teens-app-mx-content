@@ -72,7 +72,7 @@
       "name": "warning_household_children_input",
       "value": "@global.household_children_input_restriction",
       "condition": "!@local.valid_household_children_input",
-      "style_list": "color: #FF0000;\nfont-size: 14px",
+      "style_list": "color: var(--ion-color-red-600);\nfont-size: var(--font-size-text-small);",
       "exclude_from_translation": true
     },
     {

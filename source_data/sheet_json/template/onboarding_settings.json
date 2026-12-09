@@ -17,6 +17,10 @@
       "exclude_from_translation": true
     },
     {
+      "name": "last_page_id",
+      "value": "@calc(Object.keys(@data.onboarding_settings_pages).pop())"
+    },
+    {
       "type": "begin_data_items",
       "name": "loop_pages",
       "value": "@data.onboarding_settings_pages",
@@ -62,7 +66,7 @@
       "type": "begin_data_items",
       "name": "page_finished",
       "value": "@data.onboarding_settings_pages",
-      "parameter_list": "filter: @item.row_index == @local.last_page_index && @item.completed",
+      "parameter_list": "filter: @item.id == @local.last_page_id && @item.completed;\nlimit: 1;",
       "condition": "!@global.has_remote_assets && !@global.has_proximal_outcomes"
     },
     {
@@ -81,7 +85,7 @@
       "type": "begin_data_items",
       "name": "page_finished_loading",
       "value": "@data.onboarding_settings_pages",
-      "parameter_list": "filter: @item.row_index == @local.last_page_index && @item.completed",
+      "parameter_list": "filter: @item.id == @local.last_page_id && @item.completed;\nlimit: 1;",
       "condition": "@global.has_remote_assets || @global.has_proximal_outcomes",
       "comments": "NEW: replaces page_finished_remote and page_finished_baseline.\nremote assets and/or proximal outcomes"
     },

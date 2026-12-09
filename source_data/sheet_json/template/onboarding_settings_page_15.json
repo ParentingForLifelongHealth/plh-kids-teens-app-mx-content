@@ -72,7 +72,7 @@
       "name": "warning_facilitator_group_id_input",
       "value": "@global.error_invalid_facilitator_group_id",
       "condition": "!@local.valid_facilitator_group_id",
-      "style_list": "color: #FF0000;\nfont-size: 14px",
+      "style_list": "color: var(--ion-color-red-600);\nfont-size: var(--font-size-text-small);",
       "exclude_from_translation": true
     },
     {

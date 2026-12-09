@@ -148,7 +148,7 @@
     {
       "type": "declare_global_constant",
       "name": "onboarding_completed_text",
-      "value": "Obtén certificados para celebrar cómo crecen y aprenden en familia"
+      "value": "¡Con solo 5 minutos al día podrás empezar a notar cambios!"
     },
     {
       "type": "declare_global_constant",
@@ -168,12 +168,14 @@
     {
       "type": "declare_global_constant",
       "name": "has_remote_assets",
-      "value": true
+      "value": false,
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
       "name": "has_proximal_outcomes",
-      "value": true
+      "value": true,
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
