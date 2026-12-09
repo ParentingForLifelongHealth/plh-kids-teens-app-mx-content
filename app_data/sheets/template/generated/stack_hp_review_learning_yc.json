@@ -4,6 +4,38 @@
   "flow_type": "template",
   "rows": [
     {
+      "type": "update_action_list",
+      "name": "cert_popup_flag",
+      "action_list": [
+        {
+          "trigger": "nav_enter",
+          "action_id": "set_field",
+          "args": [
+            "cert_popup_from_review",
+            true
+          ],
+          "_raw": "nav_enter | set_field: cert_popup_from_review: true"
+        }
+      ],
+      "condition": "!@fields.cert_popup_from_review",
+      "_nested_name": "cert_popup_flag",
+      "_dynamicFields": {
+        "condition": [
+          {
+            "fullExpression": "!@fields.cert_popup_from_review",
+            "matchedExpression": "!@fields.cert_popup_from_review",
+            "type": "fields",
+            "fieldName": "cert_popup_from_review"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "!@fields.cert_popup_from_review": [
+          "condition"
+        ]
+      }
+    },
+    {
       "name": "underscore",
       "value": "_",
       "_translations": {
@@ -475,15 +507,6 @@
             "show_certificate"
           ],
           "_raw": "uncompleted | pop_up: show_certificate"
-        },
-        {
-          "trigger": "uncompleted",
-          "action_id": "toast",
-          "args": [],
-          "_raw": "uncompleted | toast | message: @global.certificates_location",
-          "params": {
-            "message": "@global.certificates_location"
-          }
         }
       ],
       "exclude_from_translation": true,
@@ -553,28 +576,6 @@
       ],
       "_nested_name": "header",
       "_dynamicFields": {
-        "action_list": {
-          "4": {
-            "_raw": [
-              {
-                "fullExpression": "uncompleted | toast | message: @global.certificates_location",
-                "matchedExpression": "@global.certificates_location",
-                "type": "global",
-                "fieldName": "certificates_location"
-              }
-            ],
-            "params": {
-              "message": [
-                {
-                  "fullExpression": "@global.certificates_location",
-                  "matchedExpression": "@global.certificates_location",
-                  "type": "global",
-                  "fieldName": "certificates_location"
-                }
-              ]
-            }
-          }
-        },
         "condition": [
           {
             "fullExpression": "!@local.show_po",
@@ -585,10 +586,6 @@
         ]
       },
       "_dynamicDependencies": {
-        "@global.certificates_location": [
-          "action_list.4._raw",
-          "action_list.4.params.message"
-        ],
         "!@local.show_po": [
           "condition"
         ]
@@ -668,15 +665,6 @@
             "show_certificate"
           ],
           "_raw": "completed | pop_up: show_certificate"
-        },
-        {
-          "trigger": "completed",
-          "action_id": "toast",
-          "args": [],
-          "_raw": "completed | toast | message: @global.certificates_location",
-          "params": {
-            "message": "@global.certificates_location"
-          }
         },
         {
           "trigger": "uncompleted",
@@ -823,26 +811,6 @@
                 "fieldName": "certificate_template"
               }
             ]
-          },
-          "7": {
-            "_raw": [
-              {
-                "fullExpression": "completed | toast | message: @global.certificates_location",
-                "matchedExpression": "@global.certificates_location",
-                "type": "global",
-                "fieldName": "certificates_location"
-              }
-            ],
-            "params": {
-              "message": [
-                {
-                  "fullExpression": "@global.certificates_location",
-                  "matchedExpression": "@global.certificates_location",
-                  "type": "global",
-                  "fieldName": "certificates_location"
-                }
-              ]
-            }
           }
         },
         "condition": [
@@ -894,10 +862,6 @@
         "@local.result": [
           "action_list.0._raw",
           "action_list.0.params.result_local_variable_name"
-        ],
-        "@global.certificates_location": [
-          "action_list.7._raw",
-          "action_list.7.params.message"
         ],
         "!@global.certificator_url": [
           "condition"
@@ -1315,15 +1279,6 @@
             "show_certificate"
           ],
           "_raw": "uncompleted | pop_up: show_certificate"
-        },
-        {
-          "trigger": "uncompleted",
-          "action_id": "toast",
-          "args": [],
-          "_raw": "uncompleted | toast | message: @global.certificates_location",
-          "params": {
-            "message": "@global.certificates_location"
-          }
         }
       ],
       "condition": "!!@global.certificator_url && @local.po_active && !@local.show_po",
@@ -1349,28 +1304,6 @@
       ],
       "_nested_name": "if_yes_return",
       "_dynamicFields": {
-        "action_list": {
-          "7": {
-            "_raw": [
-              {
-                "fullExpression": "uncompleted | toast | message: @global.certificates_location",
-                "matchedExpression": "@global.certificates_location",
-                "type": "global",
-                "fieldName": "certificates_location"
-              }
-            ],
-            "params": {
-              "message": [
-                {
-                  "fullExpression": "@global.certificates_location",
-                  "matchedExpression": "@global.certificates_location",
-                  "type": "global",
-                  "fieldName": "certificates_location"
-                }
-              ]
-            }
-          }
-        },
         "condition": [
           {
             "fullExpression": "!!@global.certificator_url && @local.po_active && !@local.show_po",
@@ -1393,10 +1326,6 @@
         ]
       },
       "_dynamicDependencies": {
-        "@global.certificates_location": [
-          "action_list.7._raw",
-          "action_list.7.params.message"
-        ],
         "!@global.certificator_url": [
           "condition"
         ],
@@ -1845,15 +1774,6 @@
           "_raw": "completed | pop_up: show_certificate"
         },
         {
-          "trigger": "completed",
-          "action_id": "toast",
-          "args": [],
-          "_raw": "completed | toast | message: @global.certificates_location",
-          "params": {
-            "message": "@global.certificates_location"
-          }
-        },
-        {
           "trigger": "uncompleted",
           "action_id": "set_field",
           "args": [
@@ -1879,15 +1799,6 @@
           "_raw": "uncompleted | pop_up: show_certificate"
         },
         {
-          "trigger": "uncompleted",
-          "action_id": "toast",
-          "args": [],
-          "_raw": "uncompleted | toast | message: @global.certificates_location",
-          "params": {
-            "message": "@global.certificates_location"
-          }
-        },
-        {
           "trigger": "changed",
           "action_id": "set_local",
           "args": [
@@ -1908,48 +1819,6 @@
       ],
       "_nested_name": "proximal_outcome_page_7",
       "_dynamicFields": {
-        "action_list": {
-          "3": {
-            "_raw": [
-              {
-                "fullExpression": "completed | toast | message: @global.certificates_location",
-                "matchedExpression": "@global.certificates_location",
-                "type": "global",
-                "fieldName": "certificates_location"
-              }
-            ],
-            "params": {
-              "message": [
-                {
-                  "fullExpression": "@global.certificates_location",
-                  "matchedExpression": "@global.certificates_location",
-                  "type": "global",
-                  "fieldName": "certificates_location"
-                }
-              ]
-            }
-          },
-          "7": {
-            "_raw": [
-              {
-                "fullExpression": "uncompleted | toast | message: @global.certificates_location",
-                "matchedExpression": "@global.certificates_location",
-                "type": "global",
-                "fieldName": "certificates_location"
-              }
-            ],
-            "params": {
-              "message": [
-                {
-                  "fullExpression": "@global.certificates_location",
-                  "matchedExpression": "@global.certificates_location",
-                  "type": "global",
-                  "fieldName": "certificates_location"
-                }
-              ]
-            }
-          }
-        },
         "condition": [
           {
             "fullExpression": "@local.show_po && @local.po_type == \"7days\" && !!@global.certificator_url",
@@ -1972,12 +1841,6 @@
         ]
       },
       "_dynamicDependencies": {
-        "@global.certificates_location": [
-          "action_list.3._raw",
-          "action_list.3.params.message",
-          "action_list.7._raw",
-          "action_list.7.params.message"
-        ],
         "@local.show_po": [
           "condition"
         ],
@@ -2020,15 +1883,6 @@
           "_raw": "completed | pop_up: show_certificate"
         },
         {
-          "trigger": "completed",
-          "action_id": "toast",
-          "args": [],
-          "_raw": "completed | toast | message: @global.certificates_location",
-          "params": {
-            "message": "@global.certificates_location"
-          }
-        },
-        {
           "trigger": "uncompleted",
           "action_id": "set_field",
           "args": [
@@ -2054,15 +1908,6 @@
           "_raw": "uncompleted | pop_up: show_certificate"
         },
         {
-          "trigger": "uncompleted",
-          "action_id": "toast",
-          "args": [],
-          "_raw": "uncompleted | toast | message: @global.certificates_location",
-          "params": {
-            "message": "@global.certificates_location"
-          }
-        },
-        {
           "trigger": "changed",
           "action_id": "set_local",
           "args": [
@@ -2083,48 +1928,6 @@
       ],
       "_nested_name": "proximal_outcome_page_14",
       "_dynamicFields": {
-        "action_list": {
-          "3": {
-            "_raw": [
-              {
-                "fullExpression": "completed | toast | message: @global.certificates_location",
-                "matchedExpression": "@global.certificates_location",
-                "type": "global",
-                "fieldName": "certificates_location"
-              }
-            ],
-            "params": {
-              "message": [
-                {
-                  "fullExpression": "@global.certificates_location",
-                  "matchedExpression": "@global.certificates_location",
-                  "type": "global",
-                  "fieldName": "certificates_location"
-                }
-              ]
-            }
-          },
-          "7": {
-            "_raw": [
-              {
-                "fullExpression": "uncompleted | toast | message: @global.certificates_location",
-                "matchedExpression": "@global.certificates_location",
-                "type": "global",
-                "fieldName": "certificates_location"
-              }
-            ],
-            "params": {
-              "message": [
-                {
-                  "fullExpression": "@global.certificates_location",
-                  "matchedExpression": "@global.certificates_location",
-                  "type": "global",
-                  "fieldName": "certificates_location"
-                }
-              ]
-            }
-          }
-        },
         "condition": [
           {
             "fullExpression": "@local.show_po && @local.po_type == \"14days\" && !!@global.certificator_url",
@@ -2147,12 +1950,6 @@
         ]
       },
       "_dynamicDependencies": {
-        "@global.certificates_location": [
-          "action_list.3._raw",
-          "action_list.3.params.message",
-          "action_list.7._raw",
-          "action_list.7.params.message"
-        ],
         "@local.show_po": [
           "condition"
         ],
