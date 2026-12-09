@@ -275,6 +275,9 @@
       "_translatedFields": {
         "text_1_facilitator": {
           "eng": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes empezar a reconocer lo que hace @fields.child_name.\n\nEn este video te compartimos cuatro estrategias recomendadas por especialistas:\n\n1️⃣ OBSERVA\n2️⃣ COMUNICA\n3️⃣ MOTIVA\n4️⃣ REPITE"
+        },
+        "text_2": {
+          "eng": "@data.characters.f3_madre.name está pasando tiempo para conectar con su hija @data.characters.f3_hija_12.name."
         }
       },
       "category_id": "explore",
@@ -282,10 +285,12 @@
       "attached_single_doc": "https://docs.google.com/document/d/1-tg-SOLlmRdOvDnL5KJQSkXQ2eD6NAzEKZq3fQfX86E",
       "text_1_facilitator": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes empezar a reconocer lo que hace @fields.child_name.\n\nEn este video te compartimos cuatro estrategias recomendadas por especialistas:\n\n1️⃣ OBSERVA\n2️⃣ COMUNICA\n3️⃣ MOTIVA\n4️⃣ REPITE",
       "_translations": {
-        "text_1_facilitator": {}
+        "text_1_facilitator": {},
+        "text_2": {}
       },
       "youtube_gb_en_f": "https://www.youtube.com/watch?v=OfwXq4x_OdM",
       "youtube_gb_en_m": "https://www.youtube.com/watch?v=OfwXq4x_OdM",
+      "text_2": "@data.characters.f3_madre.name está pasando tiempo para conectar con su hija @data.characters.f3_hija_12.name.",
       "completed": false,
       "version": 2
     },
@@ -296,7 +301,7 @@
           "eng": "Veamos cómo @data.characters.f3_padre.name usa estas estrategias en la práctica:"
         },
         "text_2": {
-          "eng": "Vamos a ver cómo @data.characters.f3_padre.name reconoce a @data.characters.f3_hija_12.name durante su tiempo para conectar."
+          "eng": "@data.characters.f3_padre.name está pasando tiempo para conectar con su hija @data.characters.f3_hija_12.name."
         },
         "character_1_text": {
           "eng": "Tengo unos minutos para pasar un rato contigo, @data.characters.f3_hija_12.name. ¿Qué te gustaría hacer?"
@@ -319,11 +324,11 @@
         "character_2_text": {},
         "character_3_text": {}
       },
+      "text_2": "@data.characters.f3_padre.name está pasando tiempo para conectar con su hija @data.characters.f3_hija_12.name.",
       "image_asset": "images/comic/relation/give_praise/give_praise_t_mc_1.svg",
       "character_1_id": "f3_padre",
       "character_2_id": "f3_hija_12",
       "character_3_id": "f3_padre",
-      "text_2": "Vamos a ver cómo @data.characters.f3_padre.name reconoce a @data.characters.f3_hija_12.name durante su tiempo para conectar.",
       "character_1_text": "Tengo unos minutos para pasar un rato contigo, @data.characters.f3_hija_12.name. ¿Qué te gustaría hacer?",
       "character_2_text": "Mmm… ¿Me podrías ayudar con mi tarea de matemáticas?",
       "character_3_text": "Claro que sí. Si nos atoramos, buscamos juntos en el libro.",
@@ -349,10 +354,6 @@
       "category_id": "explore",
       "nested": false,
       "attached_single_doc": "https://docs.google.com/document/d/1-tg-SOLlmRdOvDnL5KJQSkXQ2eD6NAzEKZq3fQfX86E",
-      "image_asset": "images/comic/relation/give_praise/give_praise_t_mc_2.svg",
-      "character_1_id": "f3_padre",
-      "character_2_id": "f3_hija_12",
-      "character_3_id": "f3_padre",
       "text_2": "Mira cómo @data.characters.f3_padre.name se enfoca en reconocer el esfuerzo de @data.characters.f3_hija_12.name y le dice qué fue lo que hizo bien, en el momento en que lo hizo.",
       "_translations": {
         "text_2": {},
@@ -360,6 +361,10 @@
         "character_2_text": {},
         "character_3_text": {}
       },
+      "image_asset": "images/comic/relation/give_praise/give_praise_t_mc_2.svg",
+      "character_1_id": "f3_padre",
+      "character_2_id": "f3_hija_12",
+      "character_3_id": "f3_padre",
       "character_1_text": "¡Bien hecho, @data.characters.f3_hija_12.name! ¡Ya te salió el problema! ¿Sabes? Cuando yo iba a la escuela, a las niñas no las animaban mucho a aprender matemáticas.",
       "character_2_text": "¿En serio? No tenía idea.",
       "character_3_text": "¡Sí! Por eso me siento orgulloso de cómo te esfuerzas por entenderlas.",
@@ -385,10 +390,6 @@
       "category_id": "explore",
       "nested": false,
       "attached_single_doc": "https://docs.google.com/document/d/1-tg-SOLlmRdOvDnL5KJQSkXQ2eD6NAzEKZq3fQfX86E",
-      "image_asset": "images/comic/relation/give_praise/give_praise_t_mc_3.svg",
-      "character_1_id": "f3_padre",
-      "character_2_id": "f3_hija_12",
-      "character_3_id": "f3_padre",
       "text_2": "Fíjate cómo @data.characters.f3_padre.name anima a @data.characters.f3_hija_12.name con su sonrisa y palabras amables.",
       "_translations": {
         "text_2": {},
@@ -396,6 +397,10 @@
         "character_2_text": {},
         "character_3_text": {}
       },
+      "image_asset": "images/comic/relation/give_praise/give_praise_t_mc_3.svg",
+      "character_1_id": "f3_padre",
+      "character_2_id": "f3_hija_12",
+      "character_3_id": "f3_padre",
       "character_1_text": "Admiro la paciencia que tuviste con los problemas más difíciles.",
       "character_2_text": "Sí, cada vez me cuestan menos trabajo. Gracias por hacerme compañía, pa.",
       "character_3_text": "Gracias por dejarme aprender de ti, @data.characters.f3_hija_12.name. Estás avanzando mucho.",
