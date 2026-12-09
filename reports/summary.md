@@ -98,16 +98,19 @@
 <details open>
 <summary><h2>Estimated App Size on Device</h2></summary>
 
-Estimated space the app takes up on an Android or iOS device.
+Estimated space the app takes up on an Android or iOS device. Asset packs are unzipped once downloaded and the zip is not kept, so each pack takes up its unzipped size. Users only have the packs the app has downloaded for them, so the actual size on a device falls between the two totals.
 
 | item | download | on_device |
 | --- | --- | --- |
 | App code (estimate) | - | 16.2 MB |
 | App content (sheets and translations) | - | 18.9 MB |
-| Bundled assets | - | 51.6 MB |
-| Total | - | 86.7 MB |
+| Bundled assets | - | 28.6 MB |
+| Total without asset packs | - | 63.6 MB |
+| Asset pack: assets_child | 6.1 MB | 18.5 MB |
+| Asset pack: assets_teen | 3.1 MB | 10.3 MB |
+| Total with all asset packs | 9.2 MB | 86.7 MB |
 
-App code is a fixed estimate and excludes native Android and iOS code.
+App code is a fixed estimate and excludes native Android and iOS code. Files that appear in more than one asset pack are stored once and counted once.
 </details>
 
 <details open>
@@ -143,10 +146,6 @@ Assets that appear in app-data but do not have references within sheets
 | images/badges/badge_6.svg | 42.3 |
 | images/badges/badge_7.svg | 25.4 |
 | images/badges/badge_8.svg | 27.4 |
-| images/comic/mental_health/strengths/strenghts_1.svg | 62.2 |
-| images/comic/mental_health/strengths/strenghts_2.svg | 59.2 |
-| images/comic/mental_health/strengths/strenghts_3.svg | 59.4 |
-| images/comic/mental_health/strengths/strenghts_4.svg | 36.1 |
 | images/faces/confused.svg | 2 |
 | images/faces/flushed_face.svg | 4.9 |
 | images/faces/tired.svg | 3.3 |
@@ -235,6 +234,10 @@ Assets that appear in app-data but do not have references within sheets
 | images/rewards/reward_3_familia_naranja.webp | 149.2 |
 | images/rewards/reward_4_familia_turquesa.webp | 131.8 |
 | lottie/relax/square_flow.json | 5.9 |
+| images/comic/mental_health/strengths/strenghts_1.svg | 62.2 |
+| images/comic/mental_health/strengths/strenghts_2.svg | 59.2 |
+| images/comic/mental_health/strengths/strenghts_3.svg | 59.4 |
+| images/comic/mental_health/strengths/strenghts_4.svg | 36.1 |
 </details>
 
 <details open>
