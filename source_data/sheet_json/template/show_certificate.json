@@ -75,6 +75,15 @@
       "parameter_list": "variant: card;\nstyle: no-background;",
       "condition": "(@local.n_reprints >=@global.max_n_cert_reprints)",
       "exclude_from_translation": true
+    },
+    {
+      "type": "text",
+      "name": "certificates_location_note",
+      "value": "@global.certificates_location",
+      "parameter_list": "style: tiny;\ntext_align: center;",
+      "condition": "@fields.cert_popup_from_review",
+      "style_list": "opacity: 0.75;\nmargin-top: 0.25em",
+      "exclude_from_translation": true
     }
   ]
 }

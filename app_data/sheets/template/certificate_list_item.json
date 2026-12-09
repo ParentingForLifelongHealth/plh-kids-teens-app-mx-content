@@ -103,6 +103,15 @@
         },
         {
           "trigger": "click",
+          "action_id": "set_field",
+          "args": [
+            "cert_popup_from_review",
+            false
+          ],
+          "_raw": "click | set_field: cert_popup_from_review: false"
+        },
+        {
+          "trigger": "click",
           "action_id": "pop_up",
           "args": [
             "show_certificate"

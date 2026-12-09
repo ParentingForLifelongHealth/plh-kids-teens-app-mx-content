@@ -679,6 +679,51 @@
           "condition"
         ]
       }
+    },
+    {
+      "type": "text",
+      "name": "certificates_location_note",
+      "value": "@global.certificates_location",
+      "_translations": {
+        "value": {}
+      },
+      "parameter_list": {
+        "style": "tiny",
+        "text_align": "center"
+      },
+      "condition": "@fields.cert_popup_from_review",
+      "style_list": [
+        "opacity: 0.75",
+        "margin-top: 0.25em"
+      ],
+      "exclude_from_translation": true,
+      "_nested_name": "certificates_location_note",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "@global.certificates_location",
+            "matchedExpression": "@global.certificates_location",
+            "type": "global",
+            "fieldName": "certificates_location"
+          }
+        ],
+        "condition": [
+          {
+            "fullExpression": "@fields.cert_popup_from_review",
+            "matchedExpression": "@fields.cert_popup_from_review",
+            "type": "fields",
+            "fieldName": "cert_popup_from_review"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@global.certificates_location": [
+          "value"
+        ],
+        "@fields.cert_popup_from_review": [
+          "condition"
+        ]
+      }
     }
   ],
   "_source": {

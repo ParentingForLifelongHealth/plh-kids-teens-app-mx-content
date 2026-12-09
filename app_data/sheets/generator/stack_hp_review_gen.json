@@ -10,6 +10,22 @@
   },
   "rows": [
     {
+      "type": "update_action_list",
+      "name": "cert_popup_flag",
+      "action_list": [
+        {
+          "trigger": "nav_enter",
+          "action_id": "set_field",
+          "args": [
+            "cert_popup_from_review",
+            true
+          ],
+          "_raw": "nav_enter | set_field: cert_popup_from_review: true"
+        }
+      ],
+      "condition": "!@fields.cert_popup_from_review"
+    },
+    {
       "name": "underscore",
       "value": "_",
       "exclude_from_translation": true
@@ -113,15 +129,6 @@
             "show_certificate"
           ],
           "_raw": "uncompleted | pop_up: show_certificate"
-        },
-        {
-          "trigger": "uncompleted",
-          "action_id": "toast",
-          "args": [],
-          "_raw": "uncompleted | toast | message: @global.certificates_location",
-          "params": {
-            "message": "@global.certificates_location"
-          }
         }
       ],
       "exclude_from_translation": true,
@@ -227,15 +234,6 @@
             "show_certificate"
           ],
           "_raw": "completed | pop_up: show_certificate"
-        },
-        {
-          "trigger": "completed",
-          "action_id": "toast",
-          "args": [],
-          "_raw": "completed | toast | message: @global.certificates_location",
-          "params": {
-            "message": "@global.certificates_location"
-          }
         },
         {
           "trigger": "uncompleted",
@@ -465,15 +463,6 @@
             "show_certificate"
           ],
           "_raw": "uncompleted | pop_up: show_certificate"
-        },
-        {
-          "trigger": "uncompleted",
-          "action_id": "toast",
-          "args": [],
-          "_raw": "uncompleted | toast | message: @global.certificates_location",
-          "params": {
-            "message": "@global.certificates_location"
-          }
         }
       ],
       "condition": "!!@global.certificator_url && @local.po_active && !@local.show_po",
@@ -734,15 +723,6 @@
           "_raw": "completed | pop_up: show_certificate"
         },
         {
-          "trigger": "completed",
-          "action_id": "toast",
-          "args": [],
-          "_raw": "completed | toast | message: @global.certificates_location",
-          "params": {
-            "message": "@global.certificates_location"
-          }
-        },
-        {
           "trigger": "uncompleted",
           "action_id": "set_field",
           "args": [
@@ -766,15 +746,6 @@
             "show_certificate"
           ],
           "_raw": "uncompleted | pop_up: show_certificate"
-        },
-        {
-          "trigger": "uncompleted",
-          "action_id": "toast",
-          "args": [],
-          "_raw": "uncompleted | toast | message: @global.certificates_location",
-          "params": {
-            "message": "@global.certificates_location"
-          }
         },
         {
           "trigger": "changed",
@@ -825,15 +796,6 @@
           "_raw": "completed | pop_up: show_certificate"
         },
         {
-          "trigger": "completed",
-          "action_id": "toast",
-          "args": [],
-          "_raw": "completed | toast | message: @global.certificates_location",
-          "params": {
-            "message": "@global.certificates_location"
-          }
-        },
-        {
           "trigger": "uncompleted",
           "action_id": "set_field",
           "args": [
@@ -857,15 +819,6 @@
             "show_certificate"
           ],
           "_raw": "uncompleted | pop_up: show_certificate"
-        },
-        {
-          "trigger": "uncompleted",
-          "action_id": "toast",
-          "args": [],
-          "_raw": "uncompleted | toast | message: @global.certificates_location",
-          "params": {
-            "message": "@global.certificates_location"
-          }
         },
         {
           "trigger": "changed",

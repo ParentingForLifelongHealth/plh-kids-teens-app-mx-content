@@ -45,13 +45,13 @@
 | task_card | 4 |
 | task_progress_bar | 5 |
 | template | 835 |
-| text | 345 |
+| text | 346 |
 | text_area | 4 |
 | text_box | 24 |
 | text_bubble | 34 |
 | title | 77 |
 | toggle_bar | 5 |
-| update_action_list | 8 |
+| update_action_list | 19 |
 | video | 4 |
 | youtube | 10 |
 </details>
@@ -86,12 +86,12 @@
 | reset_data | 3 |
 | save_to_device | 3 |
 | set_data | 488 |
-| set_field | 1285 |
+| set_field | 1297 |
 | set_item | 30 |
 | set_local | 804 |
 | share | 4 |
 | task | 2 |
-| toast | 78 |
+| toast | 1 |
 | user | 3 |
 </details>
 
@@ -103,12 +103,12 @@ Estimated space the app takes up on an Android or iOS device. Asset packs are un
 | item | download | on_device |
 | --- | --- | --- |
 | App code (estimate) | - | 16.2 MB |
-| App content (sheets and translations) | - | 18.9 MB |
+| App content (sheets and translations) | - | 18.8 MB |
 | Bundled assets | - | 28.6 MB |
 | Total without asset packs | - | 63.6 MB |
 | Asset pack: assets_child | 6.1 MB | 18.5 MB |
 | Asset pack: assets_teen | 3.1 MB | 10.3 MB |
-| Total with all asset packs | 9.2 MB | 86.7 MB |
+| Total with all asset packs | 9.2 MB | 86.6 MB |
 
 App code is a fixed estimate and excludes native Android and iOS code. Files that appear in more than one asset pack are stored once and counted once.
 </details>
