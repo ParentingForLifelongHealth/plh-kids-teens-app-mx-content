@@ -104,11 +104,11 @@ Estimated space the app takes up on an Android or iOS device. Asset packs are un
 | --- | --- | --- |
 | App code (estimate) | - | 16.2 MB |
 | App content (sheets and translations) | - | 18.8 MB |
-| Bundled assets | - | 28.6 MB |
-| Total without asset packs | - | 63.6 MB |
+| Bundled assets | - | 27.3 MB |
+| Total without asset packs | - | 62.3 MB |
 | Asset pack: assets_child | 6.1 MB | 18.5 MB |
 | Asset pack: assets_teen | 3.1 MB | 10.3 MB |
-| Total with all asset packs | 9.2 MB | 86.6 MB |
+| Total with all asset packs | 9.2 MB | 85.3 MB |
 
 App code is a fixed estimate and excludes native Android and iOS code. Files that appear in more than one asset pack are stored once and counted once.
 </details>
@@ -118,8 +118,8 @@ App code is a fixed estimate and excludes native Android and iOS code. Files tha
 
 | assets | KB | MB |
 | --- | --- | --- |
-| total | 48272 KB | 48.3 MB |
-| unused | 3330 KB | 3.3 MB |
+| total | 46849 KB | 46.8 MB |
+| unused | 3462 KB | 3.5 MB |
 </details>
 
 <details open>
@@ -157,6 +157,7 @@ Assets that appear in app-data but do not have references within sheets
 | images/icons/DESARROLLO.png | 3.4 |
 | images/icons/DESCANSA.png | 3.4 |
 | images/icons/DESCONECTATE.png | 5.1 |
+| images/icons/DIALOGA1.png | 4.7 |
 | images/icons/ENOJO.png | 5.2 |
 | images/icons/ESCUELA.png | 4.4 |
 | images/icons/EXPERIMENTA.png | 4.2 |
@@ -227,6 +228,8 @@ Assets that appear in app-data but do not have references within sheets
 | images/icons/trust.svg | 18.9 |
 | images/icons/verified.svg | 0.5 |
 | images/icons/world.svg | 6.2 |
+| images/logos/INP_Logo_COLOR.PNG | 115.6 |
+| images/logos/NIP Logo.png | 11.9 |
 | images/logos/crianza_logo_horizontal.png | 21.9 |
 | images/logos/icon-foreground.png | 86.2 |
 | images/rewards/reward_1_abuelos.webp | 117.7 |
@@ -326,7 +329,7 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | images/character_icons/F3_MADRE.svg | 4.6 | 1 |
 | images/character_icons/F3_PADRE.svg | 5.2 | 1 |
 | images/character_icons/PROFESOR_1.svg | 5.9 | 1 |
-| images/character_icons/facilitator_female.png | 1530.7 | 2 |
+| images/character_icons/facilitator_female.png | 106.4 | 2 |
 | images/character_icons/facilitator_male.png | 78.1 | 2 |
 | images/comic/behave/consequences/consequences_t_1.svg | 21.8 | 4 |
 | images/comic/behave/consequences/consequences_t_2.svg | 21.2 | 2 |
@@ -638,7 +641,7 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | images/icons/CONVIVE.png | 5.9 | 6 |
 | images/icons/CREA.png | 4.8 | 6 |
 | images/icons/DESCUBRE.png | 3.8 | 84 |
-| images/icons/DIALOGA.png | 4.7 | 31 |
+| images/icons/DIALOGA.png | 5.5 | 31 |
 | images/icons/EMPATIA.png | 5.1 | 86 |
 | images/icons/ENSENA.png | 4.9 | 4 |
 | images/icons/ESCUCHA.png | 5 | 23 |
