@@ -104,11 +104,11 @@ Estimated space the app takes up on an Android or iOS device. Asset packs are un
 | --- | --- | --- |
 | App code (estimate) | - | 16.2 MB |
 | App content (sheets and translations) | - | 18.8 MB |
-| Bundled assets | - | 27.3 MB |
-| Total without asset packs | - | 62.3 MB |
+| Bundled assets | - | 27.4 MB |
+| Total without asset packs | - | 62.4 MB |
 | Asset pack: assets_child | 6.1 MB | 18.5 MB |
-| Asset pack: assets_teen | 3.1 MB | 10.3 MB |
-| Total with all asset packs | 9.2 MB | 85.3 MB |
+| Asset pack: assets_teen | 3.1 MB | 10.2 MB |
+| Total with all asset packs | 9.1 MB | 85.3 MB |
 
 App code is a fixed estimate and excludes native Android and iOS code. Files that appear in more than one asset pack are stored once and counted once.
 </details>
