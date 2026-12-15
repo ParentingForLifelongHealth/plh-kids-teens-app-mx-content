@@ -104,11 +104,11 @@ Estimated space the app takes up on an Android or iOS device. Asset packs are un
 | --- | --- | --- |
 | App code (estimate) | - | 16.2 MB |
 | App content (sheets and translations) | - | 18.8 MB |
-| Bundled assets | - | 27.4 MB |
-| Total without asset packs | - | 62.4 MB |
+| Bundled assets | - | 26 MB |
+| Total without asset packs | - | 61 MB |
 | Asset pack: assets_child | 6.1 MB | 18.5 MB |
 | Asset pack: assets_teen | 3.1 MB | 10.2 MB |
-| Total with all asset packs | 9.1 MB | 85.3 MB |
+| Total with all asset packs | 9.1 MB | 83.9 MB |
 
 App code is a fixed estimate and excludes native Android and iOS code. Files that appear in more than one asset pack are stored once and counted once.
 </details>
@@ -118,8 +118,8 @@ App code is a fixed estimate and excludes native Android and iOS code. Files tha
 
 | assets | KB | MB |
 | --- | --- | --- |
-| total | 46849 KB | 46.8 MB |
-| unused | 3462 KB | 3.5 MB |
+| total | 47272 KB | 47.3 MB |
+| unused | 1624 KB | 1.6 MB |
 </details>
 
 <details open>
@@ -129,19 +129,7 @@ Assets that appear in app-data but do not have references within sheets
 
 | path | size_kb |
 | --- | --- |
-| certificates/CERTIFICATE1_FORTALECER_RELACIÓN.png | 349.2 |
-| certificates/CERTIFICATE2_CRIANZA_COMPARTIDA.png | 332.5 |
-| certificates/CERTIFICATE3_CUIDADOS_LÍMITES_SEGURIDAD.png | 337.8 |
-| certificates/CERTIFICATE4_GUIAR_COMPORTAMIENTO.png | 333.7 |
-| images/backgrounds/FOOTER3E.png | 5.6 |
-| images/backgrounds/FOOTER5A.png | 4.9 |
-| images/backgrounds/FOOTER5E.png | 8.1 |
 | images/backgrounds/Footer.png | 4.5 |
-| images/backgrounds/HeaderB.png | 4.5 |
-| images/backgrounds/HeaderC.png | 4.5 |
-| images/backgrounds/LTP banner.png | 349.3 |
-| images/backgrounds/kites.svg | 92.1 |
-| images/backgrounds/library_top_right_OLD.png | 4.6 |
 | images/badges/badge_5.svg | 24.7 |
 | images/badges/badge_6.svg | 42.3 |
 | images/badges/badge_7.svg | 25.4 |
@@ -228,8 +216,7 @@ Assets that appear in app-data but do not have references within sheets
 | images/icons/trust.svg | 18.9 |
 | images/icons/verified.svg | 0.5 |
 | images/icons/world.svg | 6.2 |
-| images/logos/INP_Logo_COLOR.PNG | 115.6 |
-| images/logos/NIP Logo.png | 11.9 |
+| images/logos/PEDIATRIA.PNG | 115.6 |
 | images/logos/crianza_logo_horizontal.png | 21.9 |
 | images/logos/icon-foreground.png | 86.2 |
 | images/rewards/reward_1_abuelos.webp | 117.7 |
@@ -258,10 +245,8 @@ Assets that have references within sheets but do not appear in app-data
 | images/icons/docs.svg | 1 |
 | images/icons/visibility.svg | 1 |
 | images/logos/ARIADNE.png | 1 |
-| images/logos/JUCONI.png | 1 |
 | images/logos/KERING.png | 1 |
 | images/logos/PEDIATRIA.png | 1 |
-| images/logos/PSIQUIATRIA.png | 1 |
 | images/logos/app_logo.png | 1 |
 | images/logos/partners/plh_logomark.png | 1 |
 | images/rewards/reward_1_abuelos.webp; images/rewards/reward_2_familia_amarilla.webp; images/rewards/reward_3_familia_naranja.webp; images/rewards/reward_4_familia_turquesa.webp | 1 |
@@ -725,7 +710,9 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | images/icons/trophy_active.png | 2.2 | 1 |
 | images/icons/trophy_large.svg | 2.2 | 1 |
 | images/logos/IDEMS.png | 42.7 | 1 |
+| images/logos/JUCONI.png | 411.5 | 1 |
 | images/logos/PLH.png | 34.7 | 1 |
+| images/logos/PSIQUIATRIA.png | 11.9 | 1 |
 | images/logos/UNICEF.png | 90.5 | 1 |
 | images/logos/crianza_logo.png | 10 | 1 |
 | images/logos/crianza_logo_circular_negative.png | 12.5 | 1 |
