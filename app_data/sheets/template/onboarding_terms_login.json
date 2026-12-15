@@ -304,6 +304,15 @@
                 true
               ],
               "_raw": "click | set_field: onboarding_terms_login_completed: true"
+            },
+            {
+              "trigger": "click",
+              "action_id": "set_field",
+              "args": [
+                "legal_accepted_version",
+                "@global.legal_version"
+              ],
+              "_raw": "click | set_field: legal_accepted_version: @global.legal_version"
             }
           ],
           "condition": "!@global.login_is_mandatory",
@@ -317,6 +326,28 @@
                 "fieldName": "login_skip"
               }
             ],
+            "action_list": {
+              "2": {
+                "args": {
+                  "1": [
+                    {
+                      "fullExpression": "@global.legal_version",
+                      "matchedExpression": "@global.legal_version",
+                      "type": "global",
+                      "fieldName": "legal_version"
+                    }
+                  ]
+                },
+                "_raw": [
+                  {
+                    "fullExpression": "click | set_field: legal_accepted_version: @global.legal_version",
+                    "matchedExpression": "@global.legal_version",
+                    "type": "global",
+                    "fieldName": "legal_version"
+                  }
+                ]
+              }
+            },
             "condition": [
               {
                 "fullExpression": "!@global.login_is_mandatory",
@@ -329,6 +360,10 @@
           "_dynamicDependencies": {
             "@global.login_skip": [
               "value"
+            ],
+            "@global.legal_version": [
+              "action_list.2.args.1",
+              "action_list.2._raw"
             ],
             "!@global.login_is_mandatory": [
               "condition"
@@ -680,6 +715,15 @@
                         true
                       ],
                       "_raw": "click | set_field: onboarding_terms_login_completed: true"
+                    },
+                    {
+                      "trigger": "click",
+                      "action_id": "set_field",
+                      "args": [
+                        "legal_accepted_version",
+                        "@global.legal_version"
+                      ],
+                      "_raw": "click | set_field: legal_accepted_version: @global.legal_version"
                     }
                   ],
                   "parameter_list": {
@@ -715,6 +759,26 @@
                             "fieldName": "id"
                           }
                         ]
+                      },
+                      "2": {
+                        "args": {
+                          "1": [
+                            {
+                              "fullExpression": "@global.legal_version",
+                              "matchedExpression": "@global.legal_version",
+                              "type": "global",
+                              "fieldName": "legal_version"
+                            }
+                          ]
+                        },
+                        "_raw": [
+                          {
+                            "fullExpression": "click | set_field: legal_accepted_version: @global.legal_version",
+                            "matchedExpression": "@global.legal_version",
+                            "type": "global",
+                            "fieldName": "legal_version"
+                          }
+                        ]
                       }
                     }
                   },
@@ -725,6 +789,10 @@
                     "@item.id": [
                       "action_list.0.args.1",
                       "action_list.0._raw"
+                    ],
+                    "@global.legal_version": [
+                      "action_list.2.args.1",
+                      "action_list.2._raw"
                     ]
                   }
                 }
@@ -890,6 +958,15 @@
                     true
                   ],
                   "_raw": "click | set_field: onboarding_terms_login_completed: true"
+                },
+                {
+                  "trigger": "click",
+                  "action_id": "set_field",
+                  "args": [
+                    "legal_accepted_version",
+                    "@global.legal_version"
+                  ],
+                  "_raw": "click | set_field: legal_accepted_version: @global.legal_version"
                 }
               ],
               "parameter_list": {
@@ -904,11 +981,37 @@
                     "type": "global",
                     "fieldName": "continue"
                   }
-                ]
+                ],
+                "action_list": {
+                  "2": {
+                    "args": {
+                      "1": [
+                        {
+                          "fullExpression": "@global.legal_version",
+                          "matchedExpression": "@global.legal_version",
+                          "type": "global",
+                          "fieldName": "legal_version"
+                        }
+                      ]
+                    },
+                    "_raw": [
+                      {
+                        "fullExpression": "click | set_field: legal_accepted_version: @global.legal_version",
+                        "matchedExpression": "@global.legal_version",
+                        "type": "global",
+                        "fieldName": "legal_version"
+                      }
+                    ]
+                  }
+                }
               },
               "_dynamicDependencies": {
                 "@global.continue": [
                   "value"
+                ],
+                "@global.legal_version": [
+                  "action_list.2.args.1",
+                  "action_list.2._raw"
                 ]
               }
             }

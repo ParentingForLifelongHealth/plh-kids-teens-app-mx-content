@@ -153,6 +153,36 @@
     },
     {
       "lifecycle_event": "app_start",
+      "id": "legal_update",
+      "priority": 4.1,
+      "condition_list": [
+        "@fields.user_mode && @global.legal_version && @fields.onboarding_terms_login_completed && @fields.legal_accepted_version != @global.legal_version"
+      ],
+      "action_list": [
+        {
+          "trigger": "click",
+          "action_id": "pop_up",
+          "args": [
+            "legal_update"
+          ],
+          "_raw": "pop_up: legal_update | fullscreen: true, showCloseButton: false",
+          "params": {
+            "fullscreen": true,
+            "showCloseButton": false
+          }
+        },
+        {
+          "trigger": "click",
+          "action_id": "emit",
+          "args": [
+            "server_sync"
+          ],
+          "_raw": "emit: server_sync"
+        }
+      ]
+    },
+    {
+      "lifecycle_event": "app_start",
       "id": "data_consent",
       "priority": 5,
       "condition_list": [

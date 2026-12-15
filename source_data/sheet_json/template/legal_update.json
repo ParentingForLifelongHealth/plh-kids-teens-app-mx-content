@@ -1,0 +1,35 @@
+{
+  "flow_type": "template",
+  "flow_name": "legal_update",
+  "status": "released",
+  "rows": [
+    {
+      "type": "title",
+      "name": "title",
+      "value": "@global.legal_update_title"
+    },
+    {
+      "type": "text",
+      "name": "text",
+      "value": "@global.legal_update_text"
+    },
+    {
+      "type": "button",
+      "name": "button_terms",
+      "value": "<u>@global.terms_and_conditions</u>",
+      "action_list": "click | pop_up: app_menu_terms | fullscreen: true;"
+    },
+    {
+      "type": "button",
+      "name": "button_privacy",
+      "value": "<u>@global.privacy_policy</u>",
+      "action_list": "click | pop_up: app_menu_privacy_policy | fullscreen: true;"
+    },
+    {
+      "type": "button",
+      "name": "button_accept",
+      "value": "@global.legal_update_accept",
+      "action_list": "click | set_field: legal_accepted_version: @global.legal_version;\nclick | emit: completed;"
+    }
+  ]
+}

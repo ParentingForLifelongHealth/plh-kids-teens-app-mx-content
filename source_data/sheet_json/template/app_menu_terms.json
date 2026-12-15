@@ -34,6 +34,12 @@
     },
     {
       "type": "end_items"
+    },
+    {
+      "type": "text",
+      "name": "last_updated",
+      "value": "@global.legal_last_updated_text",
+      "condition": "@global.legal_last_updated"
     }
   ]
 }
