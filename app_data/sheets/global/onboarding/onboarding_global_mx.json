@@ -298,6 +298,58 @@
       "_translations": {
         "value": {}
       }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "has_legal_update",
+      "value": true,
+      "exclude_from_translation": true
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "legal_version",
+      "value": 20261215,
+      "exclude_from_translation": true
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "legal_update_title",
+      "value": "Actualizamos nuestros @global.terms_and_conditions y nuestra @global.privacy_policy",
+      "_translations": {
+        "value": {}
+      }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "legal_update_text",
+      "value": "Revisa las nuevas versiones y confirma que las aceptas para seguir usando la aplicación.",
+      "_translations": {
+        "value": {}
+      }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "legal_last_updated",
+      "value": "15 de diciembre de 2026",
+      "_translations": {
+        "value": {}
+      }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "legal_update_accept",
+      "value": "Acepto",
+      "_translations": {
+        "value": {}
+      }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "legal_last_updated_text",
+      "value": "Última actualización: @global.legal_last_updated",
+      "_translations": {
+        "value": {}
+      }
     }
   ],
   "_source": {

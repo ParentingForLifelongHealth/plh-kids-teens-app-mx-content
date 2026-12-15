@@ -45,7 +45,7 @@
 | task_card | 4 |
 | task_progress_bar | 5 |
 | template | 835 |
-| text | 346 |
+| text | 348 |
 | text_area | 4 |
 | text_box | 24 |
 | text_bubble | 34 |
@@ -85,6 +85,7 @@
 | reset_app | 4 |
 | reset_data | 3 |
 | save_to_device | 3 |
+| scroll | 5 |
 | set_data | 488 |
 | set_field | 1297 |
 | set_item | 30 |
