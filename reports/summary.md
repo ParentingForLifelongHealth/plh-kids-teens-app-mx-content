@@ -118,8 +118,8 @@ App code is a fixed estimate and excludes native Android and iOS code. Files tha
 
 | assets | KB | MB |
 | --- | --- | --- |
-| total | 47272 KB | 47.3 MB |
-| unused | 1624 KB | 1.6 MB |
+| total | 47388 KB | 47.4 MB |
+| unused | 1508 KB | 1.5 MB |
 </details>
 
 <details open>
@@ -216,7 +216,6 @@ Assets that appear in app-data but do not have references within sheets
 | images/icons/trust.svg | 18.9 |
 | images/icons/verified.svg | 0.5 |
 | images/icons/world.svg | 6.2 |
-| images/logos/PEDIATRIA.PNG | 115.6 |
 | images/logos/crianza_logo_horizontal.png | 21.9 |
 | images/logos/icon-foreground.png | 86.2 |
 | images/rewards/reward_1_abuelos.webp | 117.7 |
@@ -246,7 +245,6 @@ Assets that have references within sheets but do not appear in app-data
 | images/icons/visibility.svg | 1 |
 | images/logos/ARIADNE.png | 1 |
 | images/logos/KERING.png | 1 |
-| images/logos/PEDIATRIA.png | 1 |
 | images/logos/app_logo.png | 1 |
 | images/logos/partners/plh_logomark.png | 1 |
 | images/rewards/reward_1_abuelos.webp; images/rewards/reward_2_familia_amarilla.webp; images/rewards/reward_3_familia_naranja.webp; images/rewards/reward_4_familia_turquesa.webp | 1 |
@@ -711,6 +709,7 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | images/icons/trophy_large.svg | 2.2 | 1 |
 | images/logos/IDEMS.png | 42.7 | 1 |
 | images/logos/JUCONI.png | 411.5 | 1 |
+| images/logos/PEDIATRIA.png | 116.1 | 1 |
 | images/logos/PLH.png | 34.7 | 1 |
 | images/logos/PSIQUIATRIA.png | 11.9 | 1 |
 | images/logos/UNICEF.png | 90.5 | 1 |
