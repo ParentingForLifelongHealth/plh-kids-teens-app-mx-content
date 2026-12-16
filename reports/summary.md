@@ -9,7 +9,7 @@
 | animated_slides | 1 |
 | apple_sign_in_button | 2 |
 | audio | 4 |
-| button | 148 |
+| button | 151 |
 | combo_box | 26 |
 | data_items | 328 |
 | date_time_picker | 2 |
@@ -45,11 +45,11 @@
 | task_card | 4 |
 | task_progress_bar | 5 |
 | template | 835 |
-| text | 346 |
+| text | 349 |
 | text_area | 4 |
 | text_box | 24 |
 | text_bubble | 34 |
-| title | 77 |
+| title | 78 |
 | toggle_bar | 5 |
 | update_action_list | 19 |
 | video | 4 |
@@ -67,7 +67,7 @@
 | asset_pack | 6 |
 | auth | 3 |
 | emit: changed | 7 |
-| emit: completed | 208 |
+| emit: completed | 209 |
 | emit: force_reload | 3 |
 | emit: force_reprocess | 15 |
 | emit: force_restart | 3 |
@@ -81,12 +81,13 @@
 | nav_stack | 1032 |
 | notification | 1 |
 | plh_certificate | 23 |
-| pop_up | 461 |
+| pop_up | 463 |
 | reset_app | 4 |
 | reset_data | 3 |
 | save_to_device | 3 |
+| scroll | 5 |
 | set_data | 488 |
-| set_field | 1297 |
+| set_field | 1301 |
 | set_item | 30 |
 | set_local | 804 |
 | share | 4 |
@@ -108,7 +109,7 @@ Estimated space the app takes up on an Android or iOS device. Asset packs are un
 | Total without asset packs | - | 61 MB |
 | Asset pack: assets_child | 6.1 MB | 18.5 MB |
 | Asset pack: assets_teen | 3.1 MB | 10.2 MB |
-| Total with all asset packs | 9.1 MB | 83.9 MB |
+| Total with all asset packs | 9.1 MB | 84 MB |
 
 App code is a fixed estimate and excludes native Android and iOS code. Files that appear in more than one asset pack are stored once and counted once.
 </details>
@@ -118,7 +119,7 @@ App code is a fixed estimate and excludes native Android and iOS code. Files tha
 
 | assets | KB | MB |
 | --- | --- | --- |
-| total | 47388 KB | 47.4 MB |
+| total | 47472 KB | 47.5 MB |
 | unused | 1508 KB | 1.5 MB |
 </details>
 
@@ -707,6 +708,7 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | images/icons/trophy.png | 2.2 | 1 |
 | images/icons/trophy_active.png | 2.2 | 1 |
 | images/icons/trophy_large.svg | 2.2 | 1 |
+| images/logos/GENDES.png | 84.1 | 1 |
 | images/logos/IDEMS.png | 42.7 | 1 |
 | images/logos/JUCONI.png | 411.5 | 1 |
 | images/logos/PEDIATRIA.png | 116.1 | 1 |
@@ -837,7 +839,7 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | global | ab_testing | 3 |
 | global | onboarding | 19 |
 | global | proximal_outcomes | 4 |
-| template |  | 122 |
+| template |  | 123 |
 | template | ab_testing | 2 |
 | template | generated | 350 |
 | template | legal_terms | 4 |
