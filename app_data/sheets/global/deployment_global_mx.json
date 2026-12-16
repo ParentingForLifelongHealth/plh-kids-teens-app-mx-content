@@ -190,26 +190,30 @@
     {
       "type": "declare_global_constant",
       "name": "unlock_course_title",
-      "value": "Cursos",
+      "value": "Tu primer curso",
       "_translations": {
         "value": {}
       }
     },
     {
       "type": "declare_global_constant",
-      "name": "unlock_course_text",
-      "value": "¡Obtén un certificado por cada curso completado!",
+      "name": "unlock_course_text"
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "lock_course_title",
+      "value": "Explorar cursos",
       "_translations": {
         "value": {}
       }
     },
     {
       "type": "declare_global_constant",
-      "name": "lock_course_title"
-    },
-    {
-      "type": "declare_global_constant",
-      "name": "lock_course_text"
+      "name": "lock_course_text",
+      "value": "Podrás acceder al completar tu primer curso",
+      "_translations": {
+        "value": {}
+      }
     },
     {
       "type": "declare_global_constant",
@@ -246,7 +250,7 @@
     {
       "type": "declare_global_constant",
       "name": "locked_text",
-      "value": "AUN NO DISPONIBLE",
+      "value": "BLOQUEADO",
       "_translations": {
         "value": {}
       }

@@ -188,14 +188,11 @@
       "image_asset": "images/comic/safety/com_safe/com_safe_5to9_yc_m_1.svg",
       "character_1_id": "f2_padre",
       "character_2_id": "f2_hijo_8",
-      "character_4_id": "intro",
-      "media_type": "Este módulo trata sobre cómo **crear un plan de seguridad** con @fields.child_name para ayudarle a mantenerse a salvo en su comunidad.\n\n\nA medida que @fields.child_name crece, tal vez quiera explorar nuevos espacios y vivir nuevas experiencias. Conversar sobre cómo actuar ante distintas situaciones le ayudará a prepararse para enfrentarlas. 🧭",
       "nested": false,
       "character_1_text": "Cada vez haces más cosas por tu cuenta y eso me da mucho gusto. Quiero que sepas cómo cuidarte cuando yo no esté contigo. ¿Qué te parece si hacemos un plan de seguridad juntos?",
       "_translations": {
         "character_1_text": {},
-        "character_2_text": {},
-        "character_3_text": {}
+        "character_2_text": {}
       },
       "_translatedFields": {
         "character_1_text": {
@@ -203,13 +200,9 @@
         },
         "character_2_text": {
           "eng": "¡Sí, papi!"
-        },
-        "character_3_text": {
-          "eng": "intro_1"
         }
       },
-      "character_2_text": "¡Sí, papi!",
-      "character_3_text": "intro_1"
+      "character_2_text": "¡Sí, papi!"
     },
     {
       "id": "explore_4",
@@ -218,8 +211,6 @@
       "character_1_id": "f2_padre",
       "character_2_id": "f2_hijo_8",
       "character_3_id": "f2_padre",
-      "character_4_id": "intro",
-      "media_type": "Aquí exploraremos cómo construir un plan de seguridad junto con @fields.child_name para que pueda identificar personas de confianza, pedir ayuda y actuar ante situaciones que no se sientan seguras. 👐",
       "nested": false,
       "text_2": "Fíjate cómo dibujar juntos un mapa de su comunidad les ayuda a reconocer los lugares que visitan con frecuencia y las personas que podrían ayudar ante una situación de riesgo.",
       "_translations": {
@@ -239,12 +230,12 @@
           "eng": "La escuela, el parque, la tienda y la casa de mi amiga Sofi."
         },
         "character_3_text": {
-          "eng": "intro_2"
+          "eng": "¡Muy bien! Vamos a dibujarlos. También vamos a marcar a las personas de confianza a quienes puedes pedir ayuda si alguna vez la necesitas."
         }
       },
       "character_1_text": "Primero pensemos en los lugares a donde vas normalmente. ¿Cuáles se te ocurren?",
       "character_2_text": "La escuela, el parque, la tienda y la casa de mi amiga Sofi.",
-      "character_3_text": "intro_2"
+      "character_3_text": "¡Muy bien! Vamos a dibujarlos. También vamos a marcar a las personas de confianza a quienes puedes pedir ayuda si alguna vez la necesitas."
     },
     {
       "id": "explore_5",
@@ -272,34 +263,40 @@
           "eng": "Mmm…"
         },
         "character_3_text": {
-          "eng": "Te voy a enseñar una estrategia para cuidarte. Antes de ir con alguien, hazte dos preguntas: \"¿Las personas que me cuidan sabrán dónde estoy?\" y \"Si necesito ayuda, ¿podré pedirla?\". Si la respuesta es \"no\" o no estás seguro, ¿qué harías?"
+          "eng": "Te voy a enseñar una estrategia para cuidarte. Antes de ir con alguien, hazte dos preguntas: \"¿Las personas que me cuidan sabrán dónde estoy?\" y \"Si necesito ayuda, ¿podré pedirla?\"."
         }
       },
       "character_1_text": "Ahora pensemos en una situación. ¿Qué harías si alguien se te acerca y te pide que lo acompañes a otro lugar?",
       "character_2_text": "Mmm…",
-      "character_3_text": "Te voy a enseñar una estrategia para cuidarte. Antes de ir con alguien, hazte dos preguntas: \"¿Las personas que me cuidan sabrán dónde estoy?\" y \"Si necesito ayuda, ¿podré pedirla?\". Si la respuesta es \"no\" o no estás seguro, ¿qué harías?"
+      "character_3_text": "Te voy a enseñar una estrategia para cuidarte. Antes de ir con alguien, hazte dos preguntas: \"¿Las personas que me cuidan sabrán dónde estoy?\" y \"Si necesito ayuda, ¿podré pedirla?\"."
     },
     {
       "id": "explore_6",
       "category_id": "explore",
       "image_asset": "images/comic/safety/com_safe/com_safe_5to9_yc_m_3.svg",
-      "character_1_id": "f2_hijo_8",
-      "character_2_id": "f2_padre",
+      "character_1_id": "f2_padre",
+      "character_2_id": "f2_hijo_8",
+      "character_3_id": "f2_padre",
       "nested": false,
-      "character_1_text": "No iría con esa persona. Iría contigo o con otra persona adulta de confianza.",
+      "character_1_text": "Si la respuesta es \"no\" o no estás seguro, ¿qué harías?",
       "_translations": {
         "character_1_text": {},
-        "character_2_text": {}
+        "character_2_text": {},
+        "character_3_text": {}
       },
       "_translatedFields": {
         "character_1_text": {
-          "eng": "No iría con esa persona. Iría contigo o con otra persona adulta de confianza."
+          "eng": "Si la respuesta es \"no\" o no estás seguro, ¿qué harías?"
         },
         "character_2_text": {
+          "eng": "No iría con esa persona. Iría contigo o con otra persona adulta de confianza."
+        },
+        "character_3_text": {
           "eng": "¡Exacto! Vamos a practicarlo."
         }
       },
-      "character_2_text": "¡Exacto! Vamos a practicarlo."
+      "character_2_text": "No iría con esa persona. Iría contigo o con otra persona adulta de confianza.",
+      "character_3_text": "¡Exacto! Vamos a practicarlo."
     },
     {
       "id": "explore_7",
