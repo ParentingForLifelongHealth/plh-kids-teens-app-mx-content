@@ -1,0 +1,55 @@
+{
+  "flow_type": "template",
+  "flow_name": "legal_update",
+  "status": "released",
+  "rows": [
+    {
+      "type": "title",
+      "name": "title",
+      "value": "@global.legal_update_title",
+      "parameter_list": "variant: header;"
+    },
+    {
+      "type": "text",
+      "name": "text_date",
+      "value": "@global.legal_update_text",
+      "parameter_list": "text_align: center;"
+    },
+    {
+      "type": "button",
+      "name": "button_accept",
+      "value": "@global.continue",
+      "action_list": "click | set_field: legal_accepted_version: @global.legal_version;\nclick | emit: completed;"
+    },
+    {
+      "type": "text",
+      "name": "text_agree",
+      "value": "@global.agree_terms",
+      "parameter_list": "text_align: center;"
+    },
+    {
+      "type": "begin_display_group",
+      "name": "dg_buttons_terms",
+      "parameter_list": "style: column;"
+    },
+    {
+      "type": "button",
+      "name": "button_terms",
+      "value": "<u>@global.terms_and_conditions</u>",
+      "action_list": "click | pop_up: app_menu_terms | fullscreen: true;",
+      "parameter_list": "variant: card;\nstyle: no-background short;",
+      "exclude_from_translation": true
+    },
+    {
+      "type": "button",
+      "name": "button_privacy",
+      "value": "<u>@global.privacy_policy</u>",
+      "action_list": "click | pop_up: app_menu_privacy_policy | fullscreen: true;",
+      "parameter_list": "variant: card;\nstyle: no-background short;",
+      "exclude_from_translation": true
+    },
+    {
+      "type": "end_display_group"
+    }
+  ]
+}

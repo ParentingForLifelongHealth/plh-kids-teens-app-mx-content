@@ -1,0 +1,256 @@
+{
+  "flow_type": "template",
+  "flow_name": "legal_update",
+  "status": "released",
+  "rows": [
+    {
+      "type": "title",
+      "name": "title",
+      "value": "@global.legal_update_title",
+      "_translations": {
+        "value": {}
+      },
+      "parameter_list": {
+        "variant": "header"
+      },
+      "_nested_name": "title",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "@global.legal_update_title",
+            "matchedExpression": "@global.legal_update_title",
+            "type": "global",
+            "fieldName": "legal_update_title"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@global.legal_update_title": [
+          "value"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "name": "text_date",
+      "value": "@global.legal_update_text",
+      "_translations": {
+        "value": {}
+      },
+      "parameter_list": {
+        "text_align": "center"
+      },
+      "_nested_name": "text_date",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "@global.legal_update_text",
+            "matchedExpression": "@global.legal_update_text",
+            "type": "global",
+            "fieldName": "legal_update_text"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@global.legal_update_text": [
+          "value"
+        ]
+      }
+    },
+    {
+      "type": "button",
+      "name": "button_accept",
+      "value": "@global.continue",
+      "_translations": {
+        "value": {}
+      },
+      "action_list": [
+        {
+          "trigger": "click",
+          "action_id": "set_field",
+          "args": [
+            "legal_accepted_version",
+            "@global.legal_version"
+          ],
+          "_raw": "click | set_field: legal_accepted_version: @global.legal_version"
+        },
+        {
+          "trigger": "click",
+          "action_id": "emit",
+          "args": [
+            "completed"
+          ],
+          "_raw": "click | emit: completed"
+        }
+      ],
+      "_nested_name": "button_accept",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "@global.continue",
+            "matchedExpression": "@global.continue",
+            "type": "global",
+            "fieldName": "continue"
+          }
+        ],
+        "action_list": {
+          "0": {
+            "args": {
+              "1": [
+                {
+                  "fullExpression": "@global.legal_version",
+                  "matchedExpression": "@global.legal_version",
+                  "type": "global",
+                  "fieldName": "legal_version"
+                }
+              ]
+            },
+            "_raw": [
+              {
+                "fullExpression": "click | set_field: legal_accepted_version: @global.legal_version",
+                "matchedExpression": "@global.legal_version",
+                "type": "global",
+                "fieldName": "legal_version"
+              }
+            ]
+          }
+        }
+      },
+      "_dynamicDependencies": {
+        "@global.continue": [
+          "value"
+        ],
+        "@global.legal_version": [
+          "action_list.0.args.1",
+          "action_list.0._raw"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "name": "text_agree",
+      "value": "@global.agree_terms",
+      "_translations": {
+        "value": {}
+      },
+      "parameter_list": {
+        "text_align": "center"
+      },
+      "_nested_name": "text_agree",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "@global.agree_terms",
+            "matchedExpression": "@global.agree_terms",
+            "type": "global",
+            "fieldName": "agree_terms"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@global.agree_terms": [
+          "value"
+        ]
+      }
+    },
+    {
+      "type": "display_group",
+      "name": "dg_buttons_terms",
+      "parameter_list": {
+        "style": "column"
+      },
+      "rows": [
+        {
+          "type": "button",
+          "name": "button_terms",
+          "value": "<u>@global.terms_and_conditions</u>",
+          "_translations": {
+            "value": {}
+          },
+          "action_list": [
+            {
+              "trigger": "click",
+              "action_id": "pop_up",
+              "args": [
+                "app_menu_terms"
+              ],
+              "_raw": "click | pop_up: app_menu_terms | fullscreen: true",
+              "params": {
+                "fullscreen": true
+              }
+            }
+          ],
+          "parameter_list": {
+            "variant": "card",
+            "style": "no-background short"
+          },
+          "exclude_from_translation": true,
+          "_nested_name": "dg_buttons_terms.button_terms",
+          "_dynamicFields": {
+            "value": [
+              {
+                "fullExpression": "<u>@global.terms_and_conditions</u>",
+                "matchedExpression": "@global.terms_and_conditions",
+                "type": "global",
+                "fieldName": "terms_and_conditions"
+              }
+            ]
+          },
+          "_dynamicDependencies": {
+            "@global.terms_and_conditions": [
+              "value"
+            ]
+          }
+        },
+        {
+          "type": "button",
+          "name": "button_privacy",
+          "value": "<u>@global.privacy_policy</u>",
+          "_translations": {
+            "value": {}
+          },
+          "action_list": [
+            {
+              "trigger": "click",
+              "action_id": "pop_up",
+              "args": [
+                "app_menu_privacy_policy"
+              ],
+              "_raw": "click | pop_up: app_menu_privacy_policy | fullscreen: true",
+              "params": {
+                "fullscreen": true
+              }
+            }
+          ],
+          "parameter_list": {
+            "variant": "card",
+            "style": "no-background short"
+          },
+          "exclude_from_translation": true,
+          "_nested_name": "dg_buttons_terms.button_privacy",
+          "_dynamicFields": {
+            "value": [
+              {
+                "fullExpression": "<u>@global.privacy_policy</u>",
+                "matchedExpression": "@global.privacy_policy",
+                "type": "global",
+                "fieldName": "privacy_policy"
+              }
+            ]
+          },
+          "_dynamicDependencies": {
+            "@global.privacy_policy": [
+              "value"
+            ]
+          }
+        }
+      ],
+      "_nested_name": "dg_buttons_terms"
+    }
+  ],
+  "_source": {
+    "name": "library PLH onboarding",
+    "path": "PLH onboarding.xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/1LUIu_aqkzYjyUq0ecQEmWJa62CEvQ4E2L4Fkz_94ydw"
+  }
+}

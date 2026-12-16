@@ -179,6 +179,42 @@
           "value"
         ]
       }
+    },
+    {
+      "type": "text",
+      "name": "last_updated",
+      "value": "@global.legal_last_updated_text",
+      "_translations": {
+        "value": {}
+      },
+      "condition": "@global.legal_last_updated",
+      "_nested_name": "last_updated",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "@global.legal_last_updated_text",
+            "matchedExpression": "@global.legal_last_updated_text",
+            "type": "global",
+            "fieldName": "legal_last_updated_text"
+          }
+        ],
+        "condition": [
+          {
+            "fullExpression": "@global.legal_last_updated",
+            "matchedExpression": "@global.legal_last_updated",
+            "type": "global",
+            "fieldName": "legal_last_updated"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@global.legal_last_updated_text": [
+          "value"
+        ],
+        "@global.legal_last_updated": [
+          "condition"
+        ]
+      }
     }
   ],
   "_source": {

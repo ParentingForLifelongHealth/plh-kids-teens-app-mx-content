@@ -298,6 +298,44 @@
       "_translations": {
         "value": {}
       }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "legal_version",
+      "value": 20261215,
+      "exclude_from_translation": true
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "legal_update_title",
+      "value": "Actualizamos nuestra @global.privacy_policy",
+      "_translations": {
+        "value": {}
+      }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "legal_update_text",
+      "value": "Ahora la política explica qué información recibimos cuando inicias sesión, quién puede verla, cuánto tiempo la conservamos y cómo eliminar tu cuenta.\n\n**Lo que debes saber:**\n- Iniciar sesión es opcional. Puedes elegir \"@global.login_skip\".\n- Si inicias sesión, recibimos tu nombre, tu correo electrónico (o la dirección de correo privada que genera Apple), tu foto de perfil si tienes una y un identificador único de cuenta.\n- Solo usamos esta información para guardar tu progreso y mostrar tu nombre y tu foto en la aplicación. No la vendemos ni la usamos para publicidad.",
+      "_translations": {
+        "value": {}
+      }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "legal_last_updated",
+      "value": "15 de diciembre de 2026",
+      "_translations": {
+        "value": {}
+      }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "legal_last_updated_text",
+      "value": "Última actualización: @global.legal_last_updated",
+      "_translations": {
+        "value": {}
+      }
     }
   ],
   "_source": {
