@@ -15,7 +15,7 @@
 | date_time_picker | 2 |
 | debug_toggle | 1 |
 | display_grid | 4 |
-| display_group | 160 |
+| display_group | 161 |
 | drawer | 1 |
 | google_sign_in_button | 2 |
 | image | 32 |
@@ -45,7 +45,7 @@
 | task_card | 4 |
 | task_progress_bar | 5 |
 | template | 835 |
-| text | 349 |
+| text | 350 |
 | text_area | 4 |
 | text_box | 24 |
 | text_bubble | 34 |
@@ -85,7 +85,6 @@
 | reset_app | 4 |
 | reset_data | 3 |
 | save_to_device | 3 |
-| scroll | 5 |
 | set_data | 488 |
 | set_field | 1301 |
 | set_item | 30 |

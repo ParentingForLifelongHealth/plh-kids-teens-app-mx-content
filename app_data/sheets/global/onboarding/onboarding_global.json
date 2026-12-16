@@ -462,6 +462,39 @@
       "_translations": {
         "value": {}
       }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "legal_version",
+      "exclude_from_translation": true
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "legal_update_title",
+      "value": "We have updated our @global.privacy_policy",
+      "_translations": {
+        "value": {}
+      }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "legal_update_text",
+      "value": "The policy now explains what we receive when you sign in, who can see it, how long we keep it and how to delete your account.\n\n**What you should know:**\n- Signing in is optional. You can choose \"Continue without an account\".\n- If you sign in, we receive your name, your email address (or Apple's private relay address), your profile picture if you have one, and a unique account ID.\n- We use this only to save your progress and show your name and picture in the app. We do not sell it or use it for advertising.",
+      "_translations": {
+        "value": {}
+      }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "legal_last_updated"
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "legal_last_updated_text",
+      "value": "Last updated: @global.legal_last_updated",
+      "_translations": {
+        "value": {}
+      }
     }
   ],
   "_source": {

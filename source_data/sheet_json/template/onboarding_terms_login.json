@@ -67,7 +67,7 @@
       "type": "button",
       "name": "button_skip_sign_in",
       "value": "@global.login_skip",
-      "action_list": "click | emit: completed;\nclick | set_field: onboarding_terms_login_completed: true;",
+      "action_list": "click | emit: completed;\nclick | set_field: onboarding_terms_login_completed: true;\nclick | set_field: legal_accepted_version: @global.legal_version;",
       "condition": "!@global.login_is_mandatory",
       "comment": "style: navigation flexible short"
     },
@@ -95,7 +95,7 @@
       "name": "button_privacy",
       "value": "<u>@global.privacy_policy</u>",
       "action_list": "click | pop_up: app_menu_privacy_policy | fullscreen: true",
-      "parameter_list": "variant: card;\nstyle: no-background;",
+      "parameter_list": "variant: card;\nstyle: no-background short;",
       "exclude_from_translation": true
     },
     {
@@ -154,7 +154,7 @@
       "type": "button",
       "name": "button_import",
       "value": "@global.continue",
-      "action_list": "click | user: import: @item.id;\nclick | set_field: onboarding_terms_login_completed: true;",
+      "action_list": "click | user: import: @item.id;\nclick | set_field: onboarding_terms_login_completed: true;\nclick | set_field: legal_accepted_version: @global.legal_version;",
       "parameter_list": "style:navigation;"
     },
     {
@@ -196,7 +196,7 @@
       "type": "button",
       "name": "button_completed",
       "value": "@global.continue",
-      "action_list": "click | emit: completed;\nclick | set_field: onboarding_terms_login_completed: true;",
+      "action_list": "click | emit: completed;\nclick | set_field: onboarding_terms_login_completed: true;\nclick | set_field: legal_accepted_version: @global.legal_version;",
       "parameter_list": "style:navigation;"
     },
     {

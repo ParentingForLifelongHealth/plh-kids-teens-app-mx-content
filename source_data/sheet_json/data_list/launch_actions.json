@@ -41,6 +41,13 @@
     },
     {
       "lifecycle_event": "app_start",
+      "id": "legal_update",
+      "priority": 4.1,
+      "condition_list": "@fields.user_mode && @global.legal_version && @fields.onboarding_terms_login_completed && @fields.legal_accepted_version != @global.legal_version",
+      "action_list": "pop_up: legal_update | fullscreen: true, showCloseButton: false;\nemit: server_sync;"
+    },
+    {
+      "lifecycle_event": "app_start",
       "id": "data_consent",
       "priority": 5,
       "condition_list": "@fields.user_mode && !@fields.onboarding_data_consent_completed && @global.has_onboarding_data_consent",
