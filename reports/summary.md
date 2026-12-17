@@ -21,7 +21,7 @@
 | image | 32 |
 | items | 17 |
 | lottie (lottie_animation) | 1 |
-| lottie_animation | 9 |
+| lottie_animation | 10 |
 | nested_properties | 519 |
 | number_selector | 1 |
 | plh_bottom_nav | 1 |
