@@ -27,7 +27,7 @@
           "parameter_list": {
             "loop": "false"
           },
-          "condition": "!!@global.onboarding_completed_lottie_asset",
+          "condition": "!!@global.onboarding_completed_lottie_asset && @global.onboarding_completed_lottie_play_once",
           "exclude_from_translation": true,
           "_nested_name": "page_success.lottie",
           "_dynamicFields": {
@@ -41,10 +41,16 @@
             ],
             "condition": [
               {
-                "fullExpression": "!!@global.onboarding_completed_lottie_asset",
+                "fullExpression": "!!@global.onboarding_completed_lottie_asset && @global.onboarding_completed_lottie_play_once",
                 "matchedExpression": "!@global.onboarding_completed_lottie_asset",
                 "type": "global",
                 "fieldName": "onboarding_completed_lottie_asset"
+              },
+              {
+                "fullExpression": "!!@global.onboarding_completed_lottie_asset && @global.onboarding_completed_lottie_play_once",
+                "matchedExpression": "@global.onboarding_completed_lottie_play_once",
+                "type": "global",
+                "fieldName": "onboarding_completed_lottie_play_once"
               }
             ]
           },
@@ -53,6 +59,55 @@
               "value"
             ],
             "!@global.onboarding_completed_lottie_asset": [
+              "condition"
+            ],
+            "@global.onboarding_completed_lottie_play_once": [
+              "condition"
+            ]
+          }
+        },
+        {
+          "type": "lottie_animation",
+          "name": "lottie",
+          "value": "@global.onboarding_completed_lottie_asset",
+          "_translations": {
+            "value": {}
+          },
+          "condition": "!!@global.onboarding_completed_lottie_asset && !@global.onboarding_completed_lottie_play_once",
+          "exclude_from_translation": true,
+          "_nested_name": "page_success.lottie",
+          "_dynamicFields": {
+            "value": [
+              {
+                "fullExpression": "@global.onboarding_completed_lottie_asset",
+                "matchedExpression": "@global.onboarding_completed_lottie_asset",
+                "type": "global",
+                "fieldName": "onboarding_completed_lottie_asset"
+              }
+            ],
+            "condition": [
+              {
+                "fullExpression": "!!@global.onboarding_completed_lottie_asset && !@global.onboarding_completed_lottie_play_once",
+                "matchedExpression": "!@global.onboarding_completed_lottie_asset",
+                "type": "global",
+                "fieldName": "onboarding_completed_lottie_asset"
+              },
+              {
+                "fullExpression": "!!@global.onboarding_completed_lottie_asset && !@global.onboarding_completed_lottie_play_once",
+                "matchedExpression": "!@global.onboarding_completed_lottie_play_once",
+                "type": "global",
+                "fieldName": "onboarding_completed_lottie_play_once"
+              }
+            ]
+          },
+          "_dynamicDependencies": {
+            "@global.onboarding_completed_lottie_asset": [
+              "value"
+            ],
+            "!@global.onboarding_completed_lottie_asset": [
+              "condition"
+            ],
+            "!@global.onboarding_completed_lottie_play_once": [
               "condition"
             ]
           }
