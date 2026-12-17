@@ -7,7 +7,7 @@ UAT: [plh-kids-teens-mx-uat](https://plh-kids-teens-mx-uat.web.app/)
 Released: [plh-kids-teens-mx](https://plh-kids-teens-mx.web.app/)
 
 ## Privacy policy
-Hosted by IDEMS: [Spanish](https://www.idems.international/apps-plh-kids-teens-mx-privacy-es-es/)
+Hosted by IDEMS: [Spanish](https://www.idems.international/apps-plh-kids-teens-mx-privacy-mx-es/)
 
 ## Uploading remote assets
 
