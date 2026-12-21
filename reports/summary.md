@@ -11,7 +11,7 @@
 | audio | 4 |
 | button | 151 |
 | combo_box | 26 |
-| data_items | 328 |
+| data_items | 430 |
 | date_time_picker | 2 |
 | debug_toggle | 1 |
 | display_grid | 4 |
@@ -22,7 +22,7 @@
 | items | 17 |
 | lottie (lottie_animation) | 1 |
 | lottie_animation | 10 |
-| nested_properties | 519 |
+| nested_properties | 757 |
 | number_selector | 1 |
 | plh_bottom_nav | 1 |
 | plh_course_accordion | 1 |
@@ -40,12 +40,12 @@
 | round_button | 36 |
 | select_text | 1 |
 | set_field | 4 |
-| set_variable | 5571 |
+| set_variable | 7237 |
 | simple_checkbox | 3 |
 | task_card | 4 |
 | task_progress_bar | 5 |
-| template | 835 |
-| text | 350 |
+| template | 1039 |
+| text | 384 |
 | text_area | 4 |
 | text_box | 24 |
 | text_bubble | 34 |
@@ -78,17 +78,17 @@
 | go_to | 33 |
 | go_to_url | 1 |
 | nav | 1 |
-| nav_stack | 1032 |
+| nav_stack | 1406 |
 | notification | 1 |
 | plh_certificate | 23 |
-| pop_up | 463 |
+| pop_up | 633 |
 | reset_app | 4 |
 | reset_data | 3 |
 | save_to_device | 3 |
-| set_data | 488 |
-| set_field | 1301 |
+| set_data | 624 |
+| set_field | 1743 |
 | set_item | 30 |
-| set_local | 804 |
+| set_local | 1076 |
 | share | 4 |
 | task | 2 |
 | toast | 1 |
@@ -103,12 +103,12 @@ Estimated space the app takes up on an Android or iOS device. Asset packs are un
 | item | download | on_device |
 | --- | --- | --- |
 | App code (estimate) | - | 16.2 MB |
-| App content (sheets and translations) | - | 18.8 MB |
+| App content (sheets and translations) | - | 24.2 MB |
 | Bundled assets | - | 26 MB |
-| Total without asset packs | - | 61 MB |
+| Total without asset packs | - | 66.4 MB |
 | Asset pack: assets_child | 6.1 MB | 18.5 MB |
 | Asset pack: assets_teen | 3.1 MB | 10.2 MB |
-| Total with all asset packs | 9.1 MB | 84 MB |
+| Total with all asset packs | 9.1 MB | 89.4 MB |
 
 App code is a fixed estimate and excludes native Android and iOS code. Files that appear in more than one asset pack are stored once and counted once.
 </details>
@@ -118,8 +118,8 @@ App code is a fixed estimate and excludes native Android and iOS code. Files tha
 
 | assets | KB | MB |
 | --- | --- | --- |
-| total | 47388 KB | 47.4 MB |
-| unused | 1592 KB | 1.6 MB |
+| total | 47527 KB | 47.5 MB |
+| unused | 1467 KB | 1.5 MB |
 </details>
 
 <details open>
@@ -130,30 +130,19 @@ Assets that appear in app-data but do not have references within sheets
 | path | size_kb |
 | --- | --- |
 | images/backgrounds/Footer.png | 4.5 |
-| images/badges/badge_5.svg | 24.7 |
-| images/badges/badge_6.svg | 42.3 |
-| images/badges/badge_7.svg | 25.4 |
 | images/badges/badge_8.svg | 27.4 |
 | images/faces/confused.svg | 2 |
 | images/faces/flushed_face.svg | 4.9 |
 | images/faces/tired.svg | 3.3 |
 | images/icons/ABRAZO2.png | 5.8 |
-| images/icons/AFECTO.png | 3.7 |
 | images/icons/ALEGRIA.png | 5.1 |
 | images/icons/CRECIMIENTO.png | 4.9 |
-| images/icons/CUIDADO.png | 5.1 |
-| images/icons/DESARROLLO.png | 3.4 |
-| images/icons/DESCANSA.png | 3.4 |
 | images/icons/DESCONECTATE.png | 5.1 |
 | images/icons/DIALOGA1.png | 4.7 |
 | images/icons/ENOJO.png | 5.2 |
-| images/icons/ESCUELA.png | 4.4 |
 | images/icons/EXPERIMENTA.png | 4.2 |
-| images/icons/EXPLORA.png | 4.9 |
 | images/icons/LIMITES.png | 4.3 |
 | images/icons/MIEDO.png | 5.2 |
-| images/icons/SE_EJEMPLO.png | 4.5 |
-| images/icons/SE_PACIENTE.png | 3.6 |
 | images/icons/TRISTEZA.png | 4.8 |
 | images/icons/abc.svg | 10.6 |
 | images/icons/balance_blue.png | 4.7 |
@@ -238,10 +227,155 @@ Assets that have references within sheets but do not appear in app-data
 | path | count |
 | --- | --- |
 | images/backgrounds/mountains_trees.svg | 1 |
-| images/comic/learn/language/language_yc_1.svg | 1 |
-| images/comic/learn/language/language_yc_2.svg | 1 |
-| images/comic/learn/language/language_yc_3.svg | 1 |
-| images/comic/learn/language/language_yc_4.svg | 2 |
+| images/comic/develop/child_dev/child_dev_2to3_yc_1.svg | 2 |
+| images/comic/develop/child_dev/child_dev_2to3_yc_2.svg | 2 |
+| images/comic/develop/child_dev/child_dev_2to3_yc_3.svg | 2 |
+| images/comic/develop/child_dev/child_dev_2to3_yc_4.svg | 2 |
+| images/comic/develop/child_dev/child_dev_4to6_yc_1.svg | 2 |
+| images/comic/develop/child_dev/child_dev_4to6_yc_2.svg | 2 |
+| images/comic/develop/child_dev/child_dev_4to6_yc_3.svg | 2 |
+| images/comic/develop/child_dev/child_dev_4to6_yc_4.svg | 4 |
+| images/comic/develop/child_dev/child_dev_7to9_yc_1.svg | 2 |
+| images/comic/develop/child_dev/child_dev_7to9_yc_2.svg | 2 |
+| images/comic/develop/child_dev/child_dev_7to9_yc_3.svg | 2 |
+| images/comic/develop/child_dev/child_dev_7to9_yc_4.svg | 2 |
+| images/comic/develop/child_dev/child_dev_7to9_yc_5.svg | 4 |
+| images/comic/develop/manage_stress/manage_stress_p1_yc_1.svg | 2 |
+| images/comic/develop/manage_stress/manage_stress_p1_yc_2.svg | 2 |
+| images/comic/develop/manage_stress/manage_stress_p1_yc_3.svg | 2 |
+| images/comic/develop/manage_stress/manage_stress_p1_yc_4.svg | 2 |
+| images/comic/develop/manage_stress/manage_stress_p1_yc_5.svg | 2 |
+| images/comic/develop/manage_stress/manage_stress_p2_yc_1.svg | 2 |
+| images/comic/develop/manage_stress/manage_stress_p2_yc_2.svg | 2 |
+| images/comic/develop/manage_stress/manage_stress_p2_yc_3.svg | 2 |
+| images/comic/develop/manage_stress/manage_stress_p2_yc_4.svg | 2 |
+| images/comic/develop/manage_stress/manage_stress_p2_yc_5.svg | 2 |
+| images/comic/develop/manage_stress/manage_stress_p2_yc_6.svg | 2 |
+| images/comic/develop/play/play_yc_1.svg | 2 |
+| images/comic/develop/play/play_yc_2.svg | 2 |
+| images/comic/develop/play/play_yc_3.svg | 2 |
+| images/comic/develop/play/play_yc_4.svg | 2 |
+| images/comic/develop/play/play_yc_5.svg | 2 |
+| images/comic/learn/fun_learning/fun_learning_7to9_yc_1.svg | 2 |
+| images/comic/learn/fun_learning/fun_learning_7to9_yc_2.svg | 4 |
+| images/comic/learn/fun_learning/fun_learning_7to9_yc_3.svg | 2 |
+| images/comic/learn/fun_learning/fun_learning_7to9_yc_4.svg | 2 |
+| images/comic/learn/fun_learning/fun_learning_7to9_yc_5.svg | 2 |
+| images/comic/learn/fun_learning/fun_learning_t_1.svg | 2 |
+| images/comic/learn/fun_learning/fun_learning_t_2.svg | 2 |
+| images/comic/learn/fun_learning/fun_learning_t_3.svg | 2 |
+| images/comic/learn/fun_learning/fun_learning_t_4.svg | 2 |
+| images/comic/learn/help_learn/help_learn_7to9_yc_1.svg | 2 |
+| images/comic/learn/help_learn/help_learn_7to9_yc_2.svg | 2 |
+| images/comic/learn/help_learn/help_learn_7to9_yc_3.svg | 4 |
+| images/comic/learn/help_learn/help_learn_7to9_yc_4.svg | 2 |
+| images/comic/learn/help_learn/help_learn_7to9_yc_5.svg | 4 |
+| images/comic/learn/help_learn/help_learn_t_1.svg | 2 |
+| images/comic/learn/help_learn/help_learn_t_2.svg | 2 |
+| images/comic/learn/help_learn/help_learn_t_3.svg | 4 |
+| images/comic/learn/help_learn/help_learn_t_4.svg | 2 |
+| images/comic/learn/language/language_yc_1.svg | 2 |
+| images/comic/learn/language/language_yc_2.svg | 2 |
+| images/comic/learn/language/language_yc_3.svg | 2 |
+| images/comic/learn/language/language_yc_4.svg | 4 |
+| images/comic/learn/learn_mistakes/learn_mistakes_t_1.svg | 4 |
+| images/comic/learn/learn_mistakes/learn_mistakes_t_2.svg | 2 |
+| images/comic/learn/learn_mistakes/learn_mistakes_t_3.svg | 4 |
+| images/comic/learn/learn_mistakes/learn_mistakes_t_4.svg | 4 |
+| images/comic/learn/learn_mistakes/learn_mistakes_yc_1.svg | 4 |
+| images/comic/learn/learn_mistakes/learn_mistakes_yc_2.svg | 2 |
+| images/comic/learn/learn_mistakes/learn_mistakes_yc_3.svg | 2 |
+| images/comic/learn/learn_mistakes/learn_mistakes_yc_4.svg | 2 |
+| images/comic/learn/learn_people/learn_people_t_1.svg | 2 |
+| images/comic/learn/learn_people/learn_people_t_2.svg | 4 |
+| images/comic/learn/learn_people/learn_people_t_3.svg | 2 |
+| images/comic/learn/learn_people/learn_people_t_4.svg | 2 |
+| images/comic/learn/maths/maths_2to3_yc_1.svg | 2 |
+| images/comic/learn/maths/maths_2to3_yc_2.svg | 2 |
+| images/comic/learn/maths/maths_2to3_yc_3.svg | 2 |
+| images/comic/learn/maths/maths_2to3_yc_4.svg | 2 |
+| images/comic/learn/maths/maths_p1_4to6_yc_1.svg | 2 |
+| images/comic/learn/maths/maths_p1_4to6_yc_2.svg | 2 |
+| images/comic/learn/maths/maths_p1_4to6_yc_3.svg | 2 |
+| images/comic/learn/maths/maths_p1_4to6_yc_4.svg | 2 |
+| images/comic/learn/maths/maths_p2_4to6_yc_1.svg | 2 |
+| images/comic/learn/maths/maths_p2_4to6_yc_2.svg | 2 |
+| images/comic/learn/maths/maths_p2_4to6_yc_3.svg | 2 |
+| images/comic/learn/maths/maths_p2_4to6_yc_4.svg | 2 |
+| images/comic/learn/positive_learn/positive_learn_7to9_yc_1.svg | 2 |
+| images/comic/learn/positive_learn/positive_learn_7to9_yc_2.svg | 2 |
+| images/comic/learn/positive_learn/positive_learn_7to9_yc_3.svg | 2 |
+| images/comic/learn/positive_learn/positive_learn_7to9_yc_4.svg | 2 |
+| images/comic/learn/positive_learn/positive_learn_t_1.svg | 2 |
+| images/comic/learn/positive_learn/positive_learn_t_2.svg | 2 |
+| images/comic/learn/positive_learn/positive_learn_t_3.svg | 2 |
+| images/comic/learn/positive_learn/positive_learn_t_4.svg | 2 |
+| images/comic/learn/reading/reading_2to3_yc_1.svg | 4 |
+| images/comic/learn/reading/reading_2to3_yc_2.svg | 2 |
+| images/comic/learn/reading/reading_2to3_yc_3.svg | 2 |
+| images/comic/learn/reading/reading_2to3_yc_4.svg | 2 |
+| images/comic/learn/reading/reading_p1_4to6_yc_1.svg | 2 |
+| images/comic/learn/reading/reading_p1_4to6_yc_2.svg | 2 |
+| images/comic/learn/reading/reading_p1_4to6_yc_3.svg | 4 |
+| images/comic/learn/reading/reading_p1_4to6_yc_4.svg | 2 |
+| images/comic/learn/reading/reading_p2_4to6_yc_1.svg | 2 |
+| images/comic/learn/reading/reading_p2_4to6_yc_2.svg | 4 |
+| images/comic/learn/reading/reading_p2_4to6_yc_3.svg | 2 |
+| images/comic/learn/reading/reading_p2_4to6_yc_4.svg | 2 |
+| images/comic/learn/school_involvement/school_inv_3to9_yc_1.svg | 2 |
+| images/comic/learn/school_involvement/school_inv_3to9_yc_2.svg | 2 |
+| images/comic/learn/school_involvement/school_inv_3to9_yc_3.svg | 2 |
+| images/comic/learn/school_involvement/school_inv_3to9_yc_4.svg | 2 |
+| images/comic/learn/school_involvement/school_involvement_t_1.svg | 2 |
+| images/comic/learn/school_involvement/school_involvement_t_2.svg | 4 |
+| images/comic/learn/school_involvement/school_involvement_t_3.svg | 2 |
+| images/comic/learn/school_involvement/school_involvement_t_4.svg | 2 |
+| images/comic/learn/school_involvement/school_involvement_t_5.svg | 2 |
+| images/comic/learn/strengths/strengths_yc_1.svg | 8 |
+| images/comic/learn/strengths/strengths_yc_2.svg | 8 |
+| images/comic/learn/strengths/strengths_yc_3.svg | 8 |
+| images/comic/learn/strengths/strengths_yc_4.svg | 8 |
+| images/comic/wellbeing/anxiety/anxiety_t_1.svg | 4 |
+| images/comic/wellbeing/anxiety/anxiety_t_2.svg | 2 |
+| images/comic/wellbeing/anxiety/anxiety_t_3.svg | 8 |
+| images/comic/wellbeing/anxiety/anxiety_t_4.svg | 2 |
+| images/comic/wellbeing/anxiety/anxiety_t_5.svg | 2 |
+| images/comic/wellbeing/hope_future/hope_future_t_1.svg | 2 |
+| images/comic/wellbeing/hope_future/hope_future_t_2.svg | 4 |
+| images/comic/wellbeing/hope_future/hope_future_t_3.svg | 2 |
+| images/comic/wellbeing/hope_future/hope_future_t_4.svg | 4 |
+| images/comic/wellbeing/manage_stress/manage_stress_p1_t_1.svg | 2 |
+| images/comic/wellbeing/manage_stress/manage_stress_p1_t_2.svg | 2 |
+| images/comic/wellbeing/manage_stress/manage_stress_p1_t_3.svg | 2 |
+| images/comic/wellbeing/manage_stress/manage_stress_p1_t_4.svg | 2 |
+| images/comic/wellbeing/manage_stress/manage_stress_p1_t_5.svg | 2 |
+| images/comic/wellbeing/manage_stress/manage_stress_p2_t_1.svg | 2 |
+| images/comic/wellbeing/manage_stress/manage_stress_p2_t_2.svg | 2 |
+| images/comic/wellbeing/manage_stress/manage_stress_p2_t_3.svg | 2 |
+| images/comic/wellbeing/manage_stress/manage_stress_p2_t_4.svg | 2 |
+| images/comic/wellbeing/manage_stress/manage_stress_p2_t_5.svg | 2 |
+| images/comic/wellbeing/manage_stress/manage_stress_p2_t_6.svg | 2 |
+| images/comic/wellbeing/sadness_depression/sadness_depression_t_1.svg | 4 |
+| images/comic/wellbeing/sadness_depression/sadness_depression_t_2.svg | 4 |
+| images/comic/wellbeing/sadness_depression/sadness_depression_t_3.svg | 4 |
+| images/comic/wellbeing/sadness_depression/sadness_depression_t_4.svg | 4 |
+| images/comic/wellbeing/self_esteem/self_esteem_t_1.svg | 4 |
+| images/comic/wellbeing/self_esteem/self_esteem_t_2.svg | 4 |
+| images/comic/wellbeing/self_esteem/self_esteem_t_3.svg | 2 |
+| images/comic/wellbeing/self_esteem/self_esteem_t_4.svg | 2 |
+| images/comic/wellbeing/self_esteem/self_esteem_t_5.svg | 2 |
+| images/comic/wellbeing/stress/stress_t_1.svg | 2 |
+| images/comic/wellbeing/stress/stress_t_2.svg | 4 |
+| images/comic/wellbeing/stress/stress_t_3.svg | 4 |
+| images/comic/wellbeing/stress/stress_t_4.svg | 4 |
+| images/comic/wellbeing/stress_signs/stress_signs_t_1.svg | 2 |
+| images/comic/wellbeing/stress_signs/stress_signs_t_2.svg | 2 |
+| images/comic/wellbeing/stress_signs/stress_signs_t_3.svg | 2 |
+| images/comic/wellbeing/stress_signs/stress_signs_t_4.svg | 2 |
+| images/homescreen/apoyar_aprendizaje_c.svg | 1 |
+| images/homescreen/apoyar_aprendizaje_t.svg | 1 |
+| images/homescreen/understand_c.svg | 1 |
+| images/homescreen/understand_t.svg | 1 |
 | images/icons/docs.svg | 1 |
 | images/icons/visibility.svg | 1 |
 | images/logos/app_logo.png | 1 |
@@ -257,18 +391,18 @@ Assets that are used within sheets and also can be found in the synced asset dat
 
 | path | size_kb | count |
 | --- | --- | --- |
-| audio/relax/female/relax_10_f.mp3 | 1632.6 | 6 |
-| audio/relax/female/relax_12_f.mp3 | 2460.7 | 6 |
-| audio/relax/female/relax_2_f.mp3 | 1768.7 | 12 |
-| audio/relax/female/relax_4_f.mp3 | 1202.1 | 10 |
-| audio/relax/female/relax_6_f.mp3 | 1556.5 | 8 |
-| audio/relax/female/relax_8_f.mp3 | 1784.9 | 6 |
-| audio/relax/male/relax_11_m.mp3 | 3173.2 | 5 |
-| audio/relax/male/relax_1_m.mp3 | 1387 | 13 |
-| audio/relax/male/relax_3_m.mp3 | 1746.6 | 11 |
-| audio/relax/male/relax_5_m.mp3 | 1492.4 | 8 |
-| audio/relax/male/relax_7_m.mp3 | 1819.4 | 6 |
-| audio/relax/male/relax_9_m.mp3 | 1572.6 | 6 |
+| audio/relax/female/relax_10_f.mp3 | 1632.6 | 9 |
+| audio/relax/female/relax_12_f.mp3 | 2460.7 | 8 |
+| audio/relax/female/relax_2_f.mp3 | 1768.7 | 15 |
+| audio/relax/female/relax_4_f.mp3 | 1202.1 | 13 |
+| audio/relax/female/relax_6_f.mp3 | 1556.5 | 11 |
+| audio/relax/female/relax_8_f.mp3 | 1784.9 | 9 |
+| audio/relax/male/relax_11_m.mp3 | 3173.2 | 7 |
+| audio/relax/male/relax_1_m.mp3 | 1387 | 16 |
+| audio/relax/male/relax_3_m.mp3 | 1746.6 | 14 |
+| audio/relax/male/relax_5_m.mp3 | 1492.4 | 11 |
+| audio/relax/male/relax_7_m.mp3 | 1819.4 | 9 |
+| audio/relax/male/relax_9_m.mp3 | 1572.6 | 9 |
 | images/activities/activity1.webp | 14.5 | 20 |
 | images/activities/activity10.webp | 12.9 | 16 |
 | images/activities/activity2.webp | 13.3 | 20 |
@@ -287,6 +421,9 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | images/badges/badge_2.svg | 17.4 | 1 |
 | images/badges/badge_3.svg | 49.1 | 2 |
 | images/badges/badge_4.svg | 21.9 | 2 |
+| images/badges/badge_5.svg | 24.7 | 2 |
+| images/badges/badge_6.svg | 42.3 | 1 |
+| images/badges/badge_7.svg | 25.4 | 1 |
 | images/character_icons/ABUELA_1.svg | 4.9 | 1 |
 | images/character_icons/ABUELO_1.svg | 6.9 | 1 |
 | images/character_icons/AMIGA_MUJER_1.svg | 13.9 | 1 |
@@ -310,6 +447,7 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | images/character_icons/F3_HIJO_4.svg | 4.1 | 1 |
 | images/character_icons/F3_MADRE.svg | 4.6 | 1 |
 | images/character_icons/F3_PADRE.svg | 5.2 | 1 |
+| images/character_icons/PROFESORA_1.svg | 13.2 | 1 |
 | images/character_icons/PROFESOR_1.svg | 5.9 | 1 |
 | images/character_icons/facilitator_female.png | 106.4 | 2 |
 | images/character_icons/facilitator_male.png | 78.1 | 2 |
@@ -588,78 +726,86 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | images/comic/safety/safe_touch/sexual_violence_t_m_3.svg | 41.9 | 2 |
 | images/comic/safety/safe_touch/sexual_violence_t_m_4.svg | 29 | 2 |
 | images/comic/safety/safe_touch/sexual_violence_t_m_5.svg | 30.2 | 2 |
-| images/faces/angry.svg | 2.6 | 153 |
-| images/faces/grateful.svg | 15.7 | 153 |
-| images/faces/happy.svg | 3.1 | 153 |
+| images/faces/angry.svg | 2.6 | 187 |
+| images/faces/grateful.svg | 15.7 | 187 |
+| images/faces/happy.svg | 3.1 | 187 |
 | images/faces/ok.svg | 2 | 11 |
-| images/faces/sad.svg | 1.8 | 164 |
-| images/faces/smiling.svg | 4.8 | 164 |
-| images/faces/stressed.svg | 3.5 | 153 |
+| images/faces/sad.svg | 1.8 | 198 |
+| images/faces/smiling.svg | 4.8 | 198 |
+| images/faces/stressed.svg | 3.5 | 187 |
 | images/facilitators/avatar_femenino.webp | 92.4 | 1 |
 | images/facilitators/avatar_masculino.webp | 80.9 | 1 |
-| images/homescreen/crianza_compartida.svg | 4.1 | 23 |
-| images/homescreen/cuidados_limites_seguridad_c.svg | 13.5 | 21 |
-| images/homescreen/cuidados_limites_seguridad_t.svg | 13.5 | 21 |
-| images/homescreen/fortalecer_relacion_c.svg | 19.3 | 23 |
-| images/homescreen/fortalecer_relacion_t.svg | 19.3 | 23 |
-| images/homescreen/guiar_comportamiento_c.svg | 6.6 | 21 |
-| images/homescreen/guiar_comportamiento_t.svg | 6.6 | 21 |
-| images/icons/ABRAZO1.png | 5.2 | 6 |
-| images/icons/ACOMPAÑA.png | 4.8 | 16 |
-| images/icons/ACTUA.png | 5.3 | 12 |
+| images/homescreen/crianza_compartida.svg | 4.1 | 33 |
+| images/homescreen/cuidados_limites_seguridad_c.svg | 13.5 | 31 |
+| images/homescreen/cuidados_limites_seguridad_t.svg | 13.5 | 31 |
+| images/homescreen/fortalecer_relacion_c.svg | 19.3 | 33 |
+| images/homescreen/fortalecer_relacion_t.svg | 19.3 | 33 |
+| images/homescreen/guiar_comportamiento_c.svg | 6.6 | 31 |
+| images/homescreen/guiar_comportamiento_t.svg | 6.6 | 29 |
+| images/icons/ABRAZO1.png | 5.2 | 8 |
+| images/icons/ACOMPAÑA.png | 4.8 | 26 |
+| images/icons/ACTUA.png | 5.3 | 16 |
 | images/icons/ACUERDA.png | 5.4 | 4 |
+| images/icons/AFECTO.png | 3.7 | 4 |
 | images/icons/ALTERNATIVAS.png | 2.3 | 6 |
-| images/icons/AMOR.png | 4.1 | 4 |
-| images/icons/CALENDARIO.png | 3.8 | 4 |
-| images/icons/CALMA.png | 5.1 | 4 |
+| images/icons/AMOR.png | 4.1 | 8 |
+| images/icons/CALENDARIO.png | 3.8 | 18 |
+| images/icons/CALMA.png | 5.1 | 6 |
 | images/icons/CAMBIA_PERSPECTIVA.png | 5.5 | 8 |
-| images/icons/CELEBRA.png | 5.1 | 8 |
+| images/icons/CELEBRA.png | 5.1 | 18 |
 | images/icons/CELULAR.png | 3.4 | 8 |
-| images/icons/COLABORA.png | 4 | 14 |
-| images/icons/COMPARTE.png | 5.4 | 8 |
+| images/icons/COLABORA.png | 4 | 16 |
+| images/icons/COMPARTE.png | 5.4 | 12 |
 | images/icons/COMPARTE_TIEMPO.png | 5.3 | 4 |
-| images/icons/CONECTA.png | 4.1 | 15 |
-| images/icons/CONVERSA.png | 6.3 | 19 |
-| images/icons/CONVIVE.png | 5.9 | 6 |
-| images/icons/CREA.png | 4.8 | 6 |
-| images/icons/DESCUBRE.png | 3.8 | 84 |
-| images/icons/DIALOGA.png | 5.5 | 31 |
-| images/icons/EMPATIA.png | 5.1 | 86 |
+| images/icons/CONECTA.png | 4.1 | 25 |
+| images/icons/CONVERSA.png | 6.3 | 25 |
+| images/icons/CONVIVE.png | 5.9 | 8 |
+| images/icons/CREA.png | 4.8 | 10 |
+| images/icons/CUIDADO.png | 5.1 | 4 |
+| images/icons/DESARROLLO.png | 3.4 | 6 |
+| images/icons/DESCANSA.png | 3.4 | 4 |
+| images/icons/DESCUBRE.png | 3.8 | 122 |
+| images/icons/DIALOGA.png | 5.5 | 36 |
+| images/icons/EMPATIA.png | 5.1 | 120 |
 | images/icons/ENSENA.png | 4.9 | 4 |
-| images/icons/ESCUCHA.png | 5 | 23 |
-| images/icons/EXPRESA.png | 5.5 | 10 |
-| images/icons/HABLA.png | 4.3 | 31 |
-| images/icons/HOGAR.png | 4.4 | 74 |
-| images/icons/IDENTIFICA.png | 4.5 | 8 |
-| images/icons/IMAGINA.png | 5.6 | 13 |
+| images/icons/ESCUCHA.png | 5 | 34 |
+| images/icons/ESCUELA.png | 4.4 | 4 |
+| images/icons/EXPLORA.png | 4.9 | 2 |
+| images/icons/EXPRESA.png | 5.5 | 12 |
+| images/icons/HABLA.png | 4.3 | 32 |
+| images/icons/HOGAR.png | 4.4 | 112 |
+| images/icons/IDENTIFICA.png | 4.5 | 26 |
+| images/icons/IMAGINA.png | 5.6 | 18 |
 | images/icons/INSTRUCCIONES.png | 2.7 | 10 |
-| images/icons/INTENTAR.png | 4.7 | 12 |
-| images/icons/INTERES.png | 4.2 | 8 |
-| images/icons/JUEGA.png | 4.6 | 8 |
-| images/icons/LIBRO.png | 3.7 | 74 |
-| images/icons/LOGROS.png | 4.4 | 8 |
-| images/icons/MENTE.png | 5.6 | 8 |
+| images/icons/INTENTAR.png | 4.7 | 18 |
+| images/icons/INTERES.png | 4.2 | 12 |
+| images/icons/JUEGA.png | 4.6 | 18 |
+| images/icons/LIBRO.png | 3.7 | 112 |
+| images/icons/LOGROS.png | 4.4 | 14 |
+| images/icons/MENTE.png | 5.6 | 12 |
 | images/icons/NO.png | 3.7 | 12 |
-| images/icons/OBSERVA.png | 4.2 | 28 |
+| images/icons/OBSERVA.png | 4.2 | 40 |
 | images/icons/PAUSA.png | 3.8 | 20 |
-| images/icons/PIDE_AYUDA.png | 4.6 | 2 |
-| images/icons/PRACTICA.png | 5.4 | 92 |
-| images/icons/PREGUNTA.png | 4.6 | 1 |
+| images/icons/PIDE_AYUDA.png | 4.6 | 8 |
+| images/icons/PRACTICA.png | 5.4 | 130 |
+| images/icons/PREGUNTA.png | 4.6 | 16 |
 | images/icons/PROTECCION.png | 5.1 | 14 |
 | images/icons/RECONOCER_EMOCIONES.png | 4.4 | 16 |
-| images/icons/REFLEXIONA.png | 4.3 | 4 |
-| images/icons/REFUERZA.png | 3.8 | 14 |
-| images/icons/REGULA_EMOCIONES.png | 3 | 4 |
-| images/icons/RELAJATE.png | 4.6 | 76 |
+| images/icons/REFLEXIONA.png | 4.3 | 8 |
+| images/icons/REFUERZA.png | 3.8 | 22 |
+| images/icons/REGULA_EMOCIONES.png | 3 | 6 |
+| images/icons/RELAJATE.png | 4.6 | 110 |
 | images/icons/RESPIRA.png | 4.5 | 10 |
 | images/icons/SEGURIDAD_DIGITAL.png | 4.4 | 6 |
-| images/icons/SE_CONSTANTE.png | 4.4 | 24 |
+| images/icons/SE_CONSTANTE.png | 4.4 | 26 |
+| images/icons/SE_EJEMPLO.png | 4.5 | 2 |
 | images/icons/SE_EQUIPO.png | 5 | 24 |
-| images/icons/SOLUCIONES.png | 4.4 | 4 |
+| images/icons/SE_PACIENTE.png | 3.6 | 6 |
+| images/icons/SOLUCIONES.png | 4.4 | 10 |
 | images/icons/TIEMPO_EN_PANTALLA.png | 3.5 | 6 |
-| images/icons/VALIDA_EMOCIONES.png | 5.2 | 94 |
+| images/icons/VALIDA_EMOCIONES.png | 5.2 | 128 |
 | images/icons/bug.svg | 1.2 | 7 |
-| images/icons/caution.svg | 1.9 | 75 |
+| images/icons/caution.svg | 1.9 | 109 |
 | images/icons/celebration.svg | 70.4 | 1 |
 | images/icons/chatbubble-ellipses-outline.svg | 0.8 | 1 |
 | images/icons/diamond-outline.svg | 0.6 | 2 |
@@ -724,10 +870,10 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | images/onboarding/welcome_screen_1.webp | 30 | 1 |
 | images/onboarding/welcome_screen_2.webp | 40.6 | 1 |
 | images/onboarding/welcome_screen_3.webp | 28.6 | 1 |
-| lottie/relax/blue_dots.json | 14.7 | 26 |
-| lottie/relax/heart.json | 46.7 | 22 |
-| lottie/relax/looping_rings.json | 10.4 | 27 |
-| lottie/relax/soothing_waves.json | 7.6 | 22 |
+| lottie/relax/blue_dots.json | 14.7 | 35 |
+| lottie/relax/heart.json | 46.7 | 30 |
+| lottie/relax/looping_rings.json | 10.4 | 36 |
+| lottie/relax/soothing_waves.json | 7.6 | 30 |
 | lottie/ux/checkmark.json | 52.3 | 2 |
 | lottie/ux/congrats.json | 55.2 | 1 |
 </details>
@@ -744,16 +890,20 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | data_list | campaign_rows | 2 |
 | data_list | campaign_schedule | 2 |
 | data_list | check_in | 1 |
-| data_list | generated | 152 |
+| data_list | generated | 220 |
 | data_list | hp_review | 2 |
 | data_list | legal_terms | 2 |
 | data_list | library | 2 |
 | data_list | lifecycle_actions | 5 |
 | data_list | modules | 3 |
+| data_list | modules_anxiety_t | 1 |
 | data_list | modules_calm_t_fc | 1 |
 | data_list | modules_calm_t_mc | 1 |
 | data_list | modules_calm_yc_fc | 1 |
 | data_list | modules_calm_yc_mc | 1 |
+| data_list | modules_child_dev_2to3_yc | 1 |
+| data_list | modules_child_dev_4to6_yc | 1 |
+| data_list | modules_child_dev_7to9_yc | 1 |
 | data_list | modules_com_safe_2to4_yc | 1 |
 | data_list | modules_com_safe_5to9_yc_f | 1 |
 | data_list | modules_com_safe_5to9_yc_m | 1 |
@@ -768,10 +918,15 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | data_list | modules_crises_t_m | 1 |
 | data_list | modules_family_rules_t | 1 |
 | data_list | modules_family_rules_yc | 1 |
+| data_list | modules_fun_learning_7to9_yc | 1 |
+| data_list | modules_fun_learning_t | 1 |
 | data_list | modules_give_praise_t_fc | 1 |
 | data_list | modules_give_praise_t_mc | 1 |
 | data_list | modules_give_praise_yc_fc | 1 |
 | data_list | modules_give_praise_yc_mc | 1 |
+| data_list | modules_help_learn_7to9_yc | 1 |
+| data_list | modules_help_learn_t | 1 |
+| data_list | modules_hope_future_t | 1 |
 | data_list | modules_ignore_yc | 1 |
 | data_list | modules_ipv_conflicts_fc | 1 |
 | data_list | modules_ipv_conflicts_mc | 1 |
@@ -788,8 +943,18 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | data_list | modules_know_role_t | 1 |
 | data_list | modules_know_role_yc | 1 |
 | data_list | modules_language_yc | 1 |
+| data_list | modules_learn_mistakes_t | 1 |
+| data_list | modules_learn_mistakes_yc | 1 |
+| data_list | modules_learn_people_t | 1 |
 | data_list | modules_manage_anger_t | 1 |
 | data_list | modules_manage_anger_yc | 1 |
+| data_list | modules_manage_stress_p1_t | 1 |
+| data_list | modules_manage_stress_p1_yc | 1 |
+| data_list | modules_manage_stress_p2_t | 1 |
+| data_list | modules_manage_stress_p2_yc | 1 |
+| data_list | modules_maths_2to3_yc | 1 |
+| data_list | modules_maths_p1_4to6_yc | 1 |
+| data_list | modules_maths_p2_4to6_yc | 1 |
 | data_list | modules_one_on_one_time_t_fc | 1 |
 | data_list | modules_one_on_one_time_t_mc | 1 |
 | data_list | modules_one_on_one_time_yc_fc | 1 |
@@ -802,22 +967,36 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | data_list | modules_online_safety_p1_t_m | 1 |
 | data_list | modules_online_safety_p2_t_f | 1 |
 | data_list | modules_online_safety_p2_t_m | 1 |
+| data_list | modules_play_yc | 1 |
 | data_list | modules_pleasant_emotions | 1 |
+| data_list | modules_positive_learn_7to9_yc | 1 |
+| data_list | modules_positive_learn_t | 1 |
+| data_list | modules_reading_2to3_yc | 1 |
+| data_list | modules_reading_p1_4to6_yc | 1 |
+| data_list | modules_reading_p2_4to6_yc | 1 |
 | data_list | modules_redirect_yc | 1 |
 | data_list | modules_routines_t_fc | 1 |
 | data_list | modules_routines_t_mc | 1 |
 | data_list | modules_routines_yc_fc | 1 |
 | data_list | modules_routines_yc_mc | 1 |
+| data_list | modules_sadness_depression_t | 1 |
 | data_list | modules_safe_touch_2to5_yc_f | 1 |
 | data_list | modules_safe_touch_2to5_yc_m | 1 |
 | data_list | modules_safe_touch_6to9_yc_f | 1 |
 | data_list | modules_safe_touch_6to9_yc_m | 1 |
+| data_list | modules_school_inv_3to9_yc | 1 |
+| data_list | modules_school_involvement_t | 1 |
+| data_list | modules_self_esteem_t | 1 |
 | data_list | modules_self_talk_t | 1 |
 | data_list | modules_self_talk_yc | 1 |
 | data_list | modules_sexual_violence_t_f | 1 |
 | data_list | modules_sexual_violence_t_m | 1 |
 | data_list | modules_solve_problem_t | 1 |
 | data_list | modules_solve_problem_yc | 1 |
+| data_list | modules_strengths_t | 1 |
+| data_list | modules_strengths_yc | 1 |
+| data_list | modules_stress_signs_t | 1 |
+| data_list | modules_stress_t | 1 |
 | data_list | modules_talk_feelings_t_fc | 1 |
 | data_list | modules_talk_feelings_t_mc | 1 |
 | data_list | modules_talk_feelings_yc_fc | 1 |
@@ -830,7 +1009,7 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | data_list | relax | 1 |
 | data_list | support | 2 |
 | data_pipe |  | 6 |
-| data_pipe | generated | 146 |
+| data_pipe | generated | 214 |
 | generator |  | 9 |
 | global |  | 16 |
 | global | ab_testing | 3 |
@@ -838,7 +1017,7 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | global | proximal_outcomes | 4 |
 | template |  | 123 |
 | template | ab_testing | 2 |
-| template | generated | 350 |
+| template | generated | 452 |
 | template | legal_terms | 4 |
 | template | proximal_outcomes | 20 |
 </details>

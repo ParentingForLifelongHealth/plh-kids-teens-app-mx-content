@@ -1,0 +1,121 @@
+{
+  "flow_type": "data_list",
+  "flow_name": "manage_stress_p2_yc_articles",
+  "data_list_name": "manage_stress_p2_yc_articles",
+  "status": "released",
+  "flow_subtype": "modules_manage_stress_p2_yc",
+  "module": "manage_stress_p2_yc",
+  "rows": [
+    {
+      "id": "@default",
+      "nested": false
+    },
+    {
+      "id": "intro_1",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Este módulo trata sobre otras medidas que puedes tomar para **manejar mejor el estrés**.\n\n\nEs probable que el estrés que sientes venga de tener muchas cosas que hacer cada día.\n\n\nTener esas preocupaciones llega a ser agotador, pero planear tu día puede ayudar a aligerar la carga. 📋"
+    },
+    {
+      "id": "intro_2",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Aquí exploraremos cómo crear un plan puede ayudar a que te organices y manejes mejor los momentos de estrés. 📅"
+    },
+    {
+      "id": "intro_3",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Antes de empezar, reflexionemos un momento📝",
+      "quiz_1_question::eng": "Verdadero o falso: Si ya tengo todos mis pendientes organizados en la cabeza, no necesito escribirlos ni pedir ayuda.",
+      "quiz_1_option_1_text::eng": "Verdadero",
+      "quiz_1_feedback_1::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nPensar en tus pendientes todo el tiempo puede llegar a ser muy cansado.\n\n\nEscribirlos en una lista tiene dos ventajas: te ayuda a organizarte y permite que otras personas vean tus pendientes y te ayuden con ellos.",
+      "quiz_1_option_2_text::eng": "Falso",
+      "quiz_1_feedback_2::eng": "🎉 ¡Tienes razón!\n\nPensar en tus pendientes todo el tiempo puede llegar a ser muy cansado.\n\n\nEscribirlos en una lista tiene dos ventajas: te ayuda a organizarte y permite que otras personas vean tus pendientes y te ayuden con ellos."
+    },
+    {
+      "id": "explore_1",
+      "category_id": "explore",
+      "text_1_facilitator::eng": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes crear un plan para cuando sientes estrés por tener demasiadas cosas que hacer.\n\nEn este video te compartimos cuatro estrategias recomendadas por especialistas:\n\n1️⃣ ESCRIBE\n2️⃣ PRIORIZA\n3️⃣ DIVIDE\n4️⃣ VE UN PASO A LA VEZ",
+      "media_type": "youtube"
+    },
+    {
+      "id": "explore_2",
+      "category_id": "explore",
+      "text_1_facilitator::eng": "Veamos cómo @data.characters.f1_padre.name usa estas estrategias en la práctica:",
+      "image_asset": "images/comic/develop/manage_stress/manage_stress_p2_yc_1.svg",
+      "text_2::eng": "@data.characters.f1_padre.name está empezando a agobiarse por todo lo que tiene que hacer este día.",
+      "character_1_id": "f1_padre",
+      "character_1_text::eng": "(Pensando) ¡Tengo demasiadas cosas que hacer! @data.characters.f1_hijo_5.name está enfermo y @data.characters.f1_hija_11.name necesita ayuda con su proyecto escolar. Por no hablar de todos los pendientes de la casa. ¿Cómo voy a poder con todo esto?"
+    },
+    {
+      "id": "explore_3",
+      "category_id": "explore",
+      "image_asset": "images/comic/develop/manage_stress/manage_stress_p2_yc_2.svg",
+      "text_2::eng": "Fíjate cómo @data.characters.f1_padre.name reconoce su estrés y recuerda que hacer un plan podría ayudarle a manejarlo.",
+      "character_1_id": "f1_padre",
+      "character_1_text::eng": "(Pensando) Estoy empezando a sentir estrés, necesito hacer una pausa y pensar cómo organizarme. ¡Ya sé! En vez de traerlo todo en la cabeza, voy a empezar a escribirlo."
+    },
+    {
+      "id": "explore_4",
+      "category_id": "explore",
+      "image_asset": "images/comic/develop/manage_stress/manage_stress_p2_yc_3.svg",
+      "text_2::eng": "@data.characters.f1_padre.name empieza a escribir en una lista todos los pendientes que recuerda.",
+      "character_1_id": "f1_padre",
+      "character_1_text::eng": "Bueno, aquí va mi lista: llevar a @data.characters.f1_hijo_5.name a consulta, pagar la luz, limpiar la casa, ayudar a @data.characters.f1_hija_11.name con su proyecto, avisarle a la maestra que @data.characters.f1_hijo_5.name no irá a clases. ¿Qué más?"
+    },
+    {
+      "id": "explore_5",
+      "category_id": "explore",
+      "image_asset": "images/comic/develop/manage_stress/manage_stress_p2_yc_4.svg",
+      "text_2::eng": "Ya que completó la lista, @data.characters.f1_padre.name empieza a priorizar sus tareas, pensando qué es de verdad urgente o importante y qué puede posponer.",
+      "character_1_id": "f1_padre",
+      "character_1_text::eng": "(Pensando) ¡Listo! A ver, ¿qué cosas de verdad necesito hacer hoy? Ayudar a mis hijos es lo más importante. Mmm… Tengo toda la semana para pagar la luz, esto no es urgente para hoy. ¿Y limpiar la casa? Creo que eso sí tengo que hacerlo."
+    },
+    {
+      "id": "explore_6",
+      "category_id": "explore",
+      "image_asset": "images/comic/develop/manage_stress/manage_stress_p2_yc_5.svg",
+      "text_2::eng": "Observa cómo @data.characters.f1_padre.name decide en qué orden le conviene hacer las cosas. También recuerda ir un paso a la vez y dividir las tareas que parecen demasiado grandes.",
+      "character_1_id": "f1_padre",
+      "character_1_text::eng": "Primero voy a llevar a @data.characters.f1_hijo_5.name a consulta, ¡es lo más importante! Le puedo ayudar a @data.characters.f1_hija_11.name con su proyecto ya que estemos de regreso. Un paso a la vez…",
+      "character_2_id": "f1_padre",
+      "character_2_text::eng": "“Limpiar la casa” es demasiado. Siendo realista, creo que hoy solo podré limpiar la cocina hasta después de cenar. Mañana podría darme más tiempo para limpiar los baños y la sala."
+    },
+    {
+      "id": "explore_7",
+      "category_id": "explore",
+      "image_asset": "images/comic/develop/manage_stress/manage_stress_p2_yc_6.svg",
+      "text_2::eng": "Al final, @data.characters.f1_padre.name logró manejar su estrés en un día complicado con su plan, priorizando el bienestar de @data.characters.f1_hijo_5.name y @data.characters.f1_hija_11.name.",
+      "character_1_id": "f1_padre",
+      "character_1_text::eng": "¡Uf! Me siento mucho más tranquilo ahora que ya tengo todo organizado. ¡Hoy ya solo me falta limpiar la cocina!"
+    },
+    {
+      "id": "practical_tips_1",
+      "category_id": "practical_tips",
+      "text_1_facilitator::eng": "Recordemos las estrategias para hacer un plan cuando tienes demasiadas cosas que hacer.⭐",
+      "section_1_title::eng": "ESCRIBE",
+      "section_1_icon_asset": "images/icons/CALENDARIO.png",
+      "section_1_text::eng": "Toma un papel, una libreta o tu celular. Anota todo lo que tienes pendiente hoy o esta semana.\n\n\nSi compartes la crianza con alguien más, pueden hacerlo juntos.",
+      "section_2_title::eng": "PRIORIZA",
+      "section_2_icon_asset": "images/icons/IDENTIFICA.png",
+      "section_2_text::eng": "Revisa la lista que escribiste y marca lo que es verdaderamente urgente o muy importante. Luego, enumera tus pendientes según lo que necesites hacer primero.",
+      "section_3_title::eng": "DIVIDE",
+      "section_3_icon_asset": "images/icons/SOLUCIONES.png",
+      "section_3_text::eng": "Si alguna actividad se siente demasiado grande o no sabes por dónde empezar, divídela en pasos más pequeños. Esto hará más fácil hacerla y te ayudará a notar cómo vas avanzando.",
+      "section_4_title::eng": "VE UN PASO A LA VEZ",
+      "section_4_icon_asset": "images/icons/SE_PACIENTE.png",
+      "section_4_text::eng": "Empieza por la primera actividad de tu lista y, cuando la completes, pasa a la siguiente. Así será más fácil enfocarte y avanzar.\n\n\nRevisa tu plan de vez en cuando, por si necesitas hacer algún cambio."
+    },
+    {
+      "id": "home_activity_1",
+      "category_id": "home_activity",
+      "text_1_facilitator::eng": "¡Ahora es tu turno!\n\nUsa las estrategias de este módulo para hacer un plan con tus pendientes de hoy o de esta semana. 😊",
+      "text_2::eng": "Si compartes la crianza con alguien más, invítale a armar el plan en equipo.",
+      "quiz_1_question::eng": "¿Puedes hacerlo esta semana?",
+      "quiz_1_option_1_text::eng": "Sí",
+      "quiz_1_feedback_1::eng": "¡Excelente! 🎉\n\nHacer este plan te puede ayudar a controlar tu estrés, identificando qué es más importante y qué puede esperar, y dividiendo tus pendientes en pasos más pequeños y alcanzables.",
+      "quiz_1_option_2_text::eng": "Lo intentaré",
+      "quiz_1_feedback_2::eng": "¡Muy bien! 💡\n\nNo siempre es fácil organizarte, pero hacer este plan te puede ayudar a controlar tu estrés.\n\n\nRecuerda tomarte una pausa o pedir apoyo cuando lo necesites. Cualquier intento cuenta.",
+      "quiz_1_option_3_text::eng": "No",
+      "quiz_1_feedback_3::eng": "¡Lo entiendo! 😊\n\nSi hacer un plan te parece demasiado en este momento, puedes empezar pensando qué es lo más importante que tienes que hacer cada día. Recuerda, ¡no tienes que hacer todo a la vez!"
+    }
+  ]
+}

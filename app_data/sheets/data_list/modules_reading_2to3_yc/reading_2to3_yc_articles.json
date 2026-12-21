@@ -1,0 +1,406 @@
+{
+  "flow_type": "data_list",
+  "flow_name": "reading_2to3_yc_articles",
+  "data_list_name": "reading_2to3_yc_articles",
+  "status": "released",
+  "flow_subtype": "modules_reading_2to3_yc",
+  "module": "reading_2to3_yc",
+  "rows": [
+    {
+      "id": "intro_1",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "Este módulo trata sobre cómo ayudar a @fields.child_name a desarrollar habilidades que le preparen para **aprender a leer**.\n\n\nCompartir un libro es una de las mejores formas de ayudarle a desarrollar su cerebro, su memoria y su creatividad, ¡incluso si aún no sabe leer! \n\n\nAsí puede aprender palabras nuevas y mejorar su atención, mientras pasa tiempo de calidad contigo. 📚",
+      "_translations": {
+        "text_1_facilitator": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Este módulo trata sobre cómo ayudar a @fields.child_name a desarrollar habilidades que le preparen para **aprender a leer**.\n\n\nCompartir un libro es una de las mejores formas de ayudarle a desarrollar su cerebro, su memoria y su creatividad, ¡incluso si aún no sabe leer! \n\n\nAsí puede aprender palabras nuevas y mejorar su atención, mientras pasa tiempo de calidad contigo. 📚"
+        }
+      }
+    },
+    {
+      "id": "intro_2",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "Aquí exploraremos algunas formas sencillas de leer con @fields.child_name y ayudarle a disfrutar de los libros. 📖",
+      "_translations": {
+        "text_1_facilitator": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Aquí exploraremos algunas formas sencillas de leer con @fields.child_name y ayudarle a disfrutar de los libros. 📖"
+        }
+      }
+    },
+    {
+      "id": "intro_3",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "Antes de empezar, reflexionemos un momento📝",
+      "_translations": {
+        "text_1_facilitator": {},
+        "quiz_1_question": {},
+        "quiz_1_option_1_text": {},
+        "quiz_1_feedback_1": {},
+        "quiz_1_option_2_text": {},
+        "quiz_1_feedback_2": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Antes de empezar, reflexionemos un momento📝"
+        },
+        "quiz_1_question": {
+          "eng": "Verdadero o falso: Es mejor esperar a que @fields.child_name aprenda a leer para empezar a compartir libros."
+        },
+        "quiz_1_option_1_text": {
+          "eng": "Verdadero"
+        },
+        "quiz_1_feedback_1": {
+          "eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nCompartir libros con @fields.child_name desde ahora es una gran forma de pasar tiempo juntos.\n\n\nAdemás, le puede ayudar a desarrollar habilidades que le servirán para aprender a leer."
+        },
+        "quiz_1_option_2_text": {
+          "eng": "Falso"
+        },
+        "quiz_1_feedback_2": {
+          "eng": "🎉 ¡Tienes razón!\n\nCompartir libros con @fields.child_name desde ahora es una gran forma de pasar tiempo juntos.\n\n\nAdemás, le puede ayudar a desarrollar habilidades que le servirán para aprender a leer."
+        }
+      },
+      "quiz_1_question": "Verdadero o falso: Es mejor esperar a que @fields.child_name aprenda a leer para empezar a compartir libros.",
+      "quiz_1_option_1_text": "Verdadero",
+      "quiz_1_feedback_1": "👀 ¡Ups! ¡Revisemos esta idea!\n\nCompartir libros con @fields.child_name desde ahora es una gran forma de pasar tiempo juntos.\n\n\nAdemás, le puede ayudar a desarrollar habilidades que le servirán para aprender a leer.",
+      "quiz_1_option_2_text": "Falso",
+      "quiz_1_feedback_2": "🎉 ¡Tienes razón!\n\nCompartir libros con @fields.child_name desde ahora es una gran forma de pasar tiempo juntos.\n\n\nAdemás, le puede ayudar a desarrollar habilidades que le servirán para aprender a leer."
+    },
+    {
+      "id": "intro_4",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "¡Una pregunta más!",
+      "_translations": {
+        "text_1_facilitator": {},
+        "quiz_1_question": {},
+        "quiz_1_option_1_text": {},
+        "quiz_1_feedback_1": {},
+        "quiz_1_option_2_text": {},
+        "quiz_1_feedback_2": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "¡Una pregunta más!"
+        },
+        "quiz_1_question": {
+          "eng": "Verdadero o falso: Para compartir un libro con @fields.child_name solo necesitas leer las palabras en voz alta."
+        },
+        "quiz_1_option_1_text": {
+          "eng": "Verdadero"
+        },
+        "quiz_1_feedback_1": {
+          "eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nLeer en voz alta y hacer expresiones o sonidos ayuda mucho.\n\nSin embargo, hacer preguntas, explorar juntos la historia y platicar sobre lo que piensan de ella puede hacer que comprenda mejor y que sea más divertido."
+        },
+        "quiz_1_option_2_text": {
+          "eng": "Falso"
+        },
+        "quiz_1_feedback_2": {
+          "eng": "🎉 ¡Tienes razón!\n\nLeer en voz alta y hacer expresiones o sonidos ayuda mucho.\n\nSin embargo, hacer preguntas, explorar juntos la historia y platicar sobre lo que piensan de ella puede hacer que comprenda mejor y que sea más divertido."
+        }
+      },
+      "quiz_1_question": "Verdadero o falso: Para compartir un libro con @fields.child_name solo necesitas leer las palabras en voz alta.",
+      "quiz_1_option_1_text": "Verdadero",
+      "quiz_1_feedback_1": "👀 ¡Ups! ¡Revisemos esta idea!\n\nLeer en voz alta y hacer expresiones o sonidos ayuda mucho.\n\nSin embargo, hacer preguntas, explorar juntos la historia y platicar sobre lo que piensan de ella puede hacer que comprenda mejor y que sea más divertido.",
+      "quiz_1_option_2_text": "Falso",
+      "quiz_1_feedback_2": "🎉 ¡Tienes razón!\n\nLeer en voz alta y hacer expresiones o sonidos ayuda mucho.\n\nSin embargo, hacer preguntas, explorar juntos la historia y platicar sobre lo que piensan de ella puede hacer que comprenda mejor y que sea más divertido."
+    },
+    {
+      "id": "explore_1",
+      "category_id": "explore",
+      "media_type": "youtube",
+      "nested": false,
+      "text_1_facilitator": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes compartir libros e historias con @fields.child_name.\n\nEn este video te compartimos cinco estrategias recomendadas por especialistas:\n\n1️⃣ CREA RUTINAS\n2️⃣ COMPARTE LIBROS\n3️⃣ HAZ PREGUNTAS\n4️⃣ RESPONDE\n5️⃣ CONECTA",
+      "_translations": {
+        "text_1_facilitator": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes compartir libros e historias con @fields.child_name.\n\nEn este video te compartimos cinco estrategias recomendadas por especialistas:\n\n1️⃣ CREA RUTINAS\n2️⃣ COMPARTE LIBROS\n3️⃣ HAZ PREGUNTAS\n4️⃣ RESPONDE\n5️⃣ CONECTA"
+        }
+      }
+    },
+    {
+      "id": "explore_2",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/reading/reading_2to3_yc_1.svg",
+      "character_1_id": "f2_padre",
+      "character_2_id": "f2_hija_3",
+      "nested": false,
+      "text_1_facilitator": "Veamos cómo @data.characters.f2_padre.name usa estas estrategias en la práctica:",
+      "_translations": {
+        "text_1_facilitator": {},
+        "text_2": {},
+        "character_1_text": {},
+        "character_2_text": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Veamos cómo @data.characters.f2_padre.name usa estas estrategias en la práctica:"
+        },
+        "text_2": {
+          "eng": "@data.characters.f2_padre.name y @data.characters.f2_hija_3.name tienen un momento en su rutina para leer juntos. Fíjate cómo él la deja escoger el libro."
+        },
+        "character_1_text": {
+          "eng": "Es hora de leer, @data.characters.f2_hija_3.name. Vamos a ponernos cómodos en el sillón. ¿Cuál te gustaría leer hoy?"
+        },
+        "character_2_text": {
+          "eng": "¡Ese!"
+        }
+      },
+      "text_2": "@data.characters.f2_padre.name y @data.characters.f2_hija_3.name tienen un momento en su rutina para leer juntos. Fíjate cómo él la deja escoger el libro.",
+      "character_1_text": "Es hora de leer, @data.characters.f2_hija_3.name. Vamos a ponernos cómodos en el sillón. ¿Cuál te gustaría leer hoy?",
+      "character_2_text": "¡Ese!"
+    },
+    {
+      "id": "explore_3",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/reading/reading_2to3_yc_1.svg",
+      "character_1_id": "f2_padre",
+      "character_2_id": "f2_hija_3",
+      "nested": false,
+      "character_1_text": "¡Muy bien! Ese me gusta mucho. ¿De qué crees que se trata?",
+      "_translations": {
+        "character_1_text": {},
+        "character_2_text": {}
+      },
+      "_translatedFields": {
+        "character_1_text": {
+          "eng": "¡Muy bien! Ese me gusta mucho. ¿De qué crees que se trata?"
+        },
+        "character_2_text": {
+          "eng": "¡De un tigre bebé!"
+        }
+      },
+      "character_2_text": "¡De un tigre bebé!"
+    },
+    {
+      "id": "explore_4",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/reading/reading_2to3_yc_2.svg",
+      "character_1_id": "f2_padre",
+      "character_2_id": "f2_hija_3",
+      "character_3_id": "f2_padre",
+      "nested": false,
+      "text_2": "Mira cómo @data.characters.f2_padre.name hace preguntas a partir de las ilustraciones y agrega algo más cuando le responde a @data.characters.f2_hija_3.name.",
+      "_translations": {
+        "text_2": {},
+        "character_1_text": {},
+        "character_2_text": {},
+        "character_3_text": {}
+      },
+      "_translatedFields": {
+        "text_2": {
+          "eng": "Mira cómo @data.characters.f2_padre.name hace preguntas a partir de las ilustraciones y agrega algo más cuando le responde a @data.characters.f2_hija_3.name."
+        },
+        "character_1_text": {
+          "eng": "Aquí el tigre está muy feliz, ¿por qué crees que está sonriendo?"
+        },
+        "character_2_text": {
+          "eng": "¡Porque tiene un globo!"
+        },
+        "character_3_text": {
+          "eng": "¡Es cierto! Tiene un globo en su patita."
+        }
+      },
+      "character_1_text": "Aquí el tigre está muy feliz, ¿por qué crees que está sonriendo?",
+      "character_2_text": "¡Porque tiene un globo!",
+      "character_3_text": "¡Es cierto! Tiene un globo en su patita."
+    },
+    {
+      "id": "explore_5",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/reading/reading_2to3_yc_3.svg",
+      "character_1_id": "f2_hija_3",
+      "character_2_id": "f2_padre",
+      "character_3_id": "f2_hija_3",
+      "nested": false,
+      "text_2": "@data.characters.f2_padre.name también conecta la historia con algo que @data.characters.f2_hija_3.name vivió en su cumpleaños.",
+      "_translations": {
+        "text_2": {},
+        "character_1_text": {},
+        "character_2_text": {},
+        "character_3_text": {}
+      },
+      "_translatedFields": {
+        "text_2": {
+          "eng": "@data.characters.f2_padre.name también conecta la historia con algo que @data.characters.f2_hija_3.name vivió en su cumpleaños."
+        },
+        "character_1_text": {
+          "eng": "¡Como en mi cumpleaños!"
+        },
+        "character_2_text": {
+          "eng": "¡Tienes razón! Como tu cumpleaños la semana pasada. ¿Te acuerdas de qué color eran tus globos?"
+        },
+        "character_3_text": {
+          "eng": "¡Azul, morado y blanco! Mis colores favoritos."
+        }
+      },
+      "character_1_text": "¡Como en mi cumpleaños!",
+      "character_2_text": "¡Tienes razón! Como tu cumpleaños la semana pasada. ¿Te acuerdas de qué color eran tus globos?",
+      "character_3_text": "¡Azul, morado y blanco! Mis colores favoritos."
+    },
+    {
+      "id": "explore_6",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/reading/reading_2to3_yc_4.svg",
+      "character_1_id": "f2_padre",
+      "character_2_id": "f2_hija_3",
+      "nested": false,
+      "text_2": "Observa cómo busca involucrar a @data.characters.f2_hija_3.name en el libro y la motiva a usar su imaginación.",
+      "_translations": {
+        "text_2": {},
+        "character_1_text": {},
+        "character_2_text": {}
+      },
+      "_translatedFields": {
+        "text_2": {
+          "eng": "Observa cómo busca involucrar a @data.characters.f2_hija_3.name en el libro y la motiva a usar su imaginación."
+        },
+        "character_1_text": {
+          "eng": "Pues el tigre estaba celebrando su cumpleaños y toda su casa se llenó de globos. ¿Seguimos leyendo para ver qué hace el tigre en su fiesta?"
+        },
+        "character_2_text": {
+          "eng": "¡Sí! A ver si invitó a sus amigos."
+        }
+      },
+      "character_1_text": "Pues el tigre estaba celebrando su cumpleaños y toda su casa se llenó de globos. ¿Seguimos leyendo para ver qué hace el tigre en su fiesta?",
+      "character_2_text": "¡Sí! A ver si invitó a sus amigos."
+    },
+    {
+      "id": "practical_tips_1",
+      "category_id": "practical_tips",
+      "section_1_icon_asset": "images/icons/CALENDARIO.png",
+      "section_2_icon_asset": "images/icons/LIBRO.png",
+      "section_3_icon_asset": "images/icons/PREGUNTA.png",
+      "section_4_icon_asset": "images/icons/DIALOGA.png",
+      "section_5_icon_asset": "images/icons/CONECTA.png",
+      "nested": false,
+      "text_1_facilitator": "Recordemos las estrategias para compartir la lectura con @fields.child_name.⭐",
+      "_translations": {
+        "text_1_facilitator": {},
+        "section_1_title": {},
+        "section_1_text": {},
+        "section_2_title": {},
+        "section_2_text": {},
+        "section_3_title": {},
+        "section_3_text": {},
+        "section_4_title": {},
+        "section_4_text": {},
+        "section_5_title": {},
+        "section_5_text": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Recordemos las estrategias para compartir la lectura con @fields.child_name.⭐"
+        },
+        "section_1_title": {
+          "eng": "CREA RUTINAS"
+        },
+        "section_1_text": {
+          "eng": "Escoge un lugar y una hora del día en los que tengan tranquilidad para sentarse a leer, unos minutos bastan.\n\n\nAparta las distracciones como la tele o el celular y déjale escoger qué leer."
+        },
+        "section_2_title": {
+          "eng": "COMPARTE LIBROS"
+        },
+        "section_2_text": {
+          "eng": "No necesitas tener muchos libros: revistas, periódicos o historias en el celular también sirven.\n\n\nLos libros sin palabras ayudan a desarrollar su imaginación y los que tienen palabras contribuyen a que reconozca letras y sonidos."
+        },
+        "section_3_title": {
+          "eng": "HAZ PREGUNTAS"
+        },
+        "section_3_text": {
+          "eng": "Pregúntale de qué cree que trata la historia, qué ve en cada imagen y qué cree que pasará. Déjale hacer preguntas también."
+        },
+        "section_4_title": {
+          "eng": "RESPONDE"
+        },
+        "section_4_text": {
+          "eng": "Repite lo que dice con tus propias palabras y agrega algo más para ayudarle a comprender mejor.\n\n\nReconoce sus esfuerzos e identifica los temas que le llamaron la atención."
+        },
+        "section_5_title": {
+          "eng": "CONECTA"
+        },
+        "section_5_text": {
+          "eng": "Relaciona lo que ven en el libro con su día a día o con algo que haya aprendido recientemente. Esto le ayuda a recordar mejor lo aprendido."
+        }
+      },
+      "section_1_title": "CREA RUTINAS",
+      "section_1_text": "Escoge un lugar y una hora del día en los que tengan tranquilidad para sentarse a leer, unos minutos bastan.\n\n\nAparta las distracciones como la tele o el celular y déjale escoger qué leer.",
+      "section_2_title": "COMPARTE LIBROS",
+      "section_2_text": "No necesitas tener muchos libros: revistas, periódicos o historias en el celular también sirven.\n\n\nLos libros sin palabras ayudan a desarrollar su imaginación y los que tienen palabras contribuyen a que reconozca letras y sonidos.",
+      "section_3_title": "HAZ PREGUNTAS",
+      "section_3_text": "Pregúntale de qué cree que trata la historia, qué ve en cada imagen y qué cree que pasará. Déjale hacer preguntas también.",
+      "section_4_title": "RESPONDE",
+      "section_4_text": "Repite lo que dice con tus propias palabras y agrega algo más para ayudarle a comprender mejor.\n\n\nReconoce sus esfuerzos e identifica los temas que le llamaron la atención.",
+      "section_5_title": "CONECTA",
+      "section_5_text": "Relaciona lo que ven en el libro con su día a día o con algo que haya aprendido recientemente. Esto le ayuda a recordar mejor lo aprendido."
+    },
+    {
+      "id": "home_activity_1",
+      "category_id": "home_activity",
+      "nested": false,
+      "text_1_facilitator": "¡Ahora es tu turno!\n\nBusca un momento para leer con @fields.child_name y conviértelo en parte de su rutina. Pueden empezar con unos minutos cada día. 📚",
+      "_translations": {
+        "text_1_facilitator": {},
+        "quiz_1_question": {},
+        "quiz_1_option_1_text": {},
+        "quiz_1_feedback_1": {},
+        "quiz_1_option_2_text": {},
+        "quiz_1_feedback_2": {},
+        "quiz_1_option_3_text": {},
+        "quiz_1_feedback_3": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "¡Ahora es tu turno!\n\nBusca un momento para leer con @fields.child_name y conviértelo en parte de su rutina. Pueden empezar con unos minutos cada día. 📚"
+        },
+        "quiz_1_question": {
+          "eng": "¿Puedes intentarlo esta semana?"
+        },
+        "quiz_1_option_1_text": {
+          "eng": "Sí"
+        },
+        "quiz_1_feedback_1": {
+          "eng": "¡Excelente! 🎉\n\nLeer con @fields.child_name es una forma estupenda de ayudarle a aprender y pasar un rato divertido juntos."
+        },
+        "quiz_1_option_2_text": {
+          "eng": "Lo intentaré"
+        },
+        "quiz_1_feedback_2": {
+          "eng": "¡Muy bien! 🙌\n\nCualquier momento de lectura es una forma estupenda de ayudarle a @fields.child_name a aprender y pasar un rato divertido juntos."
+        },
+        "quiz_1_option_3_text": {
+          "eng": "No"
+        },
+        "quiz_1_feedback_3": {
+          "eng": "¡Lo entiendo! 😊\n\nA veces es difícil empezar, pero cualquier momento y cualquier historia cuentan. Las estrategias que exploramos pueden hacerlo más divertido."
+        }
+      },
+      "quiz_1_question": "¿Puedes intentarlo esta semana?",
+      "quiz_1_option_1_text": "Sí",
+      "quiz_1_feedback_1": "¡Excelente! 🎉\n\nLeer con @fields.child_name es una forma estupenda de ayudarle a aprender y pasar un rato divertido juntos.",
+      "quiz_1_option_2_text": "Lo intentaré",
+      "quiz_1_feedback_2": "¡Muy bien! 🙌\n\nCualquier momento de lectura es una forma estupenda de ayudarle a @fields.child_name a aprender y pasar un rato divertido juntos.",
+      "quiz_1_option_3_text": "No",
+      "quiz_1_feedback_3": "¡Lo entiendo! 😊\n\nA veces es difícil empezar, pero cualquier momento y cualquier historia cuentan. Las estrategias que exploramos pueden hacerlo más divertido."
+    }
+  ],
+  "_source": {
+    "name": "modules_mx",
+    "path": "MX modules - learn (44 - 64).xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/1IqfQ4wjAXs-D2eT6VlDhz_yoVAyOVKvmRgiDZLpapoI"
+  },
+  "_metadata": {
+    "nested": {
+      "type": "boolean"
+    }
+  }
+}

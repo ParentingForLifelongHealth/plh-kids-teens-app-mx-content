@@ -1,0 +1,335 @@
+{
+  "flow_type": "data_list",
+  "flow_name": "stress_signs_t_articles",
+  "data_list_name": "stress_signs_t_articles",
+  "status": "released",
+  "flow_subtype": "modules_stress_signs_t",
+  "module": "stress_signs_t",
+  "rows": [
+    {
+      "id": "notice_1",
+      "category_id": "notice",
+      "nested": false,
+      "text_1_facilitator": "⚠️ Antes de comenzar\n\nEste módulo puede incluir temas sensibles relacionados con la salud mental, como la ansiedad, la depresión o el riesgo de suicidio.\n\n\nRecuerda que puedes tomarte pausas o volver más tarde, cuando te sientas con calma.\n\n\nSi necesitas apoyo adicional o información sobre el tema, visita la sección de Recursos.",
+      "_translations": {
+        "text_1_facilitator": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "⚠️ Antes de comenzar\n\nEste módulo puede incluir temas sensibles relacionados con la salud mental, como la ansiedad, la depresión o el riesgo de suicidio.\n\n\nRecuerda que puedes tomarte pausas o volver más tarde, cuando te sientas con calma.\n\n\nSi necesitas apoyo adicional o información sobre el tema, visita la sección de Recursos."
+        }
+      }
+    },
+    {
+      "id": "intro_1",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "Este módulo trata sobre cómo **reconocer las señales** de que @fields.child_name necesita apoyo con su salud mental.\n\n\nEs probable que, durante la adolescencia, @fields.child_name enfrente cambios en el ánimo, el sueño, la forma de relacionarse y las actividades que disfruta.\n\n\nAunque los cambios son parte de esta etapa, si alguno es muy intenso, dura varios días o empieza a afectar su día a día, conviene prestarle más atención. 💙",
+      "_translations": {
+        "text_1_facilitator": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Este módulo trata sobre cómo **reconocer las señales** de que @fields.child_name necesita apoyo con su salud mental.\n\n\nEs probable que, durante la adolescencia, @fields.child_name enfrente cambios en el ánimo, el sueño, la forma de relacionarse y las actividades que disfruta.\n\n\nAunque los cambios son parte de esta etapa, si alguno es muy intenso, dura varios días o empieza a afectar su día a día, conviene prestarle más atención. 💙"
+        }
+      }
+    },
+    {
+      "id": "intro_2",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "Aquí exploraremos cómo reconocer algunas señales de alerta, actuar a tiempo y buscar ayuda cuando haga falta. 🔎",
+      "_translations": {
+        "text_1_facilitator": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Aquí exploraremos cómo reconocer algunas señales de alerta, actuar a tiempo y buscar ayuda cuando haga falta. 🔎"
+        }
+      }
+    },
+    {
+      "id": "intro_3",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "Antes de empezar, reflexionemos un momento📝",
+      "_translations": {
+        "text_1_facilitator": {},
+        "quiz_1_question": {},
+        "quiz_1_option_1_text": {},
+        "quiz_1_feedback_1": {},
+        "quiz_1_option_2_text": {},
+        "quiz_1_feedback_2": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Antes de empezar, reflexionemos un momento📝"
+        },
+        "quiz_1_question": {
+          "eng": "Imagina esta situación: Desde hace varias semanas, @fields.child_name tiene dificultades para levantarse, ha faltado a algunas clases y dejó de practicar su deporte favorito.\n\nVerdadero o falso: Si @fields.child_name dice que “no pasa nada”, debería creerle y dejar el tema."
+        },
+        "quiz_1_option_1_text": {
+          "eng": "Verdadero"
+        },
+        "quiz_1_feedback_1": {
+          "eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nCuando los cambios en su comportamiento se mantienen y empiezan a afectar la vida diaria, conviene poner atención y acercarse, aunque @fields.child_name diga que no necesita ayuda."
+        },
+        "quiz_1_option_2_text": {
+          "eng": "Falso"
+        },
+        "quiz_1_feedback_2": {
+          "eng": "🎉 ¡Tienes razón!\n\nCuando los cambios en su comportamiento se mantienen y empiezan a afectar la vida diaria, conviene poner atención y acercarse, aunque @fields.child_name diga que no necesita ayuda."
+        }
+      },
+      "quiz_1_question": "Imagina esta situación: Desde hace varias semanas, @fields.child_name tiene dificultades para levantarse, ha faltado a algunas clases y dejó de practicar su deporte favorito.\n\nVerdadero o falso: Si @fields.child_name dice que “no pasa nada”, debería creerle y dejar el tema.",
+      "quiz_1_option_1_text": "Verdadero",
+      "quiz_1_feedback_1": "👀 ¡Ups! ¡Revisemos esta idea!\n\nCuando los cambios en su comportamiento se mantienen y empiezan a afectar la vida diaria, conviene poner atención y acercarse, aunque @fields.child_name diga que no necesita ayuda.",
+      "quiz_1_option_2_text": "Falso",
+      "quiz_1_feedback_2": "🎉 ¡Tienes razón!\n\nCuando los cambios en su comportamiento se mantienen y empiezan a afectar la vida diaria, conviene poner atención y acercarse, aunque @fields.child_name diga que no necesita ayuda."
+    },
+    {
+      "id": "intro_4",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "¡Una pregunta más!",
+      "_translations": {
+        "text_1_facilitator": {},
+        "quiz_1_question": {},
+        "quiz_1_option_1_text": {},
+        "quiz_1_feedback_1": {},
+        "quiz_1_option_2_text": {},
+        "quiz_1_feedback_2": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "¡Una pregunta más!"
+        },
+        "quiz_1_question": {
+          "eng": "Verdadero o falso: Si @fields.child_name últimamente responde con mucho enojo, se aleja de otras personas y ha cambiado su forma de actuar, puede ser una señal de que necesita apoyo."
+        },
+        "quiz_1_option_1_text": {
+          "eng": "Verdadero"
+        },
+        "quiz_1_feedback_1": {
+          "eng": "🎉 ¡Tienes razón!\n\nSentir enojo, aislarse o cambiar su comportamiento pueden ser señales de que @fields.child_name necesita apoyo, aunque no siempre signifiquen que tenga problemas con su salud mental.\n\n\nSi estos cambios afectan su día a día o continúan, puedes hablar con calma para entender qué está pasando y buscar ayuda profesional."
+        },
+        "quiz_1_option_2_text": {
+          "eng": "Falso"
+        },
+        "quiz_1_feedback_2": {
+          "eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nSentir enojo, aislarse o cambiar su comportamiento pueden ser señales de que @fields.child_name necesita apoyo, aunque no siempre signifiquen que tenga problemas con su salud mental.\n\n\nSi estos cambios afectan su día a día o continúan, puedes hablar con calma para entender qué está pasando y buscar ayuda profesional."
+        }
+      },
+      "quiz_1_question": "Verdadero o falso: Si @fields.child_name últimamente responde con mucho enojo, se aleja de otras personas y ha cambiado su forma de actuar, puede ser una señal de que necesita apoyo.",
+      "quiz_1_option_1_text": "Verdadero",
+      "quiz_1_feedback_1": "🎉 ¡Tienes razón!\n\nSentir enojo, aislarse o cambiar su comportamiento pueden ser señales de que @fields.child_name necesita apoyo, aunque no siempre signifiquen que tenga problemas con su salud mental.\n\n\nSi estos cambios afectan su día a día o continúan, puedes hablar con calma para entender qué está pasando y buscar ayuda profesional.",
+      "quiz_1_option_2_text": "Falso",
+      "quiz_1_feedback_2": "👀 ¡Ups! ¡Revisemos esta idea!\n\nSentir enojo, aislarse o cambiar su comportamiento pueden ser señales de que @fields.child_name necesita apoyo, aunque no siempre signifiquen que tenga problemas con su salud mental.\n\n\nSi estos cambios afectan su día a día o continúan, puedes hablar con calma para entender qué está pasando y buscar ayuda profesional."
+    },
+    {
+      "id": "explore_1",
+      "category_id": "explore",
+      "media_type": "youtube",
+      "nested": false,
+      "text_1_facilitator": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes reconocer señales de alerta y actuar cuando algo te preocupa.\n\nEn este video te compartimos tres estrategias recomendadas por especialistas:\n\n1️⃣ IDENTIFICA\n2️⃣ ACTÚA A TIEMPO\n3️⃣ BUSCA AYUDA",
+      "_translations": {
+        "text_1_facilitator": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes reconocer señales de alerta y actuar cuando algo te preocupa.\n\nEn este video te compartimos tres estrategias recomendadas por especialistas:\n\n1️⃣ IDENTIFICA\n2️⃣ ACTÚA A TIEMPO\n3️⃣ BUSCA AYUDA"
+        }
+      }
+    },
+    {
+      "id": "explore_2",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/stress_signs/stress_signs_t_1.svg",
+      "nested": false,
+      "text_1_facilitator": "Repasemos algunas señales a las que prestar atención. Si reconoces alguna en @fields.child_name y te preocupa su bienestar, puedes encontrar contactos de apoyo en la sección de Recursos.",
+      "_translations": {
+        "text_1_facilitator": {},
+        "text_2": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Repasemos algunas señales a las que prestar atención. Si reconoces alguna en @fields.child_name y te preocupa su bienestar, puedes encontrar contactos de apoyo en la sección de Recursos."
+        },
+        "text_2": {
+          "eng": "**Cambios en el día a día**: Dormir mucho más o mucho menos de lo habitual, alejarse de sus amistades, perder el interés en lo que antes le gustaba o tener dificultades en la escuela."
+        }
+      },
+      "text_2": "**Cambios en el día a día**: Dormir mucho más o mucho menos de lo habitual, alejarse de sus amistades, perder el interés en lo que antes le gustaba o tener dificultades en la escuela."
+    },
+    {
+      "id": "explore_3",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/stress_signs/stress_signs_t_2.svg",
+      "nested": false,
+      "text_2": "**Cambios en las emociones o el comportamiento**: Sentir más tristeza, preocupación, enojo, irritabilidad o miedo de lo habitual.",
+      "_translations": {
+        "text_2": {}
+      },
+      "_translatedFields": {
+        "text_2": {
+          "eng": "**Cambios en las emociones o el comportamiento**: Sentir más tristeza, preocupación, enojo, irritabilidad o miedo de lo habitual."
+        }
+      }
+    },
+    {
+      "id": "explore_4",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/stress_signs/stress_signs_t_3.svg",
+      "nested": false,
+      "text_2": "**Señales de malestar grave**: Algunas señales necesitan atención urgente porque pueden poner en grave riesgo su bienestar, como consumir alcohol o drogas, hacerse daño a propósito o hablar de querer hacerse daño o morir.",
+      "_translations": {
+        "text_2": {}
+      },
+      "_translatedFields": {
+        "text_2": {
+          "eng": "**Señales de malestar grave**: Algunas señales necesitan atención urgente porque pueden poner en grave riesgo su bienestar, como consumir alcohol o drogas, hacerse daño a propósito o hablar de querer hacerse daño o morir."
+        }
+      }
+    },
+    {
+      "id": "explore_5",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/stress_signs/stress_signs_t_4.svg",
+      "nested": false,
+      "text_2": "**Cuándo buscar ayuda urgente**: Si @fields.child_name habla de querer hacerse daño o morir, o se ha hecho daño a propósito, tómalo en serio. Quédate a su lado y busca ayuda profesional cuanto antes. Si está en peligro inmediato, llama a los servicios de emergencia.",
+      "_translations": {
+        "text_2": {}
+      },
+      "_translatedFields": {
+        "text_2": {
+          "eng": "**Cuándo buscar ayuda urgente**: Si @fields.child_name habla de querer hacerse daño o morir, o se ha hecho daño a propósito, tómalo en serio. Quédate a su lado y busca ayuda profesional cuanto antes. Si está en peligro inmediato, llama a los servicios de emergencia."
+        }
+      }
+    },
+    {
+      "id": "practise_1",
+      "category_id": "practise",
+      "nested": false,
+      "text_1_facilitator": "🔴 Recuerda:\n\nSi @fields.child_name se autolesiona, habla de suicidarse o está en peligro, toma la situación en serio y busca ayuda de inmediato.",
+      "_translations": {
+        "text_1_facilitator": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "🔴 Recuerda:\n\nSi @fields.child_name se autolesiona, habla de suicidarse o está en peligro, toma la situación en serio y busca ayuda de inmediato."
+        }
+      }
+    },
+    {
+      "id": "practical_tips_1",
+      "category_id": "practical_tips",
+      "section_1_icon_asset": "images/icons/IDENTIFICA.png",
+      "section_2_icon_asset": "images/icons/ACTUA.png",
+      "section_3_icon_asset": "images/icons/PIDE_AYUDA.png",
+      "nested": false,
+      "text_1_facilitator": "Recordemos las estrategias para saber qué hacer cuando notes una señal de alerta en @fields.child_name.⭐",
+      "_translations": {
+        "text_1_facilitator": {},
+        "section_1_title": {},
+        "section_1_text": {},
+        "section_2_title": {},
+        "section_2_text": {},
+        "section_3_title": {},
+        "section_3_text": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Recordemos las estrategias para saber qué hacer cuando notes una señal de alerta en @fields.child_name.⭐"
+        },
+        "section_1_title": {
+          "eng": "IDENTIFICA"
+        },
+        "section_1_text": {
+          "eng": "Observa cambios en su día a día, incluso después de recibir mensajes o usar redes sociales. Recuerda que las señales pueden verse de distintas maneras."
+        },
+        "section_2_title": {
+          "eng": "ACTÚA A TIEMPO"
+        },
+        "section_2_text": {
+          "eng": "Si algo te preocupa, acércate, pregunta cómo está y escucha sin presionar. Toma en serio lo que siente y dale tiempo si no quiere hablar."
+        },
+        "section_3_title": {
+          "eng": "BUSCA AYUDA"
+        },
+        "section_3_text": {
+          "eng": "Si la situación continúa, busquen apoyo en personas de confianza, la escuela o servicios de salud. Si comparten la crianza, acuerden cómo acompañarle."
+        }
+      },
+      "section_1_title": "IDENTIFICA",
+      "section_1_text": "Observa cambios en su día a día, incluso después de recibir mensajes o usar redes sociales. Recuerda que las señales pueden verse de distintas maneras.",
+      "section_2_title": "ACTÚA A TIEMPO",
+      "section_2_text": "Si algo te preocupa, acércate, pregunta cómo está y escucha sin presionar. Toma en serio lo que siente y dale tiempo si no quiere hablar.",
+      "section_3_title": "BUSCA AYUDA",
+      "section_3_text": "Si la situación continúa, busquen apoyo en personas de confianza, la escuela o servicios de salud. Si comparten la crianza, acuerden cómo acompañarle."
+    },
+    {
+      "id": "home_activity_1",
+      "category_id": "home_activity",
+      "nested": false,
+      "text_1_facilitator": "¡Ahora es tu turno!\n\nEsta semana, busca un momento para platicar con @fields.child_name sobre cómo darse cuenta de cuándo necesita más ayuda, o cuándo la necesita alguien de sus amistades.\n\n\nIdentifiquen dos personas de confianza con quienes podría hablar si algo le preocupa. Piensen cómo podría pedir ayuda, por ejemplo diciendo: “Estoy pasando por un momento difícil y necesito hablar con alguien”. 🤝",
+      "_translations": {
+        "text_1_facilitator": {},
+        "text_2": {},
+        "quiz_1_question": {},
+        "quiz_1_option_1_text": {},
+        "quiz_1_feedback_1": {},
+        "quiz_1_option_2_text": {},
+        "quiz_1_feedback_2": {},
+        "quiz_1_option_3_text": {},
+        "quiz_1_feedback_3": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "¡Ahora es tu turno!\n\nEsta semana, busca un momento para platicar con @fields.child_name sobre cómo darse cuenta de cuándo necesita más ayuda, o cuándo la necesita alguien de sus amistades.\n\n\nIdentifiquen dos personas de confianza con quienes podría hablar si algo le preocupa. Piensen cómo podría pedir ayuda, por ejemplo diciendo: “Estoy pasando por un momento difícil y necesito hablar con alguien”. 🤝"
+        },
+        "text_2": {
+          "eng": "Recuérdale que estás ahí para acompañarle y que hay otras personas adultas de confianza a quienes también puede acudir."
+        },
+        "quiz_1_question": {
+          "eng": "¿Puedes intentarlo esta semana?"
+        },
+        "quiz_1_option_1_text": {
+          "eng": "Sí"
+        },
+        "quiz_1_feedback_1": {
+          "eng": "¡Excelente! 🎉\n\nEscucha las ideas de @fields.child_name y ayúdale a identificar a las personas con quienes se siente en confianza para hablar. Recuerda que tú también puedes pedir ayuda si te preocupa."
+        },
+        "quiz_1_option_2_text": {
+          "eng": "Lo intentaré"
+        },
+        "quiz_1_feedback_2": {
+          "eng": "¡Qué bueno! 💙\n\nEmpieza por preguntarle a @fields.child_name con quién se siente en confianza para hablar cuando algo le preocupa. No tiene que ser una conversación larga."
+        },
+        "quiz_1_option_3_text": {
+          "eng": "No"
+        },
+        "quiz_1_feedback_3": {
+          "eng": "¡Lo entiendo! 😊\n\nPuedes empezar pensando a quién acudirías si te preocupara el bienestar de @fields.child_name. Saber a dónde pedir ayuda ya es un primer paso."
+        }
+      },
+      "text_2": "Recuérdale que estás ahí para acompañarle y que hay otras personas adultas de confianza a quienes también puede acudir.",
+      "quiz_1_question": "¿Puedes intentarlo esta semana?",
+      "quiz_1_option_1_text": "Sí",
+      "quiz_1_feedback_1": "¡Excelente! 🎉\n\nEscucha las ideas de @fields.child_name y ayúdale a identificar a las personas con quienes se siente en confianza para hablar. Recuerda que tú también puedes pedir ayuda si te preocupa.",
+      "quiz_1_option_2_text": "Lo intentaré",
+      "quiz_1_feedback_2": "¡Qué bueno! 💙\n\nEmpieza por preguntarle a @fields.child_name con quién se siente en confianza para hablar cuando algo le preocupa. No tiene que ser una conversación larga.",
+      "quiz_1_option_3_text": "No",
+      "quiz_1_feedback_3": "¡Lo entiendo! 😊\n\nPuedes empezar pensando a quién acudirías si te preocupara el bienestar de @fields.child_name. Saber a dónde pedir ayuda ya es un primer paso."
+    }
+  ],
+  "_source": {
+    "name": "modules_mx",
+    "path": "MX modules - understand (65 - 75).xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/1H1ZvymOlbQhNushjqQZwk1WiPb9sHuUQ2Ql1Gja34U4"
+  },
+  "_metadata": {
+    "nested": {
+      "type": "boolean"
+    }
+  }
+}

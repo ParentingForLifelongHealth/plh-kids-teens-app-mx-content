@@ -1,0 +1,112 @@
+{
+  "flow_type": "data_list",
+  "flow_name": "fun_learning_t_articles",
+  "data_list_name": "fun_learning_t_articles",
+  "status": "released",
+  "flow_subtype": "modules_fun_learning_t",
+  "module": "fun_learning_t",
+  "rows": [
+    {
+      "id": "@default",
+      "nested": false
+    },
+    {
+      "id": "intro_1",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Este módulo trata de cómo ayudar a @fields.child_name a **hacer divertido el aprendizaje**.\n\n\nAprender cosas nuevas puede llegar a ser frustrante. Hacer que el proceso sea divertido con juegos, preguntas o actividades puede ayudar a que @fields.child_name aprenda y explore sus intereses. 🧩"
+    },
+    {
+      "id": "intro_2",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Aquí exploraremos cómo puedes jugar, explorar y reconocer los esfuerzos de @fields.child_name, para animarle a seguir aprendiendo. 🌱"
+    },
+    {
+      "id": "intro_3",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Antes de empezar, reflexionemos un momento📝",
+      "quiz_1_question::eng": "Verdadero o falso: Jugar es una distracción que le quita tiempo al aprendizaje de @fields.child_name.",
+      "quiz_1_option_1_text::eng": "Verdadero",
+      "quiz_1_feedback_1::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nDedicar tiempo para el estudio es importante, pero jugar le ayuda a desarrollar otras habilidades para la vida.\n\n\nMientras se divierte, también aprende a resolver problemas, usar su creatividad, manejar sus emociones y relacionarse con otras personas.",
+      "quiz_1_option_2_text::eng": "Falso",
+      "quiz_1_feedback_2::eng": "🎉 ¡Tienes razón!\n\nDedicar tiempo para el estudio es muy importante, pero jugar le ayuda a desarrollar otras habilidades para la vida.\n\n\nMientras se divierte, también aprende a resolver problemas, usar su creatividad, manejar sus emociones y relacionarse con otras personas."
+    },
+    {
+      "id": "explore_1",
+      "category_id": "explore",
+      "text_1_facilitator::eng": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes ayudar a que @fields.child_name disfrute su aprendizaje.\n\nEn este video te compartimos tres estrategias recomendadas por especialistas:\n\n1️⃣ HAZLO DIVERTIDO\n2️⃣ ANIMA\n3️⃣ APOYA SU CREATIVIDAD",
+      "media_type": "youtube"
+    },
+    {
+      "id": "explore_2",
+      "category_id": "explore",
+      "text_1_facilitator::eng": "Veamos cómo @data.characters.f3_madre.name usa estas estrategias en la práctica:",
+      "image_asset": "images/comic/learn/fun_learning/fun_learning_t_1.svg",
+      "text_2::eng": "@data.characters.f3_madre.name nota que @data.characters.f3_hija_12.name está pasando por un momento difícil con su tarea y se acerca para animarla.",
+      "character_1_id": "f3_madre",
+      "character_1_text::eng": "Oye, ¿todo bien? Te ves cansada…",
+      "character_2_id": "f3_hija_12",
+      "character_2_text::eng": "Ya no puedo más. Estoy muy estresada por toda la tarea que me queda."
+    },
+    {
+      "id": "explore_3",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/fun_learning/fun_learning_t_2.svg",
+      "text_2::eng": "Fíjate cómo @data.characters.f3_madre.name acepta lo que siente @data.characters.f3_hija_12.name y deja que explore su creatividad para sentirse mejor.",
+      "character_1_id": "f3_madre",
+      "character_1_text::eng": "Entiendo que hacer la tarea puede ser muy estresante, sobre todo cuando ya estás así de cansada. ¿Qué te ayudaría a sentirte mejor ahorita?",
+      "character_2_id": "f3_hija_12",
+      "character_2_text::eng": "Mmm… no sé…",
+      "character_3_id": "f3_madre",
+      "character_3_text::eng": "A veces sirve tomar un descanso o hacer algo más para ayudar a nuestra mente."
+    },
+    {
+      "id": "explore_4",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/fun_learning/fun_learning_t_3.svg",
+      "text_2::eng": "@data.characters.f3_madre.name y @data.characters.f3_hija_12.name toman una pausa divertida para despejarse, siguiendo los intereses de ella.",
+      "character_1_id": "f3_hija_12",
+      "character_1_text::eng": "Mmm… ¿Te puedo enseñar la canción que estamos aprendiendo en el coro?",
+      "character_2_id": "f3_madre",
+      "character_2_text::eng": "¡Me encanta esa idea!"
+    },
+    {
+      "id": "explore_5",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/fun_learning/fun_learning_t_4.svg",
+      "text_2::eng": "Después de la pausa, @data.characters.f3_madre.name le recuerda la importancia de los descansos y la anima a seguir adelante.",
+      "character_1_id": "f3_madre",
+      "character_1_text::eng": "Bueno, ya tenemos energía. ¿Retomamos la tarea?",
+      "character_2_id": "f3_hija_12",
+      "character_2_text::eng": "¡Sí! Creo que ya me siento mejor. Gracias, mamá.",
+      "character_3_id": "f3_madre",
+      "character_3_text::eng": "¡Me alegro mucho, @data.characters.f3_hija_12.name! Es importante aclarar la mente cuando te sientes atorada con la tarea o muy estresada."
+    },
+    {
+      "id": "practical_tips_1",
+      "category_id": "practical_tips",
+      "text_1_facilitator::eng": "Recordemos las estrategias para hacer más divertido el aprendizaje de @fields.child_name.⭐",
+      "section_1_title::eng": "HAZLO DIVERTIDO",
+      "section_1_icon_asset": "images/icons/EXPRESA.png",
+      "section_1_text::eng": "Encontrar formas de hacer el aprendizaje divertido mejora su salud física y mental, además de su capacidad para aprender y recordar.\n\n\nSi empieza a sentir estrés, ayúdale a reducirlo haciendo una pausa o algo divertido.",
+      "section_2_title::eng": "ANIMA",
+      "section_2_icon_asset": "images/icons/REFUERZA.png",
+      "section_2_text::eng": "Es normal que sienta frustración a veces. Hazle saber que cometer errores y batallar con las tareas es parte de aprender.\n\n\nReconoce su esfuerzo y la forma en que trata de resolver los problemas.",
+      "section_3_title::eng": "APOYA SU CREATIVIDAD",
+      "section_3_icon_asset": "images/icons/IMAGINA.png",
+      "section_3_text::eng": "Deja que explore su creatividad y sus intereses personales para ayudarle a disfrutar aprender.\n\n\nDiferentes actividades cotidianas o pasatiempos pueden servirle para practicar habilidades y reforzar lo aprendido."
+    },
+    {
+      "id": "home_activity_1",
+      "category_id": "home_activity",
+      "text_1_facilitator::eng": "¡Ahora es tu turno!\n\nInvita a @fields.child_name a hacer más divertido algo que esté aprendiendo. \n\nPregúntale por un tema o habilidad que le interese y piensen en una forma creativa de explorarlo en al menos cinco minutos. 😊",
+      "text_2::eng": "Por ejemplo:\n\n- Ver un video corto\n- Jugar un juego de preguntas y respuestas\n- Inventar una canción para ayudarle a recordar algo",
+      "quiz_1_question::eng": "¿Puedes hacerlo esta semana?",
+      "quiz_1_option_1_text::eng": "Sí",
+      "quiz_1_feedback_1::eng": "¡Excelente! 🎉\n\nDeja que @fields.child_name escoja qué le interesa y pásenla bien aprendiendo algo juntos. \n\nRecuerda darle ánimos para que comparta sus ideas y siga esforzándose.",
+      "quiz_1_option_2_text::eng": "Lo intentaré",
+      "quiz_1_feedback_2::eng": "¡Muy bien! 🙌\n\nPuedes empezar con algo que @fields.child_name ya disfruta y darle ánimos para que comparta sus ideas. \n\nRecuerda que es posible aprender en cualquier lugar y situación.",
+      "quiz_1_option_3_text::eng": "No",
+      "quiz_1_feedback_3::eng": "¡Lo entiendo! 😊\n\nPuedes empezar preguntándole a @fields.child_name qué disfruta aprender. \n\nTal vez descubras una oportunidad para explorar algo juntos en otro momento."
+    }
+  ]
+}

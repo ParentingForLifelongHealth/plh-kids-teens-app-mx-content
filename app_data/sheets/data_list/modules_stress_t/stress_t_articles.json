@@ -1,0 +1,470 @@
+{
+  "flow_type": "data_list",
+  "flow_name": "stress_t_articles",
+  "data_list_name": "stress_t_articles",
+  "status": "released",
+  "flow_subtype": "modules_stress_t",
+  "module": "stress_t",
+  "rows": [
+    {
+      "id": "intro_1",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "Este módulo trata sobre cómo acompañar a @fields.child_name cuando **siente estrés**.\n\n\nDurante la adolescencia, muchas situaciones pueden generar estrés: una ruptura, el bullying, las dificultades con sus amistades o los exámenes.\n\n\nTal vez sienta que tiene demasiadas cosas encima y que no sabe cómo lidiar con lo que está pasando. Esto puede llevarle a sentir mucha preocupación, a alejarse de otras personas o incluso a tener molestias en el cuerpo. 💙",
+      "_translations": {
+        "text_1_facilitator": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Este módulo trata sobre cómo acompañar a @fields.child_name cuando **siente estrés**.\n\n\nDurante la adolescencia, muchas situaciones pueden generar estrés: una ruptura, el bullying, las dificultades con sus amistades o los exámenes.\n\n\nTal vez sienta que tiene demasiadas cosas encima y que no sabe cómo lidiar con lo que está pasando. Esto puede llevarle a sentir mucha preocupación, a alejarse de otras personas o incluso a tener molestias en el cuerpo. 💙"
+        }
+      }
+    },
+    {
+      "id": "intro_2",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "Aquí exploraremos cómo acompañar a @fields.child_name en esos momentos de estrés, ayudándole a darse cuenta de lo que siente y a encontrar formas de manejar el estrés. 🤝",
+      "_translations": {
+        "text_1_facilitator": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Aquí exploraremos cómo acompañar a @fields.child_name en esos momentos de estrés, ayudándole a darse cuenta de lo que siente y a encontrar formas de manejar el estrés. 🤝"
+        }
+      }
+    },
+    {
+      "id": "intro_3",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "Antes de empezar, reflexionemos un momento📝",
+      "_translations": {
+        "text_1_facilitator": {},
+        "quiz_1_question": {},
+        "quiz_1_option_1_text": {},
+        "quiz_1_feedback_1": {},
+        "quiz_1_option_2_text": {},
+        "quiz_1_feedback_2": {},
+        "quiz_1_option_3_text": {},
+        "quiz_1_feedback_3": {},
+        "quiz_1_option_4_text": {},
+        "quiz_1_feedback_4": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Antes de empezar, reflexionemos un momento📝"
+        },
+        "quiz_1_question": {
+          "eng": "¿Cuál de estos cambios puede ser una señal de que @fields.child_name está sintiendo estrés?"
+        },
+        "quiz_1_option_1_text": {
+          "eng": "Tener problemas para dormir"
+        },
+        "quiz_1_feedback_1": {
+          "eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nTodas las anteriores pueden ser señales de estrés. Observar cambios en el sueño, el ánimo, la energía o la forma de relacionarse puede ayudarte a notar que algo está afectando a @fields.child_name."
+        },
+        "quiz_1_option_2_text": {
+          "eng": "Estar más irritable o enojarse con facilidad"
+        },
+        "quiz_1_feedback_2": {
+          "eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nTodas las anteriores pueden ser señales de estrés. Observar cambios en el sueño, el ánimo, la energía o la forma de relacionarse puede ayudarte a notar que algo está afectando a @fields.child_name."
+        },
+        "quiz_1_option_3_text": {
+          "eng": "Tener menos energía o ganas de hacer cosas"
+        },
+        "quiz_1_feedback_3": {
+          "eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nTodas las anteriores pueden ser señales de estrés. Observar cambios en el sueño, el ánimo, la energía o la forma de relacionarse puede ayudarte a notar que algo está afectando a @fields.child_name."
+        },
+        "quiz_1_option_4_text": {
+          "eng": "Todas las anteriores"
+        },
+        "quiz_1_feedback_4": {
+          "eng": "🎉 ¡Tienes razón!\n\nCada persona siente el estrés de distintas maneras y puede ser que @fields.child_name no te lo diga directamente.\n\n\nConocer las posibles señales te ayudará a darte cuenta de cuándo puede necesitar apoyo."
+        }
+      },
+      "quiz_1_question": "¿Cuál de estos cambios puede ser una señal de que @fields.child_name está sintiendo estrés?",
+      "quiz_1_option_1_text": "Tener problemas para dormir",
+      "quiz_1_feedback_1": "👀 ¡Ups! ¡Revisemos esta idea!\n\nTodas las anteriores pueden ser señales de estrés. Observar cambios en el sueño, el ánimo, la energía o la forma de relacionarse puede ayudarte a notar que algo está afectando a @fields.child_name.",
+      "quiz_1_option_2_text": "Estar más irritable o enojarse con facilidad",
+      "quiz_1_feedback_2": "👀 ¡Ups! ¡Revisemos esta idea!\n\nTodas las anteriores pueden ser señales de estrés. Observar cambios en el sueño, el ánimo, la energía o la forma de relacionarse puede ayudarte a notar que algo está afectando a @fields.child_name.",
+      "quiz_1_option_3_text": "Tener menos energía o ganas de hacer cosas",
+      "quiz_1_feedback_3": "👀 ¡Ups! ¡Revisemos esta idea!\n\nTodas las anteriores pueden ser señales de estrés. Observar cambios en el sueño, el ánimo, la energía o la forma de relacionarse puede ayudarte a notar que algo está afectando a @fields.child_name.",
+      "quiz_1_option_4_text": "Todas las anteriores",
+      "quiz_1_feedback_4": "🎉 ¡Tienes razón!\n\nCada persona siente el estrés de distintas maneras y puede ser que @fields.child_name no te lo diga directamente.\n\n\nConocer las posibles señales te ayudará a darte cuenta de cuándo puede necesitar apoyo."
+    },
+    {
+      "id": "intro_4",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "¡Una pregunta más!",
+      "_translations": {
+        "text_1_facilitator": {},
+        "quiz_1_question": {},
+        "quiz_1_option_1_text": {},
+        "quiz_1_feedback_1": {},
+        "quiz_1_option_2_text": {},
+        "quiz_1_feedback_2": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "¡Una pregunta más!"
+        },
+        "quiz_1_question": {
+          "eng": "Verdadero o falso: Cuando @fields.child_name está pasando por una situación estresante, solo yo debo escucharle y apoyarle."
+        },
+        "quiz_1_option_1_text": {
+          "eng": "Verdadero"
+        },
+        "quiz_1_feedback_1": {
+          "eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nEl apoyo puede venir de más de una persona. Si compartes la crianza con alguien más, pueden escuchar y acompañar a @fields.child_name de diferentes formas, según sus posibilidades.\n\n\nLo importante es que sienta que cuenta con ustedes."
+        },
+        "quiz_1_option_2_text": {
+          "eng": "Falso"
+        },
+        "quiz_1_feedback_2": {
+          "eng": "🎉 ¡Tienes razón!\n\nEl apoyo puede venir de más de una persona. Si compartes la crianza con alguien más, pueden escuchar y acompañar a @fields.child_name de diferentes formas, según sus posibilidades.\n\n\nLo importante es que sienta que cuenta con ustedes."
+        }
+      },
+      "quiz_1_question": "Verdadero o falso: Cuando @fields.child_name está pasando por una situación estresante, solo yo debo escucharle y apoyarle.",
+      "quiz_1_option_1_text": "Verdadero",
+      "quiz_1_feedback_1": "👀 ¡Ups! ¡Revisemos esta idea!\n\nEl apoyo puede venir de más de una persona. Si compartes la crianza con alguien más, pueden escuchar y acompañar a @fields.child_name de diferentes formas, según sus posibilidades.\n\n\nLo importante es que sienta que cuenta con ustedes.",
+      "quiz_1_option_2_text": "Falso",
+      "quiz_1_feedback_2": "🎉 ¡Tienes razón!\n\nEl apoyo puede venir de más de una persona. Si compartes la crianza con alguien más, pueden escuchar y acompañar a @fields.child_name de diferentes formas, según sus posibilidades.\n\n\nLo importante es que sienta que cuenta con ustedes."
+    },
+    {
+      "id": "explore_1",
+      "category_id": "explore",
+      "media_type": "youtube",
+      "nested": false,
+      "text_1_facilitator": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes apoyar a @fields.child_name cuando sienta estrés.\n\nEn este video te compartimos cuatro estrategias recomendadas por especialistas:\n\n1️⃣ IDENTIFICA\n2️⃣ ESCUCHA\n3️⃣ ACOMPAÑA\n4️⃣ RECONFORTA",
+      "_translations": {
+        "text_1_facilitator": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes apoyar a @fields.child_name cuando sienta estrés.\n\nEn este video te compartimos cuatro estrategias recomendadas por especialistas:\n\n1️⃣ IDENTIFICA\n2️⃣ ESCUCHA\n3️⃣ ACOMPAÑA\n4️⃣ RECONFORTA"
+        }
+      }
+    },
+    {
+      "id": "explore_2",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/stress/stress_t_1.svg",
+      "character_1_id": "f3_hijo_14",
+      "character_2_id": "f3_madre",
+      "character_3_id": "f3_hijo_14",
+      "nested": false,
+      "text_1_facilitator": "Veamos cómo @data.characters.f3_madre.name usa estas estrategias en la práctica:",
+      "_translations": {
+        "text_1_facilitator": {},
+        "text_2": {},
+        "character_1_text": {},
+        "character_2_text": {},
+        "character_3_text": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Veamos cómo @data.characters.f3_madre.name usa estas estrategias en la práctica:"
+        },
+        "text_2": {
+          "eng": "@data.characters.f3_hijo_14.name tiene muchas cosas por hacer hoy y se nota agobiado."
+        },
+        "character_1_text": {
+          "eng": "¡Ay, no! Todavía me faltan dos tareas, tengo que sacar a Rocky y en una hora tengo clase de karate."
+        },
+        "character_2_text": {
+          "eng": "Te noto estresado. ¿Ha sido un día difícil?"
+        },
+        "character_3_text": {
+          "eng": "Sí. Tengo muchísimo que hacer y siento que no me va a dar tiempo."
+        }
+      },
+      "text_2": "@data.characters.f3_hijo_14.name tiene muchas cosas por hacer hoy y se nota agobiado.",
+      "character_1_text": "¡Ay, no! Todavía me faltan dos tareas, tengo que sacar a Rocky y en una hora tengo clase de karate.",
+      "character_2_text": "Te noto estresado. ¿Ha sido un día difícil?",
+      "character_3_text": "Sí. Tengo muchísimo que hacer y siento que no me va a dar tiempo."
+    },
+    {
+      "id": "explore_3",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/stress/stress_t_2.svg",
+      "character_1_id": "f3_madre",
+      "character_2_id": "f3_hijo_14",
+      "nested": false,
+      "text_2": "Observa cómo @data.characters.f3_madre.name le pregunta qué le preocupa y lo escucha con atención.",
+      "_translations": {
+        "text_2": {},
+        "character_1_text": {},
+        "character_2_text": {}
+      },
+      "_translatedFields": {
+        "text_2": {
+          "eng": "Observa cómo @data.characters.f3_madre.name le pregunta qué le preocupa y lo escucha con atención."
+        },
+        "character_1_text": {
+          "eng": "Suena a que traes muchas cosas encima. ¿Qué es lo que más te preocupa?"
+        },
+        "character_2_text": {
+          "eng": "Las dos tareas son para mañana. No quiero faltar al karate, pero no puedo con todo."
+        }
+      },
+      "character_1_text": "Suena a que traes muchas cosas encima. ¿Qué es lo que más te preocupa?",
+      "character_2_text": "Las dos tareas son para mañana. No quiero faltar al karate, pero no puedo con todo."
+    },
+    {
+      "id": "explore_4",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/stress/stress_t_2.svg",
+      "character_1_id": "f3_madre",
+      "character_2_id": "f3_hijo_14",
+      "nested": false,
+      "character_1_text": "Te entiendo, @data.characters.f3_hijo_14.name. ¿Cómo te puedo ayudar? ¿Quieres hablar o ver cómo organizarte?",
+      "_translations": {
+        "character_1_text": {},
+        "character_2_text": {}
+      },
+      "_translatedFields": {
+        "character_1_text": {
+          "eng": "Te entiendo, @data.characters.f3_hijo_14.name. ¿Cómo te puedo ayudar? ¿Quieres hablar o ver cómo organizarte?"
+        },
+        "character_2_text": {
+          "eng": "No sé… ¿Me ayudas a ver qué hago primero?"
+        }
+      },
+      "character_2_text": "No sé… ¿Me ayudas a ver qué hago primero?"
+    },
+    {
+      "id": "explore_5",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/stress/stress_t_3.svg",
+      "character_1_id": "f3_hijo_14",
+      "character_2_id": "f3_madre",
+      "character_3_id": "f3_hijo_14",
+      "nested": false,
+      "text_2": "Fíjate cómo @data.characters.f3_madre.name le pregunta en qué puede ayudarle y se encarga de uno de los pendientes.",
+      "_translations": {
+        "text_2": {},
+        "character_1_text": {},
+        "character_2_text": {},
+        "character_3_text": {}
+      },
+      "_translatedFields": {
+        "text_2": {
+          "eng": "Fíjate cómo @data.characters.f3_madre.name le pregunta en qué puede ayudarle y se encarga de uno de los pendientes."
+        },
+        "character_1_text": {
+          "eng": "Creo que puedo terminar la tarea de ciencias antes del karate y hacer la otra después."
+        },
+        "character_2_text": {
+          "eng": "Suena a un buen plan. ¿Hay algo en lo que te pueda ayudar?"
+        },
+        "character_3_text": {
+          "eng": "¿Podrías sacar a Rocky hoy? Así tendría un poco más de tiempo."
+        }
+      },
+      "character_1_text": "Creo que puedo terminar la tarea de ciencias antes del karate y hacer la otra después.",
+      "character_2_text": "Suena a un buen plan. ¿Hay algo en lo que te pueda ayudar?",
+      "character_3_text": "¿Podrías sacar a Rocky hoy? Así tendría un poco más de tiempo."
+    },
+    {
+      "id": "explore_6",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/stress/stress_t_3.svg",
+      "character_1_id": "f3_madre",
+      "character_2_id": "f3_hijo_14",
+      "nested": false,
+      "character_1_text": "¡Claro! Yo me encargo de él hoy.",
+      "_translations": {
+        "character_1_text": {},
+        "character_2_text": {}
+      },
+      "_translatedFields": {
+        "character_1_text": {
+          "eng": "¡Claro! Yo me encargo de él hoy."
+        },
+        "character_2_text": {
+          "eng": "Gracias, ma. ¡Una cosa menos de qué preocuparme!"
+        }
+      },
+      "character_2_text": "Gracias, ma. ¡Una cosa menos de qué preocuparme!"
+    },
+    {
+      "id": "explore_7",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/stress/stress_t_4.svg",
+      "character_1_id": "f3_hijo_14",
+      "character_2_id": "f3_madre",
+      "character_3_id": "f3_hijo_14",
+      "nested": false,
+      "text_2": "@data.characters.f3_madre.name reconoce los avances de @data.characters.f3_hijo_14.name y le hace saber que puede contar con ella.",
+      "_translations": {
+        "text_2": {},
+        "character_1_text": {},
+        "character_2_text": {},
+        "character_3_text": {}
+      },
+      "_translatedFields": {
+        "text_2": {
+          "eng": "@data.characters.f3_madre.name reconoce los avances de @data.characters.f3_hijo_14.name y le hace saber que puede contar con ella."
+        },
+        "character_1_text": {
+          "eng": "¡Ya terminé la tarea de ciencias! Pero todavía me falta la otra para esta noche."
+        },
+        "character_2_text": {
+          "eng": "¡Ya avanzaste un montón! Vi cómo decidiste qué era lo más importante y empezaste por ahí."
+        },
+        "character_3_text": {
+          "eng": "Todavía me siento algo estresado."
+        }
+      },
+      "character_1_text": "¡Ya terminé la tarea de ciencias! Pero todavía me falta la otra para esta noche.",
+      "character_2_text": "¡Ya avanzaste un montón! Vi cómo decidiste qué era lo más importante y empezaste por ahí.",
+      "character_3_text": "Todavía me siento algo estresado."
+    },
+    {
+      "id": "explore_8",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/stress/stress_t_4.svg",
+      "character_1_id": "f3_madre",
+      "character_2_id": "f3_hijo_14",
+      "nested": false,
+      "character_1_text": "Te entiendo. Son muchos pendientes. Puedes ir paso a paso y pedirme ayuda cuando la necesites.",
+      "_translations": {
+        "character_1_text": {},
+        "character_2_text": {}
+      },
+      "_translatedFields": {
+        "character_1_text": {
+          "eng": "Te entiendo. Son muchos pendientes. Puedes ir paso a paso y pedirme ayuda cuando la necesites."
+        },
+        "character_2_text": {
+          "eng": "Gracias, ma. Creo que ahora voy a disfrutar más mi clase de karate."
+        }
+      },
+      "character_2_text": "Gracias, ma. Creo que ahora voy a disfrutar más mi clase de karate."
+    },
+    {
+      "id": "practical_tips_1",
+      "category_id": "practical_tips",
+      "section_1_icon_asset": "images/icons/IDENTIFICA.png",
+      "section_2_icon_asset": "images/icons/ESCUCHA.png",
+      "section_3_icon_asset": "images/icons/ACOMPAÑA.png",
+      "section_4_icon_asset": "images/icons/ABRAZO1.png",
+      "nested": false,
+      "text_1_facilitator": "Recordemos las estrategias para apoyar a @fields.child_name cuando siente estrés.⭐",
+      "_translations": {
+        "text_1_facilitator": {},
+        "section_1_title": {},
+        "section_1_text": {},
+        "section_2_title": {},
+        "section_2_text": {},
+        "section_3_title": {},
+        "section_3_text": {},
+        "section_4_title": {},
+        "section_4_text": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Recordemos las estrategias para apoyar a @fields.child_name cuando siente estrés.⭐"
+        },
+        "section_1_title": {
+          "eng": "IDENTIFICA"
+        },
+        "section_1_text": {
+          "eng": "Nota si hay alguna señal de estrés. Fíjate si algo ha cambiado en su sueño, su ánimo, sus actividades o la forma en que se relaciona con otras personas."
+        },
+        "section_2_title": {
+          "eng": "ESCUCHA"
+        },
+        "section_2_text": {
+          "eng": "Pregúntale cómo está y escucha con atención. Toma en serio lo que le preocupa, aunque para ti parezca algo pequeño."
+        },
+        "section_3_title": {
+          "eng": "ACOMPAÑA"
+        },
+        "section_3_text": {
+          "eng": "Pregúntale cómo puedes ayudar. Tal vez necesite hablar, algún consejo para organizar sus pendientes o pensar qué hacer.\n\n\nSi compartes la crianza con alguien más, cada quien puede acompañarle a su manera."
+        },
+        "section_4_title": {
+          "eng": "RECONFORTA"
+        },
+        "section_4_text": {
+          "eng": "Hazle saber con amabilidad que entiendes que es un momento difícil.\n\n\nSi lo necesita, dale espacio para hablar, llorar, descansar o tener compañía. Recuérdale la importancia de tenerse paciencia y hablarse con amabilidad."
+        }
+      },
+      "section_1_title": "IDENTIFICA",
+      "section_1_text": "Nota si hay alguna señal de estrés. Fíjate si algo ha cambiado en su sueño, su ánimo, sus actividades o la forma en que se relaciona con otras personas.",
+      "section_2_title": "ESCUCHA",
+      "section_2_text": "Pregúntale cómo está y escucha con atención. Toma en serio lo que le preocupa, aunque para ti parezca algo pequeño.",
+      "section_3_title": "ACOMPAÑA",
+      "section_3_text": "Pregúntale cómo puedes ayudar. Tal vez necesite hablar, algún consejo para organizar sus pendientes o pensar qué hacer.\n\n\nSi compartes la crianza con alguien más, cada quien puede acompañarle a su manera.",
+      "section_4_title": "RECONFORTA",
+      "section_4_text": "Hazle saber con amabilidad que entiendes que es un momento difícil.\n\n\nSi lo necesita, dale espacio para hablar, llorar, descansar o tener compañía. Recuérdale la importancia de tenerse paciencia y hablarse con amabilidad."
+    },
+    {
+      "id": "home_activity_1",
+      "category_id": "home_activity",
+      "nested": false,
+      "text_1_facilitator": "¡Ahora es tu turno!\n\nEsta semana, busca un momento durante tu tiempo para conectar o una actividad cotidiana para acercarte a @fields.child_name.\n\n\nPregúntale cómo han estado las cosas y si algo le preocupa. Escucha sin juzgar y pregúntale si le gustaría que le escuches o que le ayudes a pensar en una solución. 😊",
+      "_translations": {
+        "text_1_facilitator": {},
+        "text_2": {},
+        "quiz_1_question": {},
+        "quiz_1_option_1_text": {},
+        "quiz_1_feedback_1": {},
+        "quiz_1_option_2_text": {},
+        "quiz_1_feedback_2": {},
+        "quiz_1_option_3_text": {},
+        "quiz_1_feedback_3": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "¡Ahora es tu turno!\n\nEsta semana, busca un momento durante tu tiempo para conectar o una actividad cotidiana para acercarte a @fields.child_name.\n\n\nPregúntale cómo han estado las cosas y si algo le preocupa. Escucha sin juzgar y pregúntale si le gustaría que le escuches o que le ayudes a pensar en una solución. 😊"
+        },
+        "text_2": {
+          "eng": "Recuerda reconocer lo que siente y hacerle saber que puede contar contigo, aunque no tenga ganas de hablar en ese momento."
+        },
+        "quiz_1_question": {
+          "eng": "¿Puedes intentarlo esta semana?"
+        },
+        "quiz_1_option_1_text": {
+          "eng": "Sí"
+        },
+        "quiz_1_feedback_1": {
+          "eng": "¡Excelente! 🎉\n\nPresta atención a cómo se siente @fields.child_name, escucha con atención y ayúdale de la forma que necesite."
+        },
+        "quiz_1_option_2_text": {
+          "eng": "Lo intentaré"
+        },
+        "quiz_1_feedback_2": {
+          "eng": "¡Qué bueno! 💙\n\nAprovecha algún momento que ya estén pasando juntos. Incluso una conversación corta puede ayudar a @fields.child_name a sentir que cuenta contigo."
+        },
+        "quiz_1_option_3_text": {
+          "eng": "No"
+        },
+        "quiz_1_feedback_3": {
+          "eng": "¡Lo entiendo! 😊\n\nEmpieza por fijarte cómo se ha sentido @fields.child_name últimamente. Cuando se presente la ocasión, hazle saber que estás disponible si quiere hablar."
+        }
+      },
+      "text_2": "Recuerda reconocer lo que siente y hacerle saber que puede contar contigo, aunque no tenga ganas de hablar en ese momento.",
+      "quiz_1_question": "¿Puedes intentarlo esta semana?",
+      "quiz_1_option_1_text": "Sí",
+      "quiz_1_feedback_1": "¡Excelente! 🎉\n\nPresta atención a cómo se siente @fields.child_name, escucha con atención y ayúdale de la forma que necesite.",
+      "quiz_1_option_2_text": "Lo intentaré",
+      "quiz_1_feedback_2": "¡Qué bueno! 💙\n\nAprovecha algún momento que ya estén pasando juntos. Incluso una conversación corta puede ayudar a @fields.child_name a sentir que cuenta contigo.",
+      "quiz_1_option_3_text": "No",
+      "quiz_1_feedback_3": "¡Lo entiendo! 😊\n\nEmpieza por fijarte cómo se ha sentido @fields.child_name últimamente. Cuando se presente la ocasión, hazle saber que estás disponible si quiere hablar."
+    }
+  ],
+  "_source": {
+    "name": "modules_mx",
+    "path": "MX modules - understand (65 - 75).xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/1H1ZvymOlbQhNushjqQZwk1WiPb9sHuUQ2Ql1Gja34U4"
+  },
+  "_metadata": {
+    "nested": {
+      "type": "boolean"
+    }
+  }
+}

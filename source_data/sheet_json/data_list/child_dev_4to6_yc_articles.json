@@ -1,0 +1,136 @@
+{
+  "flow_type": "data_list",
+  "flow_name": "child_dev_4to6_yc_articles",
+  "data_list_name": "child_dev_4to6_yc_articles",
+  "status": "released",
+  "flow_subtype": "modules_child_dev_4to6_yc",
+  "module": "child_dev_4to6_yc",
+  "rows": [
+    {
+      "id": "@default",
+      "nested": false
+    },
+    {
+      "id": "intro_1",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Este módulo trata sobre cómo favorecer **el desarrollo saludable** de @fields.child_name a medida que crece y va cambiando.\n\n\nA medida que crece, cada niña o niño desarrolla nuevas habilidades a su propio ritmo.\n\n\nEntender lo que @fields.child_name puede hacer en cada etapa te ayudará a tener expectativas realistas, darle el apoyo que necesita y animarle a probar cosas nuevas con confianza. 🌱"
+    },
+    {
+      "id": "intro_2",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Aquí exploraremos cómo puedes planear actividades que se ajusten a las habilidades de @fields.child_name y partan de metas realistas. 🧩"
+    },
+    {
+      "id": "intro_3",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Antes de empezar, reflexionemos un momento📝",
+      "quiz_1_question::eng": "Verdadero o falso: Todas las niñas y los niños se desarrollan a la misma velocidad.",
+      "quiz_1_option_1_text::eng": "Verdadero",
+      "quiz_1_feedback_1::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nCada persona es única y se desarrolla a su propio ritmo. Algunas niñas y niños se desarrollan más rápido en ciertas áreas, mientras que a otros les puede tomar más tiempo.\n\n\nSi tienes alguna preocupación sobre el desarrollo de @fields.child_name, te recomendamos consultar a una persona profesional para obtener apoyo y asesoramiento.",
+      "quiz_1_option_2_text::eng": "Falso",
+      "quiz_1_feedback_2::eng": "🎉 ¡Tienes razón!\n\nCada persona es única y se desarrolla a su propio ritmo. Algunas niñas y niños se desarrollan más rápido en ciertas áreas, mientras que a otros les puede tomar más tiempo.\n\n\nSi tienes alguna preocupación sobre el desarrollo de @fields.child_name, te recomendamos consultar a una persona profesional para obtener apoyo y asesoramiento."
+    },
+    {
+      "id": "intro_4",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "¡Una pregunta más!",
+      "quiz_1_question::eng": "Verdadero o falso: Es recomendable dejar que @fields.child_name intente hacer algo varias veces, aunque no le salga bien.",
+      "quiz_1_option_1_text::eng": "Verdadero",
+      "quiz_1_feedback_1::eng": "🎉 ¡Tienes razón!\n\nCuando @fields.child_name está aprendiendo cosas nuevas, puedes animarle a seguir intentando, aunque se equivoque. Esto le enseña que aprender es un proceso.\n\n\n¡Felicítale por esforzarse y no rendirse! Y recuerda: intentarlo es más importante que hacerlo perfecto.",
+      "quiz_1_option_2_text::eng": "Falso",
+      "quiz_1_feedback_2::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nCuando @fields.child_name está aprendiendo cosas nuevas, puedes animarle a seguir intentando, aunque se equivoque. Esto le enseña que aprender es un proceso.\n\n\n¡Felicítale por esforzarse y no rendirse! Y recuerda: intentarlo es más importante que hacerlo perfecto."
+    },
+    {
+      "id": "explore_1",
+      "category_id": "explore",
+      "text_1_facilitator::eng": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes apoyar el desarrollo sano de @fields.child_name.\n\nEn este video te compartimos tres estrategias recomendadas por especialistas:\n\n1️⃣ NOTA SU DESARROLLO\n2️⃣ APRENDE JUGANDO\n3️⃣ ANIMA SU CURIOSIDAD",
+      "media_type": "youtube"
+    },
+    {
+      "id": "explore_2",
+      "category_id": "explore",
+      "text_1_facilitator::eng": "Veamos cómo @data.characters.f1_padre.name usa estas estrategias en la práctica:",
+      "image_asset": "images/comic/develop/child_dev/child_dev_4to6_yc_1.svg",
+      "text_2::eng": "@data.characters.f1_padre.name nota que @data.characters.f1_hija_6.name ya puede jugar un juego de mesa, aunque todavía está aprendiendo a esperar su turno.",
+      "character_1_id": "f1_padre",
+      "character_1_text::eng": "¡Me da gusto que ya puedas jugar este juego conmigo, @data.characters.f1_hija_6.name!",
+      "character_2_id": "f1_hija_6",
+      "character_2_text::eng": "¡Me toca tirar el dado otra vez!",
+      "character_3_id": "f1_padre",
+      "character_3_text::eng": "Acuérdate de que la regla es que tiramos por turnos. Tú acabas de tirar, así que ahorita me toca a mí y luego otra vez a ti."
+    },
+    {
+      "id": "explore_3",
+      "category_id": "explore",
+      "image_asset": "images/comic/develop/child_dev/child_dev_4to6_yc_2.svg",
+      "text_2::eng": "Fíjate cómo @data.characters.f1_padre.name entiende la frustración de @data.characters.f1_hija_6.name y la ayuda a seguir jugando.",
+      "character_1_id": "f1_hija_6",
+      "character_1_text::eng": "¡No es justo! ¡Ya no quiero jugar!",
+      "character_2_id": "f1_padre",
+      "character_2_text::eng": "Veo que te enojaste porque me tocó avanzar más. Puede ser frustrante, pero así son estos juegos: a veces avanzas tú y a veces yo."
+    },
+    {
+      "id": "explore_4",
+      "category_id": "explore",
+      "image_asset": "images/comic/develop/child_dev/child_dev_4to6_yc_3.svg",
+      "text_2::eng": "Jugar juntos ayuda a @data.characters.f1_hija_6.name a practicar cómo esperar su turno y seguir intentando, aunque no siempre gane.",
+      "character_1_id": "f1_padre",
+      "character_1_text::eng": "¡Mira, ya es tu turno! ¿Seguimos jugando? Vamos a ver cuántas casillas avanzas ahora.",
+      "character_2_id": "f1_hija_6",
+      "character_2_text::eng": "¡Cinco! ¡Ya casi te alcanzo!",
+      "character_3_id": "f1_padre",
+      "character_3_text::eng": "¡Qué bien que decidiste seguir jugando!"
+    },
+    {
+      "id": "explore_5",
+      "category_id": "explore",
+      "image_asset": "images/comic/develop/child_dev/child_dev_4to6_yc_4.svg",
+      "text_2::eng": "Observa cómo @data.characters.f1_padre.name anima la curiosidad de @data.characters.f1_hija_6.name: la invita a pensar y le propone descubrir la respuesta juntos.",
+      "character_1_id": "f1_hija_6",
+      "character_1_text::eng": "Papá, ¿por qué no siempre sale el número que quiero?",
+      "character_2_id": "f1_padre",
+      "character_2_text::eng": "¡Buena pregunta! ¿Tú qué piensas?"
+    },
+    {
+      "id": "explore_6",
+      "category_id": "explore",
+      "image_asset": "images/comic/develop/child_dev/child_dev_4to6_yc_4.svg",
+      "character_1_id": "f1_hija_6",
+      "character_1_text::eng": "Mmm… Tal vez porque tiene muchos lados. ¿Y por qué tiene seis?",
+      "character_2_id": "f1_padre",
+      "character_2_text::eng": "La verdad no lo sé. ¡Vamos a investigarlo cuando terminemos el juego! Me encanta aprender cosas nuevas contigo."
+    },
+    {
+      "id": "practise_1",
+      "category_id": "practise",
+      "text_1_facilitator::eng": "💡 Importante:\n\nCada niña y niño se desarrolla a su propio ritmo.\n\n\nPero si te preocupa el desarrollo de @fields.child_name o notas que ya no puede hacer cosas que antes sí hacía, habla con una persona profesional de la salud. No necesitas esperar para pedir orientación."
+    },
+    {
+      "id": "practical_tips_1",
+      "category_id": "practical_tips",
+      "text_1_facilitator::eng": "Recordemos las estrategias para apoyar el desarrollo saludable de @fields.child_name.⭐",
+      "section_1_title::eng": "NOTA SU DESARROLLO",
+      "section_1_icon_asset": "images/icons/OBSERVA.png",
+      "section_1_text::eng": "Pon atención a lo que @fields.child_name ya puede hacer, a lo que todavía está aprendiendo y a cómo cambian sus habilidades con el tiempo.\n\n\nFíjate cuando empiece a contar historias más largas, hacer amistades, seguir indicaciones o hacer más cosas por su cuenta. Enfócate en su progreso en lugar de compararle con otras niñas y niños.",
+      "section_2_title::eng": "APRENDE JUGANDO",
+      "section_2_icon_asset": "images/icons/JUEGA.png",
+      "section_2_text::eng": "Dale a @fields.child_name oportunidades para jugar, explorar y aprender nuevas habilidades. Los juegos pueden ayudarle a practicar cómo compartir, esperar su turno, seguir reglas y manejar la frustración cuando pierde.\n\n\nÚnete al juego, deja que te guíe y reconoce su esfuerzo, aunque algo le cueste trabajo.",
+      "section_3_title::eng": "ANIMA SU CURIOSIDAD",
+      "section_3_icon_asset": "images/icons/DESCUBRE.png",
+      "section_3_text::eng": "Anima a @fields.child_name a hacer preguntas, explorar nuevas ideas y descubrir cómo funcionan las cosas. Escúchale con paciencia y responde sus preguntas de forma sencilla y honesta.\n\n\n¡No necesitas saber todas las respuestas! Pregúntale qué piensa y diviértanse descubriéndolo juntos."
+    },
+    {
+      "id": "home_activity_1",
+      "category_id": "home_activity",
+      "text_1_facilitator::eng": "¡Ahora es tu turno!\n\nEsta semana, tómate un momento para observar a @fields.child_name mientras juega o hace alguna actividad cotidiana. Fíjate en lo que ya puede hacer por su cuenta y en lo que todavía está aprendiendo.\n\n\nDespués, durante su tiempo para conectar, deja que elija una actividad divertida para practicar una nueva habilidad. 😊",
+      "text_2::eng": "Por ejemplo:\n\n- Vestirse por su cuenta\n- Construir algo\n- Tomar turnos durante el juego\n- Explorar un tema que le dé curiosidad\n\n\nRecuerda seguir sus intereses, tener paciencia y reconocer su esfuerzo.",
+      "quiz_1_question::eng": "¿Puedes intentarlo esta semana?",
+      "quiz_1_option_1_text::eng": "Sí",
+      "quiz_1_feedback_1::eng": "¡Excelente! 🎉\n\nPon atención a lo que @fields.child_name puede hacer y dale oportunidades para probar cosas nuevas. ¡Recuerda celebrar sus avances, aunque todavía necesite ayuda!",
+      "quiz_1_option_2_text::eng": "Lo intentaré",
+      "quiz_1_feedback_2::eng": "¡Muy bien! 💙\n\nEmpieza por fijarte en lo que @fields.child_name disfruta hacer y elijan juntos una habilidad pequeña para practicar.",
+      "quiz_1_option_3_text::eng": "No",
+      "quiz_1_feedback_3::eng": "¡Lo entiendo! 😊\n\nPuedes empezar simplemente observando a @fields.child_name mientras juega y fijándote en algo nuevo que ya puede hacer o que está intentando aprender."
+    }
+  ]
+}

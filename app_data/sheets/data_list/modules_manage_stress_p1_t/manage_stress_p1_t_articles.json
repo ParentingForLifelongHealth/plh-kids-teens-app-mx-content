@@ -1,0 +1,432 @@
+{
+  "flow_type": "data_list",
+  "flow_name": "manage_stress_p1_t_articles",
+  "data_list_name": "manage_stress_p1_t_articles",
+  "status": "released",
+  "flow_subtype": "modules_manage_stress_p1_t",
+  "module": "manage_stress_p1_t",
+  "rows": [
+    {
+      "id": "intro_1",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "Este módulo trata sobre cómo **manejar el estrés** en tu vida cotidiana.\n\n\nPuede ser que a veces sientas que tienes demasiado en tus manos, que tu mente está saturada o incluso que necesitas llorar o gritar.\n\n\nAunque sentirse así es natural, aprender a regular el estrés es una habilidad que te ayudará a enfrentar situaciones complicadas. 💛",
+      "_translations": {
+        "text_1_facilitator": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Este módulo trata sobre cómo **manejar el estrés** en tu vida cotidiana.\n\n\nPuede ser que a veces sientas que tienes demasiado en tus manos, que tu mente está saturada o incluso que necesitas llorar o gritar.\n\n\nAunque sentirse así es natural, aprender a regular el estrés es una habilidad que te ayudará a enfrentar situaciones complicadas. 💛"
+        }
+      }
+    },
+    {
+      "id": "intro_2",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "Aquí exploraremos cómo puedes prevenir y manejar tu estrés, recordando que cuidarte también es una forma de cuidar a @fields.child_name. 🌱",
+      "_translations": {
+        "text_1_facilitator": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Aquí exploraremos cómo puedes prevenir y manejar tu estrés, recordando que cuidarte también es una forma de cuidar a @fields.child_name. 🌱"
+        }
+      }
+    },
+    {
+      "id": "intro_3",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "Antes de empezar, reflexionemos un momento📝",
+      "_translations": {
+        "text_1_facilitator": {},
+        "quiz_1_question": {},
+        "quiz_1_option_1_text": {},
+        "quiz_1_feedback_1": {},
+        "quiz_1_option_2_text": {},
+        "quiz_1_feedback_2": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Antes de empezar, reflexionemos un momento📝"
+        },
+        "quiz_1_question": {
+          "eng": "Verdadero o falso: Tener mucho estrés en mi día a día solo me afecta a mí."
+        },
+        "quiz_1_option_1_text": {
+          "eng": "Verdadero"
+        },
+        "quiz_1_feedback_1": {
+          "eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nEl estrés también puede afectar a @fields.child_name y al resto de tu familia.\n\n\nCuando sientes demasiado estrés, las tareas del día pueden parecerte más difíciles y tal vez te cueste más mantener la calma. ¡Por eso es importante aprender a manejarlo!"
+        },
+        "quiz_1_option_2_text": {
+          "eng": "Falso"
+        },
+        "quiz_1_feedback_2": {
+          "eng": "🎉 ¡Tienes razón!\n\nEl estrés también puede afectar a @fields.child_name y al resto de tu familia.\n\n\nCuando sientes demasiado estrés, las tareas del día pueden parecerte más difíciles y tal vez te cueste más mantener la calma. ¡Por eso es importante aprender a manejarlo!"
+        }
+      },
+      "quiz_1_question": "Verdadero o falso: Tener mucho estrés en mi día a día solo me afecta a mí.",
+      "quiz_1_option_1_text": "Verdadero",
+      "quiz_1_feedback_1": "👀 ¡Ups! ¡Revisemos esta idea!\n\nEl estrés también puede afectar a @fields.child_name y al resto de tu familia.\n\n\nCuando sientes demasiado estrés, las tareas del día pueden parecerte más difíciles y tal vez te cueste más mantener la calma. ¡Por eso es importante aprender a manejarlo!",
+      "quiz_1_option_2_text": "Falso",
+      "quiz_1_feedback_2": "🎉 ¡Tienes razón!\n\nEl estrés también puede afectar a @fields.child_name y al resto de tu familia.\n\n\nCuando sientes demasiado estrés, las tareas del día pueden parecerte más difíciles y tal vez te cueste más mantener la calma. ¡Por eso es importante aprender a manejarlo!"
+    },
+    {
+      "id": "intro_4",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "¡Una pregunta más!",
+      "_translations": {
+        "text_1_facilitator": {},
+        "quiz_1_question": {},
+        "quiz_1_option_1_text": {},
+        "quiz_1_feedback_1": {},
+        "quiz_1_option_2_text": {},
+        "quiz_1_feedback_2": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "¡Una pregunta más!"
+        },
+        "quiz_1_question": {
+          "eng": "Verdadero o falso: Si siento estrés, solo tengo que esperar a que se me pase y ya me sentiré mejor."
+        },
+        "quiz_1_option_1_text": {
+          "eng": "Verdadero"
+        },
+        "quiz_1_feedback_1": {
+          "eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nEl estrés es una señal de que necesitas cuidarte o de que tal vez necesitas más apoyo. ¡Hazle caso! Ser consciente de tus pensamientos y tu cuerpo es un primer paso para afrontarlo."
+        },
+        "quiz_1_option_2_text": {
+          "eng": "Falso"
+        },
+        "quiz_1_feedback_2": {
+          "eng": "🎉 ¡Tienes razón!\n\nEl estrés es una señal de que necesitas cuidarte o de que tal vez necesitas más apoyo. ¡Hazle caso! Ser consciente de tus pensamientos y tu cuerpo es un primer paso para afrontarlo."
+        }
+      },
+      "quiz_1_question": "Verdadero o falso: Si siento estrés, solo tengo que esperar a que se me pase y ya me sentiré mejor.",
+      "quiz_1_option_1_text": "Verdadero",
+      "quiz_1_feedback_1": "👀 ¡Ups! ¡Revisemos esta idea!\n\nEl estrés es una señal de que necesitas cuidarte o de que tal vez necesitas más apoyo. ¡Hazle caso! Ser consciente de tus pensamientos y tu cuerpo es un primer paso para afrontarlo.",
+      "quiz_1_option_2_text": "Falso",
+      "quiz_1_feedback_2": "🎉 ¡Tienes razón!\n\nEl estrés es una señal de que necesitas cuidarte o de que tal vez necesitas más apoyo. ¡Hazle caso! Ser consciente de tus pensamientos y tu cuerpo es un primer paso para afrontarlo."
+    },
+    {
+      "id": "intro_5",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "¡Última pregunta!",
+      "_translations": {
+        "text_1_facilitator": {},
+        "quiz_1_question": {},
+        "quiz_1_option_1_text": {},
+        "quiz_1_feedback_1": {},
+        "quiz_1_option_2_text": {},
+        "quiz_1_feedback_2": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "¡Última pregunta!"
+        },
+        "quiz_1_question": {
+          "eng": "Verdadero o falso: Si tengo mucho que hacer y siento estrés, tomar descansos puede ayudar."
+        },
+        "quiz_1_option_1_text": {
+          "eng": "Verdadero"
+        },
+        "quiz_1_feedback_1": {
+          "eng": "🎉 ¡Tienes razón!\n\nTal vez sientas que descansar es perder el tiempo cuando tienes tanto por hacer: pendientes de la casa, cumplir en el trabajo, cuidar a @fields.child_name.\n\n\nEn realidad, hacer pausas te ayuda a manejar el estrés en el momento y a recargar energía para seguir adelante."
+        },
+        "quiz_1_option_2_text": {
+          "eng": "Falso"
+        },
+        "quiz_1_feedback_2": {
+          "eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nTal vez sientas que descansar es perder el tiempo cuando tienes tanto por hacer: pendientes de la casa, cumplir en el trabajo, cuidar a @fields.child_name.\n\n\nEn realidad, hacer pausas te ayuda a manejar el estrés en el momento y a recargar energía para seguir adelante."
+        }
+      },
+      "quiz_1_question": "Verdadero o falso: Si tengo mucho que hacer y siento estrés, tomar descansos puede ayudar.",
+      "quiz_1_option_1_text": "Verdadero",
+      "quiz_1_feedback_1": "🎉 ¡Tienes razón!\n\nTal vez sientas que descansar es perder el tiempo cuando tienes tanto por hacer: pendientes de la casa, cumplir en el trabajo, cuidar a @fields.child_name.\n\n\nEn realidad, hacer pausas te ayuda a manejar el estrés en el momento y a recargar energía para seguir adelante.",
+      "quiz_1_option_2_text": "Falso",
+      "quiz_1_feedback_2": "👀 ¡Ups! ¡Revisemos esta idea!\n\nTal vez sientas que descansar es perder el tiempo cuando tienes tanto por hacer: pendientes de la casa, cumplir en el trabajo, cuidar a @fields.child_name.\n\n\nEn realidad, hacer pausas te ayuda a manejar el estrés en el momento y a recargar energía para seguir adelante."
+    },
+    {
+      "id": "explore_1",
+      "category_id": "explore",
+      "media_type": "youtube",
+      "nested": false,
+      "text_1_facilitator": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes regular el estrés.\n\nEn este video te compartimos cuatro estrategias recomendadas por especialistas:\n\n1️⃣ IDENTIFICA\n2️⃣ SÉ AMABLE CONTIGO\n3️⃣ RECARGA PILAS\n4️⃣ TEN HÁBITOS SALUDABLES",
+      "_translations": {
+        "text_1_facilitator": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes regular el estrés.\n\nEn este video te compartimos cuatro estrategias recomendadas por especialistas:\n\n1️⃣ IDENTIFICA\n2️⃣ SÉ AMABLE CONTIGO\n3️⃣ RECARGA PILAS\n4️⃣ TEN HÁBITOS SALUDABLES"
+        }
+      }
+    },
+    {
+      "id": "explore_2",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/manage_stress/manage_stress_p1_t_1.svg",
+      "character_1_id": "f3_padre",
+      "character_2_id": "f3_hija_12",
+      "character_3_id": "f3_padre",
+      "nested": false,
+      "text_1_facilitator": "Veamos cómo @data.characters.f3_padre.name usa estas estrategias en la práctica:",
+      "_translations": {
+        "text_1_facilitator": {},
+        "text_2": {},
+        "character_1_text": {},
+        "character_2_text": {},
+        "character_3_text": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Veamos cómo @data.characters.f3_padre.name usa estas estrategias en la práctica:"
+        },
+        "text_2": {
+          "eng": "@data.characters.f3_padre.name va llegando a casa después de un día difícil. Fíjate cómo nota las primeras señales de estrés."
+        },
+        "character_1_text": {
+          "eng": "Hola, @data.characters.f3_hija_12.name. ¿Qué pasó? ¿Cómo estás?"
+        },
+        "character_2_text": {
+          "eng": "Me peleé con @data.characters.amiga_mujer_2.name en la escuela. Le dije cosas muy feas y ahora no me habla."
+        },
+        "character_3_text": {
+          "eng": "(Pensando) Ay, no. Me duele la cabeza, tuve un día muy largo y todavía tengo varios pendientes. No sé si pueda con otro problema ahorita."
+        }
+      },
+      "text_2": "@data.characters.f3_padre.name va llegando a casa después de un día difícil. Fíjate cómo nota las primeras señales de estrés.",
+      "character_1_text": "Hola, @data.characters.f3_hija_12.name. ¿Qué pasó? ¿Cómo estás?",
+      "character_2_text": "Me peleé con @data.characters.amiga_mujer_2.name en la escuela. Le dije cosas muy feas y ahora no me habla.",
+      "character_3_text": "(Pensando) Ay, no. Me duele la cabeza, tuve un día muy largo y todavía tengo varios pendientes. No sé si pueda con otro problema ahorita."
+    },
+    {
+      "id": "explore_3",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/manage_stress/manage_stress_p1_t_2.svg",
+      "character_1_id": "f3_padre",
+      "nested": false,
+      "text_2": "Después de darse cuenta de su estrés, @data.characters.f3_padre.name encuentra pequeñas formas de cuidarse, empezando por hacer una pausa.",
+      "_translations": {
+        "text_2": {},
+        "character_1_text": {}
+      },
+      "_translatedFields": {
+        "text_2": {
+          "eng": "Después de darse cuenta de su estrés, @data.characters.f3_padre.name encuentra pequeñas formas de cuidarse, empezando por hacer una pausa."
+        },
+        "character_1_text": {
+          "eng": "(Pensando) Bueno, estoy estresado. Necesito hacer una pausa. Respira… Ha sido un día difícil. Estoy haciendo lo que puedo. No tengo que resolver todo ahora."
+        }
+      },
+      "character_1_text": "(Pensando) Bueno, estoy estresado. Necesito hacer una pausa. Respira… Ha sido un día difícil. Estoy haciendo lo que puedo. No tengo que resolver todo ahora."
+    },
+    {
+      "id": "explore_4",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/manage_stress/manage_stress_p1_t_3.svg",
+      "character_1_id": "f3_padre",
+      "character_2_id": "f3_hija_12",
+      "character_3_id": "f3_padre",
+      "nested": false,
+      "text_2": "Observa cómo @data.characters.f3_padre.name reconoce cómo se siente y le propone a @data.characters.f3_hija_12.name tomarse un momento de descanso también.",
+      "_translations": {
+        "text_2": {},
+        "character_1_text": {},
+        "character_2_text": {},
+        "character_3_text": {}
+      },
+      "_translatedFields": {
+        "text_2": {
+          "eng": "Observa cómo @data.characters.f3_padre.name reconoce cómo se siente y le propone a @data.characters.f3_hija_12.name tomarse un momento de descanso también."
+        },
+        "character_1_text": {
+          "eng": "Siento que haya pasado eso, @data.characters.f3_hija_12.name. Veo que te está afectando mucho. Yo también tuve un día difícil. ¿Qué tal si nos tomamos un descanso y luego platicamos más?"
+        },
+        "character_2_text": {
+          "eng": "Sí, creo que me vendría bien."
+        },
+        "character_3_text": {
+          "eng": "¿Vamos a caminar un ratito? Eso siempre me ayuda a sentirme mejor."
+        }
+      },
+      "character_1_text": "Siento que haya pasado eso, @data.characters.f3_hija_12.name. Veo que te está afectando mucho. Yo también tuve un día difícil. ¿Qué tal si nos tomamos un descanso y luego platicamos más?",
+      "character_2_text": "Sí, creo que me vendría bien.",
+      "character_3_text": "¿Vamos a caminar un ratito? Eso siempre me ayuda a sentirme mejor."
+    },
+    {
+      "id": "explore_5",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/manage_stress/manage_stress_p1_t_4.svg",
+      "character_1_id": "f3_padre",
+      "nested": false,
+      "text_2": "De vuelta en casa, @data.characters.f3_padre.name piensa en su día. Se trata a sí mismo con amabilidad y reconoce sus pequeños logros.",
+      "_translations": {
+        "text_2": {},
+        "character_1_text": {}
+      },
+      "_translatedFields": {
+        "text_2": {
+          "eng": "De vuelta en casa, @data.characters.f3_padre.name piensa en su día. Se trata a sí mismo con amabilidad y reconoce sus pequeños logros."
+        },
+        "character_1_text": {
+          "eng": "(Pensando) Uf, estaba sintiendo demasiado estrés. Hice bien en darme un tiempo para calmarme y así poder platicar con @data.characters.f3_hija_12.name. Hoy ni siquiera me había dado un momentito para estirar las piernas."
+        }
+      },
+      "character_1_text": "(Pensando) Uf, estaba sintiendo demasiado estrés. Hice bien en darme un tiempo para calmarme y así poder platicar con @data.characters.f3_hija_12.name. Hoy ni siquiera me había dado un momentito para estirar las piernas."
+    },
+    {
+      "id": "explore_6",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/manage_stress/manage_stress_p1_t_5.svg",
+      "character_1_id": "f3_hija_12",
+      "character_2_id": "f3_padre",
+      "nested": false,
+      "text_2": "@data.characters.f3_padre.name se da cuenta de lo mucho que le ayudó darse un tiempo para cuidarse y recuperar su energía.",
+      "_translations": {
+        "text_2": {},
+        "character_1_text": {},
+        "character_2_text": {}
+      },
+      "_translatedFields": {
+        "text_2": {
+          "eng": "@data.characters.f3_padre.name se da cuenta de lo mucho que le ayudó darse un tiempo para cuidarse y recuperar su energía."
+        },
+        "character_1_text": {
+          "eng": "¡Gracias por escucharme, papá! Creo que mañana voy a hablar con @data.characters.amiga_mujer_2.name para arreglar las cosas."
+        },
+        "character_2_text": {
+          "eng": "¡Me parece buena idea! Me dio gusto que pudiéramos platicar, @data.characters.f3_hija_12.name. Y qué bueno que salimos a movernos un rato, yo también me siento mucho mejor."
+        }
+      },
+      "character_1_text": "¡Gracias por escucharme, papá! Creo que mañana voy a hablar con @data.characters.amiga_mujer_2.name para arreglar las cosas.",
+      "character_2_text": "¡Me parece buena idea! Me dio gusto que pudiéramos platicar, @data.characters.f3_hija_12.name. Y qué bueno que salimos a movernos un rato, yo también me siento mucho mejor."
+    },
+    {
+      "id": "practical_tips_1",
+      "category_id": "practical_tips",
+      "section_1_icon_asset": "images/icons/IDENTIFICA.png",
+      "section_2_icon_asset": "images/icons/AFECTO.png",
+      "section_3_icon_asset": "images/icons/DESCANSA.png",
+      "section_4_icon_asset": "images/icons/CUIDADO.png",
+      "nested": false,
+      "text_1_facilitator": "Recordemos las estrategias para regular el estrés.⭐",
+      "_translations": {
+        "text_1_facilitator": {},
+        "section_1_title": {},
+        "section_1_text": {},
+        "section_2_title": {},
+        "section_2_text": {},
+        "section_3_title": {},
+        "section_3_text": {},
+        "section_4_title": {},
+        "section_4_text": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Recordemos las estrategias para regular el estrés.⭐"
+        },
+        "section_1_title": {
+          "eng": "IDENTIFICA"
+        },
+        "section_1_text": {
+          "eng": "Empieza por notar cómo te afecta el estrés. Pregúntate: “¿Qué estoy sintiendo en mi cuerpo?”.\n\n\nQuizás tengas dolor de cabeza, sientas cansancio, tengas problemas para dormir o notes tensión en los hombros. Pon atención también a tus emociones y pensamientos."
+        },
+        "section_2_title": {
+          "eng": "SÉ AMABLE CONTIGO"
+        },
+        "section_2_text": {
+          "eng": "Cuando sientas estrés, haz una pausa, respira profundo y trata de tenerte paciencia.\n\n\nEn lugar de culparte por todo lo que no está saliendo bien, trata de hablarte con amabilidad, como si se lo dijeras a una amiga, amigo o familiar."
+        },
+        "section_3_title": {
+          "eng": "RECARGA PILAS"
+        },
+        "section_3_text": {
+          "eng": "Trata de tomar pausas cortas durante el día para que el estrés no se acumule.\n\n\nPuedes escuchar una canción que te guste, salir un rato al aire libre o platicar con alguien de tu confianza. Basta con pequeños momentos."
+        },
+        "section_4_title": {
+          "eng": "TEN HÁBITOS SALUDABLES"
+        },
+        "section_4_text": {
+          "eng": "Cuando puedas, trata de dormir lo suficiente, comer a tus horas y de forma balanceada, y encontrar formas de mover tu cuerpo. Empieza con un hábito sencillo que puedas mantener."
+        }
+      },
+      "section_1_title": "IDENTIFICA",
+      "section_1_text": "Empieza por notar cómo te afecta el estrés. Pregúntate: “¿Qué estoy sintiendo en mi cuerpo?”.\n\n\nQuizás tengas dolor de cabeza, sientas cansancio, tengas problemas para dormir o notes tensión en los hombros. Pon atención también a tus emociones y pensamientos.",
+      "section_2_title": "SÉ AMABLE CONTIGO",
+      "section_2_text": "Cuando sientas estrés, haz una pausa, respira profundo y trata de tenerte paciencia.\n\n\nEn lugar de culparte por todo lo que no está saliendo bien, trata de hablarte con amabilidad, como si se lo dijeras a una amiga, amigo o familiar.",
+      "section_3_title": "RECARGA PILAS",
+      "section_3_text": "Trata de tomar pausas cortas durante el día para que el estrés no se acumule.\n\n\nPuedes escuchar una canción que te guste, salir un rato al aire libre o platicar con alguien de tu confianza. Basta con pequeños momentos.",
+      "section_4_title": "TEN HÁBITOS SALUDABLES",
+      "section_4_text": "Cuando puedas, trata de dormir lo suficiente, comer a tus horas y de forma balanceada, y encontrar formas de mover tu cuerpo. Empieza con un hábito sencillo que puedas mantener."
+    },
+    {
+      "id": "home_activity_1",
+      "category_id": "home_activity",
+      "nested": false,
+      "text_1_facilitator": "¡Ahora es tu turno!\n\nEsta semana, nota cuando sientas estrés y prueba una de las estrategias que aprendiste: IDENTIFICA, SÉ AMABLE CONTIGO, RECARGA PILAS o TEN HÁBITOS SALUDABLES. 😊",
+      "_translations": {
+        "text_1_facilitator": {},
+        "text_2": {},
+        "quiz_1_question": {},
+        "quiz_1_option_1_text": {},
+        "quiz_1_feedback_1": {},
+        "quiz_1_option_2_text": {},
+        "quiz_1_feedback_2": {},
+        "quiz_1_option_3_text": {},
+        "quiz_1_feedback_3": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "¡Ahora es tu turno!\n\nEsta semana, nota cuando sientas estrés y prueba una de las estrategias que aprendiste: IDENTIFICA, SÉ AMABLE CONTIGO, RECARGA PILAS o TEN HÁBITOS SALUDABLES. 😊"
+        },
+        "text_2": {
+          "eng": "Empieza con algo pequeño, como respirar profundo, hablarte con amabilidad o tomarte unos minutos para relajarte. También puedes contarle a @fields.child_name sobre esto, para que aprenda formas de manejar su propio estrés."
+        },
+        "quiz_1_question": {
+          "eng": "¿Puedes intentarlo esta semana?"
+        },
+        "quiz_1_option_1_text": {
+          "eng": "Sí"
+        },
+        "quiz_1_feedback_1": {
+          "eng": "¡Excelente! 🎉\n\nRecuerda tratarte con paciencia y amabilidad. Hasta los pasos más pequeños pueden ayudarte a manejar el estrés y sentirte mejor."
+        },
+        "quiz_1_option_2_text": {
+          "eng": "Lo intentaré"
+        },
+        "quiz_1_feedback_2": {
+          "eng": "¡Muy bien! 💡\n\nEscoge una estrategia que te parezca manejable. No necesitas intentar todas a la vez.\n\n\nHasta los pasos más pequeños pueden ayudarte a manejar el estrés y sentirte mejor."
+        },
+        "quiz_1_option_3_text": {
+          "eng": "No"
+        },
+        "quiz_1_feedback_3": {
+          "eng": "¡Lo entiendo! 😊\n\nPuedes empezar simplemente por notar cuando sientas estrés. Reconocerlo ya es un primer paso muy importante."
+        }
+      },
+      "text_2": "Empieza con algo pequeño, como respirar profundo, hablarte con amabilidad o tomarte unos minutos para relajarte. También puedes contarle a @fields.child_name sobre esto, para que aprenda formas de manejar su propio estrés.",
+      "quiz_1_question": "¿Puedes intentarlo esta semana?",
+      "quiz_1_option_1_text": "Sí",
+      "quiz_1_feedback_1": "¡Excelente! 🎉\n\nRecuerda tratarte con paciencia y amabilidad. Hasta los pasos más pequeños pueden ayudarte a manejar el estrés y sentirte mejor.",
+      "quiz_1_option_2_text": "Lo intentaré",
+      "quiz_1_feedback_2": "¡Muy bien! 💡\n\nEscoge una estrategia que te parezca manejable. No necesitas intentar todas a la vez.\n\n\nHasta los pasos más pequeños pueden ayudarte a manejar el estrés y sentirte mejor.",
+      "quiz_1_option_3_text": "No",
+      "quiz_1_feedback_3": "¡Lo entiendo! 😊\n\nPuedes empezar simplemente por notar cuando sientas estrés. Reconocerlo ya es un primer paso muy importante."
+    }
+  ],
+  "_source": {
+    "name": "modules_mx",
+    "path": "MX modules - understand (65 - 75).xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/1H1ZvymOlbQhNushjqQZwk1WiPb9sHuUQ2Ql1Gja34U4"
+  },
+  "_metadata": {
+    "nested": {
+      "type": "boolean"
+    }
+  }
+}

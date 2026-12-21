@@ -1,0 +1,171 @@
+{
+  "flow_type": "data_list",
+  "flow_name": "self_esteem_t_articles",
+  "data_list_name": "self_esteem_t_articles",
+  "status": "released",
+  "flow_subtype": "modules_self_esteem_t",
+  "module": "self_esteem_t",
+  "rows": [
+    {
+      "id": "@default",
+      "nested": false
+    },
+    {
+      "id": "intro_1",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Este módulo trata sobre cómo ayudar a @fields.child_name a **fortalecer su confianza**.\n\n\nDurante la adolescencia, quizá tenga dudas sobre cómo se ve, su forma de ser o lo que puede hacer.\n\n\nCompararse con otras personas o escuchar ciertos comentarios también puede influir en lo que piensa y siente. 💛"
+    },
+    {
+      "id": "intro_2",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Aquí exploraremos maneras de escuchar y acompañar a @fields.child_name para que se conozca mejor, valore quién es y se sienta con más confianza. 🌟"
+    },
+    {
+      "id": "intro_3",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Antes de empezar, reflexionemos un momento📝",
+      "quiz_1_question::eng": "Si @fields.child_name te dice que no le gusta algo de su persona, ¿qué podrías responder?",
+      "quiz_1_option_1_text::eng": "“¡Eres excelente tal y como eres!”",
+      "quiz_1_feedback_1::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nCuando @fields.child_name expresa una inseguridad, es normal querer hacerle sentir mejor diciendo que todo está bien o que no se preocupe. Sin embargo, esto puede dejar poco espacio para hablar de lo que está sintiendo.\n\n\nEscuchar con atención te ayudará a comprender lo que está viviendo y saber cómo acompañarle.",
+      "quiz_1_option_2_text::eng": "“¿Qué te hace sentir así?”",
+      "quiz_1_feedback_2::eng": "🎉 ¡Tienes razón!\n\nPreguntarle por qué se siente así abre la conversación y te ayuda a entender qué hay detrás de lo que dice. Tal vez recibió un comentario, se está comparando con alguien o hay algo que le preocupa.\n\n\nEscuchar con atención te ayudará a comprender lo que está viviendo y saber cómo acompañarle.",
+      "quiz_1_option_3_text::eng": "“¡No te preocupes tanto!”",
+      "quiz_1_feedback_3::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nCuando @fields.child_name expresa una inseguridad, es normal querer hacerle sentir mejor diciendo que todo está bien o que no se preocupe. Sin embargo, esto puede dejar poco espacio para hablar de lo que está sintiendo.\n\n\nEscuchar con atención te ayudará a comprender lo que está viviendo y saber cómo acompañarle."
+    },
+    {
+      "id": "intro_4",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "¡Una pregunta más!",
+      "quiz_1_question::eng": "@fields.child_name se esforzó mucho en algo, pero no le salió como esperaba. ¿Qué puedes decirle para fortalecer su confianza?",
+      "quiz_1_option_1_text::eng": "“No importa, hay otras cosas que se te dan mejor”",
+      "quiz_1_feedback_1::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nSi algo no le salió como esperaba, decirle que eso no es lo suyo o que pudo hacerlo mejor puede aumentar sus dudas.\n\n\nEn vez de eso, puedes reconocer su esfuerzo y compartirle algo que te pasó, para que vea que también podemos aprender de los errores o dificultades.",
+      "quiz_1_option_2_text::eng": "“Casi lo logras, pero puedes esforzarte más”",
+      "quiz_1_feedback_2::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nSi algo no le salió como esperaba, decirle que eso no es lo suyo o que pudo hacerlo mejor puede aumentar sus dudas.\n\n\nEn vez de eso, puedes reconocer su esfuerzo y compartirle algo que te pasó, para que vea que también podemos aprender de los errores o dificultades.",
+      "quiz_1_option_3_text::eng": "“Se nota que te esforzaste mucho”",
+      "quiz_1_feedback_3::eng": "🎉 ¡Tienes razón!\n\nReconocer su esfuerzo y lo que aprendió ayuda a @fields.child_name a ver que un resultado no define sus capacidades.\n\n\nTambién puedes compartirle algo que te pasó, para que vea que también podemos aprender de lo que no sale como esperamos."
+    },
+    {
+      "id": "intro_5",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "¡Última pregunta!",
+      "quiz_1_question::eng": "@fields.child_name quiere probar una actividad nueva y te dice: “No sé si hacerlo. Casi no hay personas como yo que lo hagan”. ¿Qué le podrías decir para aumentar su confianza?",
+      "quiz_1_option_1_text::eng": "“Si te interesa, puedes probar y ver cómo te sientes.”",
+      "quiz_1_feedback_1::eng": "🎉 ¡Tienes razón!\n\nA veces, las ideas sobre lo que las personas deben o no deben hacer pueden llevar a @fields.child_name a dudar de sus capacidades o dejar de intentar algo que le interesa.\n\n\nAnimarle a explorar sus intereses, sin ponerle límites por su género u otras razones, puede ayudar a fortalecer su confianza.",
+      "quiz_1_option_2_text::eng": "“Tal vez es mejor buscar otra actividad.”",
+      "quiz_1_feedback_2::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nA veces, las ideas sobre lo que las personas deben o no deben hacer pueden llevar a @fields.child_name a dudar de sus capacidades o dejar de intentar algo que le interesa.\n\n\nAnimarle a explorar sus intereses, sin ponerle límites por su género u otras razones, puede ayudar a fortalecer su confianza.",
+      "quiz_1_option_3_text::eng": "“Tienes razón, esa actividad no es para personas como tú.”",
+      "quiz_1_feedback_3::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nA veces, las ideas sobre lo que las personas deben o no deben hacer pueden llevar a @fields.child_name a dudar de sus capacidades o dejar de intentar algo que le interesa.\n\n\nAnimarle a explorar sus intereses, sin ponerle límites por su género u otras razones, puede ayudar a fortalecer su confianza."
+    },
+    {
+      "id": "explore_1",
+      "category_id": "explore",
+      "text_1_facilitator::eng": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes ayudar a @fields.child_name a fortalecer su confianza.\n\nEn este video te compartimos cuatro estrategias recomendadas por especialistas:\n\n1️⃣ ESCUCHA\n2️⃣ CUESTIONA\n3️⃣ RECONOCE\n4️⃣ SÉ UN EJEMPLO",
+      "media_type": "youtube"
+    },
+    {
+      "id": "explore_2",
+      "category_id": "explore",
+      "text_1_facilitator::eng": "Veamos cómo @data.characters.f2_madre.name usa estas estrategias en la práctica:",
+      "image_asset": "images/comic/wellbeing/self_esteem/self_esteem_t_1.svg",
+      "text_2::eng": "@data.characters.f2_hijo_15.name quiere inscribirse al grupo de baile de la escuela, pero algo lo frena.",
+      "character_1_id": "f2_madre",
+      "character_1_text::eng": "Te noto desanimado, @data.characters.f2_hijo_15.name. ¿Pasó algo?",
+      "character_2_id": "f2_hijo_15",
+      "character_2_text::eng": "Es que… Quería inscribirme al grupo de baile de la escuela, pero creo que no lo voy a hacer."
+    },
+    {
+      "id": "explore_3",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/self_esteem/self_esteem_t_1.svg",
+      "character_1_id": "f2_madre",
+      "character_1_text::eng": "¿Ah, sí? ¿Qué pasó?",
+      "character_2_id": "f2_hijo_15",
+      "character_2_text::eng": "No sé… Me gusta mucho bailar, pero creo que en realidad no es para los hombres."
+    },
+    {
+      "id": "explore_4",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/self_esteem/self_esteem_t_2.svg",
+      "text_2::eng": "Observa cómo @data.characters.f2_madre.name le ayuda a pensar de dónde viene esa idea.",
+      "character_1_id": "f2_madre",
+      "character_1_text::eng": "Mmm… ¿Qué te hace pensar que bailar no es para hombres?",
+      "character_2_id": "f2_hijo_15",
+      "character_2_text::eng": "No sé… Eso dicen algunas personas en la escuela. Y no quiero que se burlen de mí."
+    },
+    {
+      "id": "explore_5",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/self_esteem/self_esteem_t_2.svg",
+      "character_1_id": "f2_madre",
+      "character_1_text::eng": "Entiendo que eso te preocupe. ¿Qué le dirías a un amigo que quisiera bailar, pero le preocupara lo que otras personas digan?",
+      "character_2_id": "f2_hijo_15",
+      "character_2_text::eng": "Mmm, tal vez le diría que haga lo que le gusta. Sin pensarlo."
+    },
+    {
+      "id": "explore_6",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/self_esteem/self_esteem_t_3.svg",
+      "text_2::eng": "Fíjate cómo @data.characters.f2_madre.name reconoce lo que le gusta a @data.characters.f2_hijo_15.name y el esfuerzo que ya ha puesto.",
+      "character_1_id": "f2_madre",
+      "character_1_text::eng": "Siempre te ha gustado la música y he visto cuánto disfrutas bailar en las fiestas de la familia.",
+      "character_2_id": "f2_hijo_15",
+      "character_2_text::eng": "Sí, pero no bailo tan bien como la gente de los videos que veo…",
+      "character_3_id": "f2_madre",
+      "character_3_text::eng": "Hay que empezar por algún lado. ¿Te acuerdas cuando practicaste para la fiesta de quince años de tu prima? Te esforzaste un montón y fue muy divertido juntarse a ensayar."
+    },
+    {
+      "id": "explore_7",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/self_esteem/self_esteem_t_4.svg",
+      "text_2::eng": "@data.characters.f2_madre.name le comparte un momento en que ella venció sus propias inseguridades y le da espacio a @data.characters.f2_hijo_15.name para decidir lo que quiere hacer.",
+      "character_1_id": "f2_madre",
+      "character_1_text::eng": "Cuando era más joven, yo quería aprender a arreglar carros, pero me decían que eso no era para mujeres. Al principio les hice caso, pero luego le pedí a tu abuelo que me enseñara y me sentí muy orgullosa de haberlo intentado, aunque dijeran que no era para mí.",
+      "character_2_id": "f2_hijo_15",
+      "character_2_text::eng": "¿En serio? Pues tal vez yo podría probar una clase de baile y ver cómo me va.",
+      "character_3_id": "f2_madre",
+      "character_3_text::eng": "Me parece buena idea. Tú decides, y yo te voy a apoyar."
+    },
+    {
+      "id": "explore_8",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/self_esteem/self_esteem_t_5.svg",
+      "text_2::eng": "@data.characters.f2_madre.name reconoce que @data.characters.f2_hijo_15.name se animó a probar. Al haberlo escuchado y apoyado, le ayudó a sentirse más confiado con su decisión.",
+      "character_1_id": "f2_hijo_15",
+      "character_1_text::eng": "¡Mamá, hoy fui al grupo de baile! Estaba nervioso y me equivoqué en algunos pasos. ¡Pero la verdad es que fue divertido!",
+      "character_2_id": "f2_madre",
+      "character_2_text::eng": "Me da gusto que le hayas dado una oportunidad a algo que disfrutas, aunque estuvieras nervioso.",
+      "character_3_id": "f2_hijo_15",
+      "character_3_text::eng": "Creo que voy a ir otra vez la próxima semana."
+    },
+    {
+      "id": "practical_tips_1",
+      "category_id": "practical_tips",
+      "text_1_facilitator::eng": "Recordemos las estrategias para ayudar a @fields.child_name a fortalecer su confianza.⭐",
+      "section_1_title::eng": "ESCUCHA",
+      "section_1_icon_asset": "images/icons/ESCUCHA.png",
+      "section_1_text::eng": "Cuando dude de sí o diga cosas como “No me gusta cómo me veo” o “No sirvo para esto”, evita responder de inmediato.\n\n\nDale espacio para contarte qué pasó y cómo se siente. Puedes preguntar: “¿Pasó algo?” o “¿Qué te hace sentir así?”.",
+      "section_2_title::eng": "CUESTIONA",
+      "section_2_icon_asset": "images/icons/PREGUNTA.png",
+      "section_2_text::eng": "Ayúdale a pensar de dónde vienen sus ideas sobre cómo debería verse, comportarse o ser. Pregúntale: “¿Qué te hace pensar que tienes que verte así?” o “¿Qué le dirías a alguien que quieres en esta situación?”.\n\n\nEsto puede ayudarle a cambiar un pensamiento negativo por uno positivo.",
+      "section_3_title::eng": "RECONOCE",
+      "section_3_icon_asset": "images/icons/CELEBRA.png",
+      "section_3_text::eng": "Reconoce su esfuerzo, sus intereses y lo que va descubriendo sobre su persona.\n\n\nSi algo le interesa, anímale a explorarlo sin ponerse límites de antemano, como pensar “esto no es para mí” o preocuparse por lo que dirán otras personas.",
+      "section_4_title::eng": "SÉ UN EJEMPLO",
+      "section_4_icon_asset": "images/icons/SE_EJEMPLO.png",
+      "section_4_text::eng": "Tu forma de hablar de ti también le enseña. Si algo te cuesta, trátate con amabilidad.\n\n\nTambién puedes mostrarle que todas las emociones son válidas y que cada quien puede elegir qué intereses o actividades quiere explorar."
+    },
+    {
+      "id": "home_activity_1",
+      "category_id": "home_activity",
+      "text_1_facilitator::eng": "¡Ahora es tu turno!\n\nEsta semana, busca un momento durante tu tiempo para conectar para preguntarle a @fields.child_name qué le gusta hacer o qué le gustaría probar. 😊",
+      "text_2::eng": "Escucha sus ideas y pregúntale qué le llama la atención. Si tiene dudas sobre lo que puede hacer o sobre si es algo que debería hacer, ayúdale a pensar de dónde vienen esas ideas.\n\n\nRecuerda reconocer sus fortalezas e intereses. También puedes contarle alguna vez que dudaste al probar algo nuevo.",
+      "quiz_1_question::eng": "¿Puedes hacerlo esta semana?",
+      "quiz_1_option_1_text::eng": "Sí",
+      "quiz_1_feedback_1::eng": "¡Excelente! 🎉\n\nEscucha sin juzgar, anímale a explorar lo que le interesa y reconoce lo que tiene de especial.",
+      "quiz_1_option_2_text::eng": "Lo intentaré",
+      "quiz_1_feedback_2::eng": "¡Qué bueno! 💙\n\nEmpieza por preguntarle a @fields.child_name qué le gusta hacer o qué le gustaría probar. Deja que la conversación fluya con naturalidad.",
+      "quiz_1_option_3_text::eng": "No",
+      "quiz_1_feedback_3::eng": "¡Lo entiendo! 😊\n\nLa próxima vez que @fields.child_name te cuente algo que le interesa o te comparta una duda, tómate un momento para escucharle y animarle."
+    }
+  ]
+}

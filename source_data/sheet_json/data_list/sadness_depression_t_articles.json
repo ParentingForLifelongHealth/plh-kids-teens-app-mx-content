@@ -1,0 +1,175 @@
+{
+  "flow_type": "data_list",
+  "flow_name": "sadness_depression_t_articles",
+  "data_list_name": "sadness_depression_t_articles",
+  "status": "released",
+  "flow_subtype": "modules_sadness_depression_t",
+  "module": "sadness_depression_t",
+  "rows": [
+    {
+      "id": "@default",
+      "nested": false
+    },
+    {
+      "id": "intro_1",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Este módulo trata sobre **la tristeza y la depresión**, y cómo distinguirlas.\n\n\nSentir tristeza es parte de la vida. Todas las personas podemos sentirla cuando pasamos por un momento difícil.\n\n\nLa depresión es diferente: dura más tiempo y puede afectar las actividades, la escuela, el trabajo o las relaciones con otras personas. 💙"
+    },
+    {
+      "id": "intro_2",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Aquí exploraremos cómo acompañar a @fields.child_name en los momentos de tristeza, reconocer cambios importantes y saber cuándo buscar apoyo. 🤝"
+    },
+    {
+      "id": "intro_3",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Antes de empezar, reflexionemos un momento📝",
+      "quiz_1_question::eng": "Verdadero o falso: Solo las mujeres se deprimen.",
+      "quiz_1_option_1_text::eng": "Verdadero",
+      "quiz_1_feedback_1::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nTanto los hombres como las mujeres pueden sentir tristeza y sufrir una depresión, aunque no siempre se vean de la misma manera.\n\n\nAlgunas personas lloran o hablan de lo que sienten, mientras que otras pueden aislarse, mostrar irritabilidad, tener menos energía o perder el interés en actividades que disfrutaban.",
+      "quiz_1_option_2_text::eng": "Falso",
+      "quiz_1_feedback_2::eng": "🎉 ¡Tienes razón!\n\nTanto los hombres como las mujeres pueden sentir tristeza y sufrir una depresión, aunque no siempre se vean de la misma manera.\n\n\nAlgunas personas lloran o hablan de lo que sienten, mientras que otras pueden aislarse, mostrar irritabilidad, tener menos energía o perder el interés en actividades que disfrutaban."
+    },
+    {
+      "id": "intro_4",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "¡Una pregunta más!",
+      "quiz_1_question::eng": "¿Cuál de las siguientes puede ser una señal de depresión en @fields.child_name?",
+      "quiz_1_option_1_text::eng": "Deja de disfrutar actividades que antes le gustaban",
+      "quiz_1_feedback_1::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nAunque esta sí es una señal de depresión, las demás también pueden serlo. Cada persona vive la depresión de forma diferente, por lo que las señales también pueden cambiar.\n\n\nPor eso es importante observar los cambios en @fields.child_name y cuánto están afectando su vida cotidiana.",
+      "quiz_1_option_2_text::eng": "Se aísla o duerme mucho más de lo habitual",
+      "quiz_1_feedback_2::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nAunque esta sí es una señal de depresión, las demás también pueden serlo. Cada persona vive la depresión de forma diferente, por lo que las señales también pueden cambiar.\n\n\nPor eso es importante observar los cambios en @fields.child_name y cuánto están afectando su vida cotidiana.",
+      "quiz_1_option_3_text::eng": "Se distancia de sus amistades o familia",
+      "quiz_1_feedback_3::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nAunque esta sí es una señal de depresión, las demás también pueden serlo. Cada persona vive la depresión de forma diferente, por lo que las señales también pueden cambiar.\n\n\nPor eso es importante observar los cambios en @fields.child_name y cuánto están afectando su vida cotidiana.",
+      "quiz_1_option_4_text::eng": "Todas las anteriores",
+      "quiz_1_feedback_4::eng": "🎉 ¡Tienes razón!\n\nTodos estos cambios pueden ser señales de depresión, especialmente si duran, aparecen juntos o empiezan a afectar su vida cotidiana.\n\n\nPresta atención a los cambios en @fields.child_name y escucha cómo se siente."
+    },
+    {
+      "id": "intro_5",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "¡Última pregunta!",
+      "quiz_1_question::eng": "Verdadero o falso: Como persona cuidadora, debo mostrarme fuerte y evitar que @fields.child_name me vea triste.",
+      "quiz_1_option_1_text::eng": "Verdadero",
+      "quiz_1_feedback_1::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nSentir y expresar tristeza no te hace menos fuerte. Esto es importante también para los hombres, a quienes muchas veces se les enseña a ocultar lo que sienten.\n\n\nHablar de tus emociones puede mostrarle a @fields.child_name que sentir tristeza y pedir apoyo está bien.",
+      "quiz_1_option_2_text::eng": "Falso",
+      "quiz_1_feedback_2::eng": "🎉 ¡Tienes razón!\n\nSentir y expresar tristeza no te hace menos fuerte. Esto es importante también para los hombres, a quienes muchas veces se les enseña a ocultar lo que sienten.\n\n\nHablar de tus emociones puede mostrarle a @fields.child_name que sentir tristeza y pedir apoyo está bien."
+    },
+    {
+      "id": "explore_1",
+      "category_id": "explore",
+      "text_1_facilitator::eng": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes manejar la tristeza junto con @fields.child_name y reconocer las señales de alerta de la depresión.\n\nEn este video te compartimos tres estrategias recomendadas por especialistas:\n\n1️⃣ ACÉRCATE\n2️⃣ ANÍMALE A ACTIVARSE\n3️⃣ BUSCA APOYO",
+      "media_type": "youtube"
+    },
+    {
+      "id": "explore_2",
+      "category_id": "explore",
+      "text_1_facilitator::eng": "Veamos cómo @data.characters.f1_padre.name usa estas estrategias en la práctica:",
+      "image_asset": "images/comic/wellbeing/sadness_depression/sadness_depression_t_1.svg",
+      "text_2::eng": "@data.characters.f1_padre.name nota que @data.characters.f1_hijo_17.name pasa más tiempo solo y le pregunta cómo se siente.",
+      "character_1_id": "f1_padre",
+      "character_1_text::eng": "@data.characters.f1_hijo_17.name, he notado que has estado pasando más tiempo solo últimamente. Casi no saliste este fin de semana. ¿Cómo te sientes?",
+      "character_2_id": "f1_hijo_17",
+      "character_2_text::eng": "Mmm, no sé… Solo no tengo ganas de hacer nada. Me siento como triste."
+    },
+    {
+      "id": "explore_3",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/sadness_depression/sadness_depression_t_1.svg",
+      "character_1_id": "f1_padre",
+      "character_1_text::eng": "¿Desde cuándo te has estado sintiendo así?",
+      "character_2_id": "f1_hijo_17",
+      "character_2_text::eng": "Pues… Desde hace como dos semanas, creo."
+    },
+    {
+      "id": "explore_4",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/sadness_depression/sadness_depression_t_2.svg",
+      "text_2::eng": "Observa cómo @data.characters.f1_padre.name escucha, comparte algo que él también ha vivido e invita a @data.characters.f1_hijo_17.name a hacer algo que disfruta, sin presionarlo.",
+      "character_1_id": "f1_padre",
+      "character_1_text::eng": "Eso suena difícil. A mí también me ha pasado eso de no saber bien por qué estoy triste. A veces me cuesta, pero hablar de cómo me siento me ayuda mucho. Siempre puedes platicar conmigo, aunque no sepas qué te pasa.",
+      "character_2_id": "f1_hijo_17",
+      "character_2_text::eng": "Gracias, papá.",
+      "character_3_id": "f1_padre",
+      "character_3_text::eng": "¿Te gustaría ver la serie de la que me contaste? Podríamos prepararnos una botana."
+    },
+    {
+      "id": "explore_5",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/sadness_depression/sadness_depression_t_2.svg",
+      "character_1_id": "f1_hijo_17",
+      "character_1_text::eng": "Mmm no, no tengo ganas… ¿Tal vez más tarde?",
+      "character_2_id": "f1_padre",
+      "character_2_text::eng": "Claro. Tú avísame cuando quieras."
+    },
+    {
+      "id": "explore_6",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/sadness_depression/sadness_depression_t_3.svg",
+      "text_2::eng": "@data.characters.f1_padre.name acompaña a @data.characters.f1_hijo_17.name en algo que disfruta y le hace saber que no tiene que resolver todo hoy.",
+      "character_1_id": "f1_hijo_17",
+      "character_1_text::eng": "Gracias por ver la serie conmigo, papá.",
+      "character_2_id": "f1_padre",
+      "character_2_text::eng": "Estoy disfrutando este tiempo contigo. ¿Qué tal te sientes ahora?"
+    },
+    {
+      "id": "explore_7",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/sadness_depression/sadness_depression_t_3.svg",
+      "character_1_id": "f1_hijo_17",
+      "character_1_text::eng": "Todavía un poco desanimado. Pero me vino bien la compañía.",
+      "character_2_id": "f1_padre",
+      "character_2_text::eng": "Me alegra que pasáramos este rato juntos. No tenemos que arreglar todo hoy."
+    },
+    {
+      "id": "explore_8",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/sadness_depression/sadness_depression_t_4.svg",
+      "text_2::eng": "@data.characters.f1_madre.name y @data.characters.f1_padre.name comparten lo que han notado y piensan en la posibilidad de buscar ayuda profesional si la tristeza continúa.",
+      "character_1_id": "f1_padre",
+      "character_1_text::eng": "Oye, he notado que @data.characters.f1_hijo_17.name ha estado pasando mucho tiempo solo últimamente. Hoy me contó que se ha sentido triste, pero no sabe bien por qué.",
+      "character_2_id": "f1_madre",
+      "character_2_text::eng": "Sí, yo también lo he notado. No ha querido ver mucho a sus amigos."
+    },
+    {
+      "id": "explore_9",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/sadness_depression/sadness_depression_t_4.svg",
+      "character_1_id": "f1_padre",
+      "character_1_text::eng": "Sigamos cerca de él. Creo que también valdría la pena buscar ayuda profesional si sigue así.",
+      "character_2_id": "f1_madre",
+      "character_2_text::eng": "Estoy de acuerdo. Podemos preguntarle qué le parecería recibir un poco más de ayuda."
+    },
+    {
+      "id": "practise_1",
+      "category_id": "practise",
+      "text_1_facilitator::eng": "💡 Importante:\n\nSi @fields.child_name habla sobre suicidio o hacerse daño, o si está en peligro inmediato, busca ayuda profesional urgente.\n\n\nSi el peligro es inmediato, mantente a su lado y llama a los servicios de emergencia."
+    },
+    {
+      "id": "practical_tips_1",
+      "category_id": "practical_tips",
+      "text_1_facilitator::eng": "Recordemos las estrategias para acompañar a @fields.child_name, reconocer cambios importantes y saber cuándo buscar apoyo.⭐",
+      "section_1_title::eng": "ACÉRCATE",
+      "section_1_icon_asset": "images/icons/CONECTA.png",
+      "section_1_text::eng": "Pon atención a los cambios en el humor y comportamiento de @fields.child_name.\n\n\nPregúntale cómo se siente, escucha con apertura y acepta sus emociones. Hazle saber que estás ahí para apoyarle cuando lo necesite.",
+      "section_2_title::eng": "ANÍMALE A ACTIVARSE",
+      "section_2_icon_asset": "images/icons/ACTUA.png",
+      "section_2_text::eng": "Invítale con suavidad a hacer las cosas que normalmente disfruta hacer. Déjale elegir la actividad y ofrece unirte, si quiere compañía en ese momento.\n\n\nEmpieza con pasos pequeños y evita presionarle a que se sienta mejor inmediatamente.",
+      "section_3_title::eng": "BUSCA APOYO",
+      "section_3_icon_asset": "images/icons/PIDE_AYUDA.png",
+      "section_3_text::eng": "Nota cuánto duran los cambios en su comportamiento y qué tanto afectan su vida cotidiana.\n\n\nSi la tristeza se mantiene o afecta su bienestar, busca ayuda profesional. Si compartes la crianza con alguien más, acuerden cómo apoyarle."
+    },
+    {
+      "id": "home_activity_1",
+      "category_id": "home_activity",
+      "text_1_facilitator::eng": "¡Ahora es tu turno!\n\nEsta semana, usa tu tiempo para conectar con @fields.child_name para invitarle a hacer algo que disfrute o que solía disfrutar. Puede ser salir a caminar, escuchar música, cocinar o jugar a algo juntos. 😊",
+      "text_2::eng": "Deja que elija la actividad y que la guíe. Usa este rato para acercarte y escuchar cómo se está sintiendo últimamente, sin presionarle a hablar o participar.",
+      "quiz_1_question::eng": "¿Puedes intentarlo esta semana?",
+      "quiz_1_option_1_text::eng": "Sí",
+      "quiz_1_feedback_1::eng": "¡Excelente! 🎉\n\nDisfruten su tiempo para conectar. Recuerda escuchar y dejar que @fields.child_name te comparta cómo se siente en el momento que elija.",
+      "quiz_1_option_2_text::eng": "Lo intentaré",
+      "quiz_1_feedback_2::eng": "¡Muy bien! 💡\n\nEmpieza por preguntarle a @fields.child_name qué disfrutaría hacer durante su tiempo para conectar. Incluso unos cuantos minutos pueden ayudarles a mantenerse cerca.",
+      "quiz_1_option_3_text::eng": "No",
+      "quiz_1_feedback_3::eng": "¡Lo entiendo! 😊\n\nDurante su próximo tiempo para conectar, simplemente hazle saber a @fields.child_name que estás ahí si necesita hablar. No necesitas tener una conversación muy seria para mostrarle que te importa."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "flow_type": "data_list",
+  "flow_name": "positive_learn_7to9_yc_articles",
+  "data_list_name": "positive_learn_7to9_yc_articles",
+  "status": "released",
+  "flow_subtype": "modules_positive_learn_7to9_yc",
+  "module": "positive_learn_7to9_yc",
+  "rows": [
+    {
+      "id": "@default",
+      "nested": false
+    },
+    {
+      "id": "intro_1",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Este módulo trata sobre cómo **crear un espacio en casa** donde @fields.child_name pueda concentrarse y disfrutar aprender.\n\n\nUn buen espacio para aprender no requiere un cuarto aparte, un escritorio ni nada nuevo. Puede bastar con un rincón en la mesa de la cocina, una caja para guardar sus cosas o un rato cada día en el que la familia mantenga un ambiente tranquilo. 🏡"
+    },
+    {
+      "id": "intro_2",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Aquí exploraremos cómo tú y @fields.child_name pueden crear un buen espacio para aprender con lo que ya tienen, para que pueda concentrarse, estar a gusto y motivarse. ✨"
+    },
+    {
+      "id": "intro_3",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Antes de empezar, reflexionemos un momento📝",
+      "text_2::eng": "Imagina que a @fields.child_name le cuesta concentrarse en una actividad para aprender. La mesa está llena de cosas, hay ruido de fondo y parece que se distrae con facilidad.",
+      "quiz_1_question::eng": "¿Qué podrías hacer para ayudarle a concentrarse?",
+      "quiz_1_option_1_text::eng": "Pedirle que se concentre en terminar la actividad",
+      "quiz_1_feedback_1::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nA veces es difícil concentrarse cuando hay distracciones alrededor. \n\n\nEn vez de decirle que se concentre o esperar a que lo resuelva por su cuenta, ayúdale a encontrar un lugar y un momento donde esté a gusto para aprender.\n\n\nPueden despejar el espacio, reducir el ruido y asegurarse de que haya suficiente luz.",
+      "quiz_1_option_2_text::eng": "Preguntarle qué puedes hacer para ayudar",
+      "quiz_1_feedback_2::eng": "🎉 ¡Tienes razón!\n\nUn espacio donde esté a gusto puede ayudar a @fields.child_name a concentrarse. Pregúntale qué le funciona mejor e invítale a ayudar a preparar su espacio.\n\n\nPor ejemplo, pueden elegir una buena hora, despejar la mesa, reducir el ruido o buscar un lugar con suficiente luz.",
+      "quiz_1_option_3_text::eng": "Ayudarle a preparar su espacio de trabajo",
+      "quiz_1_feedback_3::eng": "🎉 ¡Tienes razón!\n\nUn espacio donde esté a gusto puede ayudar a @fields.child_name a concentrarse. Pregúntale qué le funciona mejor e invítale a ayudar a preparar su espacio.\n\n\nPor ejemplo, pueden elegir una buena hora, despejar la mesa, reducir el ruido o buscar un lugar con suficiente luz.",
+      "quiz_1_option_4_text::eng": "Dejar que se concentre cuando pueda",
+      "quiz_1_feedback_4::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nA veces es difícil concentrarse cuando hay distracciones alrededor. \n\n\nEn vez de decirle que se concentre o esperar a que lo resuelva por su cuenta, ayúdale a encontrar un lugar y un momento donde esté a gusto para aprender.\n\n\nPueden despejar el espacio, reducir el ruido y asegurarse de que haya suficiente luz."
+    },
+    {
+      "id": "explore_1",
+      "category_id": "explore",
+      "text_1_facilitator::eng": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes crear un espacio de aprendizaje positivo para @fields.child_name.\n\nEn este video te compartimos tres estrategias recomendadas por especialistas:\n\n1️⃣ PREPARA EL ESPACIO\n2️⃣ CREA RUTINAS\n3️⃣ APOYA",
+      "media_type": "youtube"
+    },
+    {
+      "id": "explore_2",
+      "category_id": "explore",
+      "text_1_facilitator::eng": "Veamos cómo @data.characters.f3_padre.name usa estas estrategias en la práctica:",
+      "image_asset": "images/comic/learn/positive_learn/positive_learn_7to9_yc_1.svg",
+      "text_2::eng": "Un día normal, @data.characters.f3_hija_7.name va regresando de la escuela.",
+      "character_1_id": "f3_padre",
+      "character_1_text::eng": "¡Bienvenidas a casa! ¿Cómo estuvo tu día?",
+      "character_2_id": "f3_hija_7",
+      "character_2_text::eng": "Estuvo muy bien, me divertí mucho en el recreo y tuve clase de ciencias.",
+      "character_3_id": "f3_padre",
+      "character_3_text::eng": "¿Qué fue lo que más te gustó? ¡Me encantaría escucharlo!"
+    },
+    {
+      "id": "explore_3",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/positive_learn/positive_learn_7to9_yc_2.svg",
+      "text_2::eng": "Observa cómo @data.characters.f3_padre.name prepara el espacio como parte de la rutina de @data.characters.f3_hija_7.name para hacer la tarea.",
+      "character_1_id": "f3_padre",
+      "character_1_text::eng": "Bueno, quedamos en que vas a hacer la tarea a esta hora. Vamos a ver tu libreta, ¿qué te encargaron hoy?",
+      "character_2_id": "f3_hija_7",
+      "character_2_text::eng": "Tengo que hacer un dibujo para ciencias.",
+      "character_3_id": "f3_padre",
+      "character_3_text::eng": "¡Súper! Voy a despejar la mesa para que te acomodes. ¿Puedes ir trayendo lo que necesitas para tu dibujo?"
+    },
+    {
+      "id": "explore_4",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/positive_learn/positive_learn_7to9_yc_3.svg",
+      "text_2::eng": "Fíjate cómo @data.characters.f3_padre.name y @data.characters.abuela_1.name colaboran para que @data.characters.f3_hija_7.name pueda hacer la tarea tranquilamente y se mantienen cerca para apoyarla.",
+      "character_1_id": "f3_padre",
+      "character_1_text::eng": "Voy a estar por aquí terminando de preparar la cena. ¿Sale?",
+      "character_2_id": "f3_hija_7",
+      "character_2_text::eng": "¡Sí! Voy a empezar con el dibujo de ciencias, porque es mi materia favorita.",
+      "character_3_id": "abuela_1",
+      "character_3_text::eng": "Y yo voy a estar aquí leyendo. Me dices si necesitas ayuda."
+    },
+    {
+      "id": "explore_5",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/positive_learn/positive_learn_7to9_yc_4.svg",
+      "text_2::eng": "Además de estar al pendiente por si necesita apoyo, @data.characters.abuela_1.name también reconoce el esfuerzo de @data.characters.f3_hija_7.name. Esto ayuda a que se mantenga motivada.",
+      "character_1_id": "f3_hija_7",
+      "character_1_text::eng": "¡Ya casi termino!",
+      "character_2_id": "abuela_1",
+      "character_2_text::eng": "¡Me encanta el detalle con el que hiciste tu dibujo! ¿La maestra te dijo qué colores usar o tú escogiste?",
+      "character_3_id": "f3_hija_7",
+      "character_3_text::eng": "¡Yo los elegí! Me acordé de los colores que nos enseñaron en la escuela y los puse parecidos."
+    },
+    {
+      "id": "practical_tips_1",
+      "category_id": "practical_tips",
+      "text_1_facilitator::eng": "Recordemos las estrategias para crear un espacio positivo para el aprendizaje de @fields.child_name.⭐",
+      "section_1_title::eng": "PREPARA EL ESPACIO",
+      "section_1_icon_asset": "images/icons/HOGAR.png",
+      "section_1_text::eng": "Platiquen sobre cuál espacio en casa podría ser adecuado y qué necesitan para que funcione.\n\n\nEsto puede involucrar tener luz suficiente y sus materiales a la mano, alejarse de aparatos electrónicos que puedan distraerle o ponerse de acuerdo con el resto de la familia para que eviten distraerle.",
+      "section_2_title::eng": "CREA RUTINAS",
+      "section_2_icon_asset": "images/icons/CALENDARIO.png",
+      "section_2_text::eng": "Acuerden un momento del día para estudiar o hacer tareas que sea compatible con las demás actividades de la casa y procuren que el resto de la familia también lo sepa.\n\n\nContar con un horario y hacer el aprendizaje parte de una rutina ayuda a organizarse.",
+      "section_3_title::eng": "APOYA",
+      "section_3_icon_asset": "images/icons/ACOMPAÑA.png",
+      "section_3_text::eng": "Pregúntale qué necesita lograr cada día y, si lo necesita, ayúdale a decidir por dónde empezar o a preparar algún material.\n\n\nDespués, recuérdale que puede contar contigo si necesita ayuda y dale espacio para que aprenda por su cuenta. Reconoce su esfuerzo y sus logros."
+    },
+    {
+      "id": "home_activity_1",
+      "category_id": "home_activity",
+      "text_1_facilitator::eng": "¡Ahora es tu turno!\n\nPlatica con @fields.child_name sobre qué espacio y momento podría funcionar mejor para estudiar y hacer sus tareas en casa. \n\nCuando lleguen a un acuerdo, compártanlo con el resto de la familia. 🏡",
+      "quiz_1_question::eng": "¿Puedes intentarlo esta semana?",
+      "quiz_1_option_1_text::eng": "Sí",
+      "quiz_1_feedback_1::eng": "¡Muy bien! 🎉\n\nCrear este espacio en familia contribuye a que el aprendizaje tenga un lugar importante en casa y a que @fields.child_name sienta tu apoyo.\n\n\nIntenta aplicar las estrategias que exploramos hoy.",
+      "quiz_1_option_2_text::eng": "Lo intentaré",
+      "quiz_1_feedback_2::eng": "¡Qué bien! Recuerda que no es necesario hacer grandes cambios.🙌\n\nCrear este espacio en familia contribuirá a que el aprendizaje tenga un lugar importante en casa y a que @fields.child_name sienta tu apoyo.",
+      "quiz_1_option_3_text::eng": "No",
+      "quiz_1_feedback_3::eng": "¡Lo entiendo! Puedes empezar con un cambio sencillo.😊\n\nCrear este espacio poco a poco contribuye a que el aprendizaje tenga un lugar importante en casa y a que @fields.child_name sienta tu apoyo."
+    }
+  ]
+}
