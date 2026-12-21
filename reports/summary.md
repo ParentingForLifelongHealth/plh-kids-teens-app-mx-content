@@ -757,8 +757,8 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | images/icons/COLABORA.png | 4 | 16 |
 | images/icons/COMPARTE.png | 5.4 | 12 |
 | images/icons/COMPARTE_TIEMPO.png | 5.3 | 4 |
-| images/icons/CONECTA.png | 4.1 | 25 |
-| images/icons/CONVERSA.png | 6.3 | 25 |
+| images/icons/CONECTA.png | 4.1 | 29 |
+| images/icons/CONVERSA.png | 6.3 | 29 |
 | images/icons/CONVIVE.png | 5.9 | 8 |
 | images/icons/CREA.png | 4.8 | 10 |
 | images/icons/CUIDADO.png | 5.1 | 4 |
