@@ -1,0 +1,385 @@
+{
+  "flow_type": "data_list",
+  "flow_name": "school_inv_3to9_yc_articles",
+  "data_list_name": "school_inv_3to9_yc_articles",
+  "status": "released",
+  "flow_subtype": "modules_school_inv_3to9_yc",
+  "module": "school_inv_3to9_yc",
+  "rows": [
+    {
+      "id": "intro_1",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "Este módulo trata sobre cómo **apoyar el aprendizaje** de @fields.child_name en la escuela.\n\n\nConocer a sus maestras y maestros y saber qué está aprendiendo te ayudará a apoyarle mejor desde casa. \n\n\nSi compartes la crianza con alguien más, también pueden ponerse de acuerdo para mantenerse al tanto y participar en su aprendizaje. 🤝",
+      "_translations": {
+        "text_1_facilitator": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Este módulo trata sobre cómo **apoyar el aprendizaje** de @fields.child_name en la escuela.\n\n\nConocer a sus maestras y maestros y saber qué está aprendiendo te ayudará a apoyarle mejor desde casa. \n\n\nSi compartes la crianza con alguien más, también pueden ponerse de acuerdo para mantenerse al tanto y participar en su aprendizaje. 🤝"
+        }
+      }
+    },
+    {
+      "id": "intro_2",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "Aquí exploraremos qué puedes hacer tanto en casa como en la escuela para apoyar a @fields.child_name en su aprendizaje. 🎓",
+      "_translations": {
+        "text_1_facilitator": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Aquí exploraremos qué puedes hacer tanto en casa como en la escuela para apoyar a @fields.child_name en su aprendizaje. 🎓"
+        }
+      }
+    },
+    {
+      "id": "intro_3",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "Antes de empezar, reflexionemos un momento📝",
+      "_translations": {
+        "text_1_facilitator": {},
+        "quiz_1_question": {},
+        "quiz_1_option_1_text": {},
+        "quiz_1_feedback_1": {},
+        "quiz_1_option_2_text": {},
+        "quiz_1_feedback_2": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Antes de empezar, reflexionemos un momento📝"
+        },
+        "quiz_1_question": {
+          "eng": "Verdadero o falso: Si alguien de la familia ya está pendiente de la escuela de @fields.child_name, las demás personas cuidadoras no necesitan involucrarse."
+        },
+        "quiz_1_option_1_text": {
+          "eng": "Verdadero"
+        },
+        "quiz_1_feedback_1": {
+          "eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nSi compartes la crianza con alguien más, acompañar el aprendizaje también puede ser una tarea compartida.\n\n\nCuando las diferentes personas cuidadoras se mantienen informadas, le preguntan qué está aprendiendo y participan, @fields.child_name sentirá más apoyo."
+        },
+        "quiz_1_option_2_text": {
+          "eng": "Falso"
+        },
+        "quiz_1_feedback_2": {
+          "eng": "🎉 ¡Tienes razón!\n\nSi compartes la crianza con alguien más, acompañar el aprendizaje también puede ser una tarea compartida.\n\n\nCuando las diferentes personas cuidadoras se mantienen informadas, le preguntan qué está aprendiendo y participan, @fields.child_name sentirá más apoyo."
+        }
+      },
+      "quiz_1_question": "Verdadero o falso: Si alguien de la familia ya está pendiente de la escuela de @fields.child_name, las demás personas cuidadoras no necesitan involucrarse.",
+      "quiz_1_option_1_text": "Verdadero",
+      "quiz_1_feedback_1": "👀 ¡Ups! ¡Revisemos esta idea!\n\nSi compartes la crianza con alguien más, acompañar el aprendizaje también puede ser una tarea compartida.\n\n\nCuando las diferentes personas cuidadoras se mantienen informadas, le preguntan qué está aprendiendo y participan, @fields.child_name sentirá más apoyo.",
+      "quiz_1_option_2_text": "Falso",
+      "quiz_1_feedback_2": "🎉 ¡Tienes razón!\n\nSi compartes la crianza con alguien más, acompañar el aprendizaje también puede ser una tarea compartida.\n\n\nCuando las diferentes personas cuidadoras se mantienen informadas, le preguntan qué está aprendiendo y participan, @fields.child_name sentirá más apoyo."
+    },
+    {
+      "id": "intro_4",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "¡Una pregunta más!",
+      "_translations": {
+        "text_1_facilitator": {},
+        "quiz_1_question": {},
+        "quiz_1_option_1_text": {},
+        "quiz_1_feedback_1": {},
+        "quiz_1_option_2_text": {},
+        "quiz_1_feedback_2": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "¡Una pregunta más!"
+        },
+        "quiz_1_question": {
+          "eng": "Verdadero o falso: La única forma de apoyar la educación de @fields.child_name es ayudarle con la tarea o ir a las juntas de la escuela."
+        },
+        "quiz_1_option_1_text": {
+          "eng": "Verdadero"
+        },
+        "quiz_1_feedback_1": {
+          "eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\n¡Hay muchas formas de apoyar el aprendizaje de @fields.child_name! Además de la tarea y las juntas, también puedes interesarte por lo que aprendió y preguntarle sobre su día, acompañarle a la escuela o hacer un voluntariado.\n\n\nCada persona cuidadora puede participar de alguna manera, incluso si tiene poco tiempo o siente que no sabe mucho sobre sus materias."
+        },
+        "quiz_1_option_2_text": {
+          "eng": "Falso"
+        },
+        "quiz_1_feedback_2": {
+          "eng": "🎉 ¡Tienes razón!\n\n¡Hay muchas formas de apoyar el aprendizaje de @fields.child_name! Además de la tarea y las juntas, también puedes interesarte por lo que aprendió y preguntarle sobre su día, acompañarle a la escuela o hacer un voluntariado.\n\n\nCada persona cuidadora puede participar de alguna manera, incluso si tiene poco tiempo o siente que no sabe mucho sobre sus materias."
+        }
+      },
+      "quiz_1_question": "Verdadero o falso: La única forma de apoyar la educación de @fields.child_name es ayudarle con la tarea o ir a las juntas de la escuela.",
+      "quiz_1_option_1_text": "Verdadero",
+      "quiz_1_feedback_1": "👀 ¡Ups! ¡Revisemos esta idea!\n\n¡Hay muchas formas de apoyar el aprendizaje de @fields.child_name! Además de la tarea y las juntas, también puedes interesarte por lo que aprendió y preguntarle sobre su día, acompañarle a la escuela o hacer un voluntariado.\n\n\nCada persona cuidadora puede participar de alguna manera, incluso si tiene poco tiempo o siente que no sabe mucho sobre sus materias.",
+      "quiz_1_option_2_text": "Falso",
+      "quiz_1_feedback_2": "🎉 ¡Tienes razón!\n\n¡Hay muchas formas de apoyar el aprendizaje de @fields.child_name! Además de la tarea y las juntas, también puedes interesarte por lo que aprendió y preguntarle sobre su día, acompañarle a la escuela o hacer un voluntariado.\n\n\nCada persona cuidadora puede participar de alguna manera, incluso si tiene poco tiempo o siente que no sabe mucho sobre sus materias."
+    },
+    {
+      "id": "explore_1",
+      "category_id": "explore",
+      "media_type": "youtube",
+      "nested": false,
+      "text_1_facilitator": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes apoyar el aprendizaje de @fields.child_name en la escuela.\n\nEn este video te compartimos cuatro estrategias recomendadas por especialistas:\n\n1️⃣ CONECTA\n2️⃣ PREGUNTA\n3️⃣ PRACTICA\n4️⃣ PARTICIPA",
+      "_translations": {
+        "text_1_facilitator": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes apoyar el aprendizaje de @fields.child_name en la escuela.\n\nEn este video te compartimos cuatro estrategias recomendadas por especialistas:\n\n1️⃣ CONECTA\n2️⃣ PREGUNTA\n3️⃣ PRACTICA\n4️⃣ PARTICIPA"
+        }
+      }
+    },
+    {
+      "id": "explore_2",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/school_involvement/school_inv_3to9_yc_1.svg",
+      "character_1_id": "f2_madre",
+      "character_2_id": "f2_hijo_8",
+      "character_3_id": "f2_madre",
+      "nested": false,
+      "text_1_facilitator": "Veamos cómo @data.characters.f2_madre.name y @data.characters.f2_padre.name usan estas estrategias en la práctica:",
+      "_translations": {
+        "text_1_facilitator": {},
+        "text_2": {},
+        "character_1_text": {},
+        "character_2_text": {},
+        "character_3_text": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Veamos cómo @data.characters.f2_madre.name y @data.characters.f2_padre.name usan estas estrategias en la práctica:"
+        },
+        "text_2": {
+          "eng": "Estando en casa, @data.characters.f2_madre.name se interesa por lo que @data.characters.f2_hijo_8.name aprendió en la escuela."
+        },
+        "character_1_text": {
+          "eng": "¡A ver! ¿Qué traes ahí?"
+        },
+        "character_2_text": {
+          "eng": "¡Es un ajolote! Vive en el agua. La próxima semana vamos a hacer una exposición."
+        },
+        "character_3_text": {
+          "eng": "¡Qué interesante! Ya quiero que me cuentes más sobre los ajolotes."
+        }
+      },
+      "text_2": "Estando en casa, @data.characters.f2_madre.name se interesa por lo que @data.characters.f2_hijo_8.name aprendió en la escuela.",
+      "character_1_text": "¡A ver! ¿Qué traes ahí?",
+      "character_2_text": "¡Es un ajolote! Vive en el agua. La próxima semana vamos a hacer una exposición.",
+      "character_3_text": "¡Qué interesante! Ya quiero que me cuentes más sobre los ajolotes."
+    },
+    {
+      "id": "explore_3",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/school_involvement/school_inv_3to9_yc_2.svg",
+      "character_1_id": "f2_madre",
+      "character_2_id": "f2_hijo_8",
+      "character_3_id": "f2_madre",
+      "nested": false,
+      "text_2": "Más tarde, @data.characters.f2_madre.name y @data.characters.f2_padre.name se enteran de los detalles de la exposición por un mensaje de la maestra en el grupo de la escuela.",
+      "_translations": {
+        "text_2": {},
+        "character_1_text": {},
+        "character_2_text": {},
+        "character_3_text": {}
+      },
+      "_translatedFields": {
+        "text_2": {
+          "eng": "Más tarde, @data.characters.f2_madre.name y @data.characters.f2_padre.name se enteran de los detalles de la exposición por un mensaje de la maestra en el grupo de la escuela."
+        },
+        "character_1_text": {
+          "eng": "¡Ay, mira! Tu maestra ya mandó al grupo de la escuela la información de tu exposición. Dice que podemos ir a verte presentar."
+        },
+        "character_2_text": {
+          "eng": "¡Sí! ¡Quiero que vayan!"
+        },
+        "character_3_text": {
+          "eng": "Seguro tu papá ya vio el aviso también. Al ratito le preguntamos si va a poder ir."
+        }
+      },
+      "character_1_text": "¡Ay, mira! Tu maestra ya mandó al grupo de la escuela la información de tu exposición. Dice que podemos ir a verte presentar.",
+      "character_2_text": "¡Sí! ¡Quiero que vayan!",
+      "character_3_text": "Seguro tu papá ya vio el aviso también. Al ratito le preguntamos si va a poder ir."
+    },
+    {
+      "id": "explore_4",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/school_involvement/school_inv_3to9_yc_3.svg",
+      "character_1_id": "f2_padre",
+      "character_2_id": "f2_hijo_8",
+      "character_3_id": "f2_padre",
+      "nested": false,
+      "text_2": "Mira cómo @data.characters.f2_padre.name también se mantiene al tanto y organiza su tiempo para poder participar.",
+      "_translations": {
+        "text_2": {},
+        "character_1_text": {},
+        "character_2_text": {},
+        "character_3_text": {}
+      },
+      "_translatedFields": {
+        "text_2": {
+          "eng": "Mira cómo @data.characters.f2_padre.name también se mantiene al tanto y organiza su tiempo para poder participar."
+        },
+        "character_1_text": {
+          "eng": "¡Hola, @data.characters.f2_hijo_8.name! ¿Cómo te fue hoy?"
+        },
+        "character_2_text": {
+          "eng": "¡Bien! Vamos a hacer una exposición en la escuela. ¡Me tocó el ajolote!"
+        },
+        "character_3_text": {
+          "eng": "¡Qué emoción! Recibí el aviso y me puse a organizar todo para tener libre la mañana y poder estar ahí."
+        }
+      },
+      "character_1_text": "¡Hola, @data.characters.f2_hijo_8.name! ¿Cómo te fue hoy?",
+      "character_2_text": "¡Bien! Vamos a hacer una exposición en la escuela. ¡Me tocó el ajolote!",
+      "character_3_text": "¡Qué emoción! Recibí el aviso y me puse a organizar todo para tener libre la mañana y poder estar ahí."
+    },
+    {
+      "id": "explore_5",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/school_involvement/school_inv_3to9_yc_4.svg",
+      "character_1_id": "profesora_1",
+      "character_2_id": "f2_hijo_8",
+      "character_3_id": "f2_padre",
+      "nested": false,
+      "text_2": "Observa cómo @data.characters.f2_madre.name y @data.characters.f2_padre.name pudieron participar y apoyar a @data.characters.f2_hijo_8.name de diferentes maneras.",
+      "_translations": {
+        "text_2": {},
+        "character_1_text": {},
+        "character_2_text": {},
+        "character_3_text": {}
+      },
+      "_translatedFields": {
+        "text_2": {
+          "eng": "Observa cómo @data.characters.f2_madre.name y @data.characters.f2_padre.name pudieron participar y apoyar a @data.characters.f2_hijo_8.name de diferentes maneras."
+        },
+        "character_1_text": {
+          "eng": "¡Felicidades, @data.characters.f2_hijo_8.name! Se nota que te preparaste mucho para tu exposición."
+        },
+        "character_2_text": {
+          "eng": "¡Sí! Mi mamá me ayudó a buscar información y el fin de semana le conté todo a mi papá y ensayamos."
+        },
+        "character_3_text": {
+          "eng": "¡Y cada vez lo explicabas con más confianza! Ahora los tres somos expertos en ajolotes."
+        }
+      },
+      "character_1_text": "¡Felicidades, @data.characters.f2_hijo_8.name! Se nota que te preparaste mucho para tu exposición.",
+      "character_2_text": "¡Sí! Mi mamá me ayudó a buscar información y el fin de semana le conté todo a mi papá y ensayamos.",
+      "character_3_text": "¡Y cada vez lo explicabas con más confianza! Ahora los tres somos expertos en ajolotes."
+    },
+    {
+      "id": "practical_tips_1",
+      "category_id": "practical_tips",
+      "section_1_icon_asset": "images/icons/ESCUELA.png",
+      "section_2_icon_asset": "images/icons/PREGUNTA.png",
+      "section_3_icon_asset": "images/icons/PRACTICA.png",
+      "section_4_icon_asset": "images/icons/CONVERSA.png",
+      "nested": false,
+      "text_1_facilitator": "Recordemos las estrategias para apoyar el aprendizaje de @fields.child_name en la escuela.⭐",
+      "_translations": {
+        "text_1_facilitator": {},
+        "section_1_title": {},
+        "section_1_text": {},
+        "section_2_title": {},
+        "section_2_text": {},
+        "section_3_title": {},
+        "section_3_text": {},
+        "section_4_title": {},
+        "section_4_text": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Recordemos las estrategias para apoyar el aprendizaje de @fields.child_name en la escuela.⭐"
+        },
+        "section_1_title": {
+          "eng": "CONECTA"
+        },
+        "section_1_text": {
+          "eng": "Mantén comunicación con su escuela para saber cómo le va, qué está aprendiendo y cómo pueden apoyarle desde casa.\n\n\nSi compartes la crianza con alguien más, procura que la información les llegue a todas las personas involucradas."
+        },
+        "section_2_title": {
+          "eng": "PREGUNTA"
+        },
+        "section_2_text": {
+          "eng": "Pregúntale por lo que vive en la escuela. Prueba con preguntas como “¿Cuál fue tu parte favorita del día?” o “¿Qué aprendiste hoy?”.\n\n\nEscucha lo que te cuenta y muestra interés por sus experiencias."
+        },
+        "section_3_title": {
+          "eng": "PRACTICA"
+        },
+        "section_3_text": {
+          "eng": "Lo que aprende en la escuela también se puede practicar en casa.\n\n\nTrata de hacer divertido el aprendizaje a través de las actividades cotidianas, en lugar de convertirlo en una tarea más."
+        },
+        "section_4_title": {
+          "eng": "PARTICIPA"
+        },
+        "section_4_text": {
+          "eng": "Busca oportunidades para participar en la vida escolar de @fields.child_name en la forma que mejor se adapte a tus intereses y tus posibilidades.\n\n\nPuede ser leyendo los avisos de la escuela, asistiendo a una reunión o festival, apoyando en una actividad, o compartiendo algo que sabes hacer."
+        }
+      },
+      "section_1_title": "CONECTA",
+      "section_1_text": "Mantén comunicación con su escuela para saber cómo le va, qué está aprendiendo y cómo pueden apoyarle desde casa.\n\n\nSi compartes la crianza con alguien más, procura que la información les llegue a todas las personas involucradas.",
+      "section_2_title": "PREGUNTA",
+      "section_2_text": "Pregúntale por lo que vive en la escuela. Prueba con preguntas como “¿Cuál fue tu parte favorita del día?” o “¿Qué aprendiste hoy?”.\n\n\nEscucha lo que te cuenta y muestra interés por sus experiencias.",
+      "section_3_title": "PRACTICA",
+      "section_3_text": "Lo que aprende en la escuela también se puede practicar en casa.\n\n\nTrata de hacer divertido el aprendizaje a través de las actividades cotidianas, en lugar de convertirlo en una tarea más.",
+      "section_4_title": "PARTICIPA",
+      "section_4_text": "Busca oportunidades para participar en la vida escolar de @fields.child_name en la forma que mejor se adapte a tus intereses y tus posibilidades.\n\n\nPuede ser leyendo los avisos de la escuela, asistiendo a una reunión o festival, apoyando en una actividad, o compartiendo algo que sabes hacer."
+    },
+    {
+      "id": "home_activity_1",
+      "category_id": "home_activity",
+      "nested": false,
+      "text_1_facilitator": "¡Ahora es tu turno!\n\nHabla con @fields.child_name sobre algo que esté aprendiendo en la escuela. Pregúntale qué le ha gustado o qué le ha parecido interesante.\n\n\nSi compartes la crianza con alguien más, cuéntale lo que conversaron para que también pueda mantenerse al tanto. 👐",
+      "_translations": {
+        "text_1_facilitator": {},
+        "quiz_1_question": {},
+        "quiz_1_option_1_text": {},
+        "quiz_1_feedback_1": {},
+        "quiz_1_option_2_text": {},
+        "quiz_1_feedback_2": {},
+        "quiz_1_option_3_text": {},
+        "quiz_1_feedback_3": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "¡Ahora es tu turno!\n\nHabla con @fields.child_name sobre algo que esté aprendiendo en la escuela. Pregúntale qué le ha gustado o qué le ha parecido interesante.\n\n\nSi compartes la crianza con alguien más, cuéntale lo que conversaron para que también pueda mantenerse al tanto. 👐"
+        },
+        "quiz_1_question": {
+          "eng": "¿Puedes hacerlo esta semana?"
+        },
+        "quiz_1_option_1_text": {
+          "eng": "Sí"
+        },
+        "quiz_1_feedback_1": {
+          "eng": "¡Excelente! 🎉\n\nDeja que @fields.child_name te muestre lo que está aprendiendo y acompáñale mientras lo practica. ¡Tal vez también aprendas algo nuevo!"
+        },
+        "quiz_1_option_2_text": {
+          "eng": "Lo intentaré"
+        },
+        "quiz_1_feedback_2": {
+          "eng": "¡Muy bien! Unos cuantos minutos pueden ser suficientes.🙌\n\nDeja que @fields.child_name te muestre lo que está aprendiendo y acompáñale mientras lo practica. ¡Tal vez también aprendas algo nuevo!"
+        },
+        "quiz_1_option_3_text": {
+          "eng": "No"
+        },
+        "quiz_1_feedback_3": {
+          "eng": "¡Lo entiendo! 😊\n\nPlaticarlo un par de minutos durante la comida o algún trayecto puede hacer una gran diferencia. ¡Tal vez te sorprenda lo que te cuenta!"
+        }
+      },
+      "quiz_1_question": "¿Puedes hacerlo esta semana?",
+      "quiz_1_option_1_text": "Sí",
+      "quiz_1_feedback_1": "¡Excelente! 🎉\n\nDeja que @fields.child_name te muestre lo que está aprendiendo y acompáñale mientras lo practica. ¡Tal vez también aprendas algo nuevo!",
+      "quiz_1_option_2_text": "Lo intentaré",
+      "quiz_1_feedback_2": "¡Muy bien! Unos cuantos minutos pueden ser suficientes.🙌\n\nDeja que @fields.child_name te muestre lo que está aprendiendo y acompáñale mientras lo practica. ¡Tal vez también aprendas algo nuevo!",
+      "quiz_1_option_3_text": "No",
+      "quiz_1_feedback_3": "¡Lo entiendo! 😊\n\nPlaticarlo un par de minutos durante la comida o algún trayecto puede hacer una gran diferencia. ¡Tal vez te sorprenda lo que te cuenta!"
+    }
+  ],
+  "_source": {
+    "name": "modules_mx",
+    "path": "MX modules - learn (44 - 64).xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/1IqfQ4wjAXs-D2eT6VlDhz_yoVAyOVKvmRgiDZLpapoI"
+  },
+  "_metadata": {
+    "nested": {
+      "type": "boolean"
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "flow_type": "data_list",
+  "flow_name": "anxiety_t_articles",
+  "data_list_name": "anxiety_t_articles",
+  "status": "released",
+  "flow_subtype": "modules_anxiety_t",
+  "module": "anxiety_t",
+  "rows": [
+    {
+      "id": "@default",
+      "nested": false
+    },
+    {
+      "id": "intro_1",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Este módulo trata sobre cómo acompañar a @fields.child_name si llegara a **sentir ansiedad**.\n\n\nTodas las personas sentimos nervios de vez en cuando. Tal vez @fields.child_name los sienta antes de un examen, ante una situación nueva o cuando algo le preocupa.\n\n\nPero si los nervios duran mucho tiempo, se vuelven difíciles de manejar o empiezan a afectar su día a día, puede tratarse de ansiedad. En esos casos, @fields.child_name podría necesitar más apoyo. 💙"
+    },
+    {
+      "id": "intro_2",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Aquí exploraremos algunas estrategias para reconocer las señales de ansiedad, saber qué hacer cuando aparecen y acompañar a @fields.child_name cuando necesite apoyo. 🌿"
+    },
+    {
+      "id": "intro_3",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Antes de empezar, reflexionemos un momento📝",
+      "quiz_1_question::eng": "Verdadero o falso: La ansiedad es algo que sienten principalmente las personas adultas, pero en la adolescencia no es común.",
+      "quiz_1_option_1_text::eng": "Verdadero",
+      "quiz_1_feedback_1::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nLa ansiedad puede aparecer a cualquier edad. @fields.child_name puede sentirla por algo de la escuela, sus amistades, un cambio o alguna situación que le preocupa.\n\n\nSentir ansiedad es normal y hablar sobre lo que siente puede ayudarle a regularla.",
+      "quiz_1_option_2_text::eng": "Falso",
+      "quiz_1_feedback_2::eng": "🎉 ¡Tienes razón!\n\nLa ansiedad puede aparecer a cualquier edad. @fields.child_name puede sentirla por algo de la escuela, sus amistades, un cambio o alguna situación que le preocupa.\n\n\nSentir ansiedad es normal y hablar sobre lo que siente puede ayudarle a regularla."
+    },
+    {
+      "id": "intro_4",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "¡Una pregunta más!",
+      "quiz_1_question::eng": "Verdadero o falso: Si @fields.child_name siente ansiedad, no hay nada que puedas hacer.",
+      "quiz_1_option_1_text::eng": "Verdadero",
+      "quiz_1_feedback_1::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nNo necesitas resolver todo lo que siente @fields.child_name, pero sí puedes escuchar lo que le preocupa y ayudarle a probar formas de regular su ansiedad.\n\n\nEn algunos casos, también podría necesitar el apoyo de otras personas en las que confíe o de profesionales.",
+      "quiz_1_option_2_text::eng": "Falso",
+      "quiz_1_feedback_2::eng": "🎉 ¡Tienes razón!\n\nNo necesitas resolver todo lo que siente @fields.child_name, pero sí puedes escuchar lo que le preocupa y ayudarle a probar formas de regular su ansiedad.\n\n\nEn algunos casos, también podría necesitar el apoyo de otras personas en las que confíe o de profesionales."
+    },
+    {
+      "id": "intro_5",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "¡Última pregunta!",
+      "quiz_1_question::eng": "Verdadero o falso: Si @fields.child_name siente ansiedad por una situación, debería evitarla para dejar de sentir preocupación.",
+      "quiz_1_option_1_text::eng": "Verdadero",
+      "quiz_1_feedback_1::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nEvitar una situación puede hacer que @fields.child_name se sienta mejor por un momento, pero no soluciona el problema de fondo.\n\n\nHablar sobre lo que le preocupa y pensar cómo enfrentar la situación poco a poco puede ayudarle a regular la ansiedad.",
+      "quiz_1_option_2_text::eng": "Falso",
+      "quiz_1_feedback_2::eng": "🎉 ¡Tienes razón!\n\nEvitar una situación puede hacer que @fields.child_name se sienta mejor por un momento, pero no soluciona el problema de fondo.\n\n\nHablar sobre lo que le preocupa y pensar cómo enfrentar la situación poco a poco puede ayudarle a regular la ansiedad."
+    },
+    {
+      "id": "explore_1",
+      "category_id": "explore",
+      "text_1_facilitator::eng": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes ayudar a @fields.child_name a manejar la ansiedad.\n\nEn este video te compartimos cinco estrategias recomendadas por especialistas:\n\n1️⃣ NOTA LAS SEÑALES\n2️⃣ USA TUS SENTIDOS\n3️⃣ REVISA TUS PENSAMIENTOS\n4️⃣ RESUELVE PROBLEMAS\n5️⃣ PIDE AYUDA",
+      "media_type": "youtube"
+    },
+    {
+      "id": "explore_2",
+      "category_id": "explore",
+      "text_1_facilitator::eng": "Veamos cómo @data.characters.f1_madre.name usa estas estrategias en la práctica:",
+      "image_asset": "images/comic/wellbeing/anxiety/anxiety_t_1.svg",
+      "text_2::eng": "@data.characters.f1_hija_16.name se siente frustrada y nerviosa por una exposición que tiene mañana.",
+      "character_1_id": "f1_madre",
+      "character_1_text::eng": "Llevas un buen rato con esa exposición, ¿quieres que te ayude en algo?",
+      "character_2_id": "f1_hija_16",
+      "character_2_text::eng": "No, ya no quiero hacerla y mañana no voy a ir a la escuela."
+    },
+    {
+      "id": "explore_3",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/anxiety/anxiety_t_1.svg",
+      "character_1_id": "f1_madre",
+      "character_1_text::eng": "¿Qué pasó?",
+      "character_2_id": "f1_hija_16",
+      "character_2_text::eng": "No me sale. Cada vez que empiezo se me olvida todo. Imagínate mañana, enfrente de todo el salón."
+    },
+    {
+      "id": "explore_4",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/anxiety/anxiety_t_2.svg",
+      "text_2::eng": "Observa cómo @data.characters.f1_madre.name escucha lo que preocupa a @data.characters.f1_hija_16.name y le propone probar algo para bajar los nervios.",
+      "character_1_id": "f1_madre",
+      "character_1_text::eng": "Parece que estás muy preocupada por cometer algún error…",
+      "character_2_id": "f1_hija_16",
+      "character_2_text::eng": "Sí. Y que luego se rían o que alguien grabe y lo mande al grupo. Mejor no voy.",
+      "character_3_id": "f1_madre",
+      "character_3_text::eng": "Entiendo que quieras evitar ese mal momento. Pero antes de decidir qué hacer mañana, ¿qué tal si probamos algo para bajar un poco estos nervios?"
+    },
+    {
+      "id": "explore_5",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/anxiety/anxiety_t_3.svg",
+      "text_2::eng": "Fíjate cómo @data.characters.f1_madre.name hace con @data.characters.f1_hija_16.name una actividad con los sentidos para que se sienta más tranquila.",
+      "character_1_id": "f1_hija_16",
+      "character_1_text::eng": "¿Ahorita? Nooo.",
+      "character_2_id": "f1_madre",
+      "character_2_text::eng": "Sí, ándale. Yo lo hago contigo. Mira a tu alrededor y dime cinco cosas que ves.",
+      "character_3_id": "f1_hija_16",
+      "character_3_text::eng": "Bueno... mi mochila, la compu, el vaso, mis tenis y el cargador."
+    },
+    {
+      "id": "explore_6",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/anxiety/anxiety_t_3.svg",
+      "character_1_id": "f1_madre",
+      "character_1_text::eng": "Ahora cuatro cosas que puedas tocar.",
+      "character_2_id": "f1_hija_16",
+      "character_2_text::eng": "La silla, mi sudadera, la mesa... y el celular.",
+      "character_3_id": "f1_madre",
+      "character_3_text::eng": "Tres cosas que escuches."
+    },
+    {
+      "id": "explore_7",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/anxiety/anxiety_t_3.svg",
+      "character_1_id": "f1_hija_16",
+      "character_1_text::eng": "La tele en el otro cuarto, los coches y el perro de al lado.",
+      "character_2_id": "f1_madre",
+      "character_2_text::eng": "Dos cosas que huelas.",
+      "character_3_id": "f1_hija_16",
+      "character_3_text::eng": "Tu café... y lo que estás cocinando."
+    },
+    {
+      "id": "explore_8",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/anxiety/anxiety_t_3.svg",
+      "character_1_id": "f1_madre",
+      "character_1_text::eng": "Y una cosa que saborees.",
+      "character_2_id": "f1_hija_16",
+      "character_2_text::eng": "Mi chicle."
+    },
+    {
+      "id": "explore_9",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/anxiety/anxiety_t_4.svg",
+      "text_2::eng": "@data.characters.f1_madre.name le recuerda cómo calmarse si vuelve a sentir nervios y le pregunta qué más podría ayudarle a prepararse.",
+      "character_1_id": "f1_madre",
+      "character_1_text::eng": "¿Cómo estás ahora?",
+      "character_2_id": "f1_hija_16",
+      "character_2_text::eng": "Más tranquila, pero sigo pensando que mañana me voy a quedar en blanco.",
+      "character_3_id": "f1_madre",
+      "character_3_text::eng": "Si mañana vuelves a sentir muchos nervios, puedes hacer esta misma estrategia antes de pasar a presentar. ¿Qué más podría ayudarte?"
+    },
+    {
+      "id": "explore_10",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/anxiety/anxiety_t_5.svg",
+      "text_2::eng": "@data.characters.f1_madre.name le ofrece a @data.characters.f1_hija_16.name practicar con ella antes de la exposición.",
+      "character_1_id": "f1_hija_16",
+      "character_1_text::eng": "Podría llevar unas tarjetas. La maestra dijo que podíamos usarlas.",
+      "character_2_id": "f1_madre",
+      "character_2_text::eng": "Me parece bien. ¿Quieres practicar conmigo?",
+      "character_3_id": "f1_hija_16",
+      "character_3_text::eng": "Sí, gracias. Si me trabo, vuelvo a empezar."
+    },
+    {
+      "id": "practical_tips_1",
+      "category_id": "practical_tips",
+      "text_1_facilitator::eng": "Recordemos las estrategias que pueden ayudarles si tú o @fields.child_name sienten ansiedad.⭐",
+      "section_1_title::eng": "NOTA LAS SEÑALES",
+      "section_1_icon_asset": "images/icons/OBSERVA.png",
+      "section_1_text::eng": "Fíjate si la ansiedad dura mucho tiempo, se vuelve muy intensa o empieza a afectar las actividades cotidianas.",
+      "section_2_title::eng": "USA TUS SENTIDOS",
+      "section_2_icon_asset": "images/icons/CALMA.png",
+      "section_2_text::eng": "Usen la actividad 5-4-3-2-1 para llevar la atención a lo que pueden ver, tocar, escuchar, oler y saborear.",
+      "section_3_title::eng": "REVISA TUS PENSAMIENTOS",
+      "section_3_icon_asset": "images/icons/MENTE.png",
+      "section_3_text::eng": "Pregúntense qué está causando la preocupación, si lo que piensan les ayuda y si hay algo que puedan hacer.",
+      "section_4_title::eng": "RESUELVE PROBLEMAS",
+      "section_4_icon_asset": "images/icons/SOLUCIONES.png",
+      "section_4_text::eng": "Si algo le genera ansiedad a @fields.child_name, ayúdale a pensar en opciones y probar qué le funciona.",
+      "section_5_title::eng": "PIDE AYUDA",
+      "section_5_icon_asset": "images/icons/PIDE_AYUDA.png",
+      "section_5_text::eng": "Si la ansiedad continúa o afecta su vida cotidiana, busca apoyo. Si hay más personas a cargo del cuidado, pueden compartir el acompañamiento."
+    },
+    {
+      "id": "home_activity_1",
+      "category_id": "home_activity",
+      "text_1_facilitator::eng": "¡Ahora es tu turno!\n\nEsta semana, ayuda a @fields.child_name a aprender la técnica 5-4-3-2-1 en un momento de calma. Practiquen los pasos para que sepan cómo usarlos cuando sientan ansiedad. 😊",
+      "text_2::eng": "Después, pregúntale: “¿Cómo te sientes ahora?” y hablen sobre cuándo podría ser útil esta técnica. ¡También puedes compartirle cómo te sientes!",
+      "quiz_1_question::eng": "¿Puedes hacerlo esta semana?",
+      "quiz_1_option_1_text::eng": "Sí",
+      "quiz_1_feedback_1::eng": "¡Excelente! 🎉\n\nPracticar juntos puede ayudarles a recordar los pasos cuando sientan ansiedad.\n\n\nRecuerda, a cada persona le pueden funcionar estrategias diferentes.",
+      "quiz_1_option_2_text::eng": "Lo intentaré",
+      "quiz_1_feedback_2::eng": "¡Muy bien! 💡\n\nBusca un momento tranquilo para probar la técnica junto con @fields.child_name. Solo necesitan unos minutos.",
+      "quiz_1_option_3_text::eng": "No",
+      "quiz_1_feedback_3::eng": "¡Lo entiendo! 😊\n\nPuedes empezar probando la técnica por tu cuenta. Cuando @fields.child_name tenga interés, puedes invitarle a practicarla contigo."
+    }
+  ]
+}

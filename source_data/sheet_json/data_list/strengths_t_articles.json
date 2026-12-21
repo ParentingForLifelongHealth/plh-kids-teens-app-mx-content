@@ -1,0 +1,170 @@
+{
+  "flow_type": "data_list",
+  "flow_name": "strengths_t_articles",
+  "data_list_name": "strengths_t_articles",
+  "status": "released",
+  "flow_subtype": "modules_strengths_t",
+  "module": "strengths_t",
+  "rows": [
+    {
+      "id": "@default",
+      "nested": false
+    },
+    {
+      "id": "intro_1",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "En este módulo explorarás cómo **reconocer lo bueno en ti y en @fields.child_name**. \n\n\nLas fortalezas son las cualidades positivas que tenemos y que nos ayudan a enfrentar retos, aprender cosas nuevas y superar momentos difíciles.\n\n\nTodas las personas tenemos fortalezas diferentes, como la curiosidad, la valentía o la amabilidad, que pueden ayudarnos en momentos difíciles. 🌟"
+    },
+    {
+      "id": "intro_2",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Aquí aprenderás a notar tus fortalezas y las de @fields.child_name, y a ponerlas en práctica en su día a día. 🙌"
+    },
+    {
+      "id": "intro_3",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Antes de empezar, reflexionemos un momento📝",
+      "text_2::eng": "Imagina esta situación: Durante una tormenta, se va la luz en casa. @fields.child_name comienza a preguntar por qué pasa esto y cómo se arregla.\n",
+      "quiz_1_question::eng": "¿Qué podrías decirle para reconocer su curiosidad?",
+      "quiz_1_option_1_text::eng": "“Ya no hagas tantas preguntas. Solo se fue la luz”",
+      "quiz_1_feedback_1::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nLa curiosidad es querer aprender y entender cosas nuevas.\n\n\nCuando reconoces las preguntas de @fields.child_name, le muestras que su interés por aprender es valioso, incluso cuando no tienes todas las respuestas.",
+      "quiz_1_option_2_text::eng": "“¡Qué buenas preguntas! Me gusta que quieras entender”",
+      "quiz_1_feedback_2::eng": "🎉 ¡Muy bien!\n\nLa curiosidad es querer aprender y entender cosas nuevas.\n\n\nCuando reconoces las preguntas de @fields.child_name, le muestras que su interés por aprender es valioso, incluso cuando no tienes todas las respuestas.",
+      "quiz_1_option_3_text::eng": "“No te preocupes, pronto regresará la luz”",
+      "quiz_1_feedback_3::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nLa curiosidad es querer aprender y entender cosas nuevas.\n\n\nCuando reconoces las preguntas de @fields.child_name, le muestras que su interés por aprender es valioso, incluso cuando no tienes todas las respuestas."
+    },
+    {
+      "id": "intro_4",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "¡Una pregunta más!",
+      "text_2::eng": "Imagina esta situación: Necesitas hablar con una persona de la escuela de @fields.child_name sobre un problema. Aunque sientes nervios, decides hacerlo.",
+      "quiz_1_question::eng": "¿Qué podrías decirte para reconocer tu valentía?",
+      "quiz_1_option_1_text::eng": "“Aunque me dieron nervios, ¡me animé a decirle lo que pensaba!”",
+      "quiz_1_feedback_1::eng": "🎉 ¡Muy bien!\n\nSer valiente no significa no sentir miedo o nervios, sino animarte a hacer algo importante a pesar de ellos.\n\n\nReconocer que pudiste hacer algo, aunque sentías miedo, puede ayudarte a recordar que tienes esa fortaleza cuando enfrentes otras situaciones difíciles.",
+      "quiz_1_option_2_text::eng": "“Era mi obligación, no hice nada especial”",
+      "quiz_1_feedback_2::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nA veces no reconocemos nuestra valentía porque pensamos que solo hicimos lo que teníamos que hacer. \n\nSer valiente también significa animarnos a hacer algo importante, aunque sintamos miedo o nervios. \n\nY reconocer esa fortaleza nos ayuda a recordar que podemos usarla en otras situaciones difíciles.",
+      "quiz_1_option_3_text::eng": "“No debí sentir tantos nervios”",
+      "quiz_1_feedback_3::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nSer valiente no significa no sentir miedo o nervios, sino animarte a hacer algo importante a pesar de ellos.\n\nReconocer que pudiste hacer algo, aunque sentías miedo, puede ayudarte a recordar que tienes esa fortaleza. \n\nEsto servirá cuando enfrentes otras situaciones difíciles."
+    },
+    {
+      "id": "explore_1",
+      "category_id": "explore",
+      "text_1_facilitator::eng": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes reconocer tus fortalezas y las de @fields.child_name, y aprender a usarlas en momentos difíciles.\n\nEn este video te compartimos cuatro estrategias recomendadas por especialistas:\n\n1️⃣ OBSERVA\n2️⃣ CELEBRA\n3️⃣ RECUERDA\n4️⃣ VALORA",
+      "media_type": "youtube"
+    },
+    {
+      "id": "explore_2",
+      "category_id": "explore",
+      "text_1_facilitator::eng": "Veamos cómo @data.characters.f3_padre.name usa estas estrategias en la práctica:",
+      "image_asset": "images/comic/learn/strengths/strengths_yc_1.svg",
+      "text_2::eng": "@data.characters.f3_hija_7.name está intentando resolver un problema.",
+      "character_1_id": "f3_hija_7",
+      "character_1_text::eng": "¡No puedo cerrar mi chamarra! ¡Ya lo intenté muchas veces!",
+      "character_2_id": "f3_padre",
+      "character_2_text::eng": "A ver, @data.characters.f3_hija_7.name. ¿Quieres que te ayude?"
+    },
+    {
+      "id": "explore_3",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/strengths/strengths_yc_1.svg",
+      "text_2::eng": "Mira cómo su hermano @data.characters.f3_hijo_14.name encuentra una manera de orientarla.",
+      "character_1_id": "f3_hija_7",
+      "character_1_text::eng": "¡Espera! Voy a intentarlo otra vez, más despacio.",
+      "character_2_id": "f3_hijo_14",
+      "character_2_text::eng": "Creo que se atoró con la tela. Mira, si la separas un poquito…"
+    },
+    {
+      "id": "explore_4",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/strengths/strengths_yc_2.svg",
+      "text_2::eng": "@data.characters.f3_padre.name aprovecha esa situación para celebrar las fortalezas de @data.characters.f3_hija_7.name y @data.characters.f3_hijo_14.name. Así les ayuda a reconocer sus propias capacidades.",
+      "character_1_id": "f3_hija_7",
+      "character_1_text::eng": "¡Ya pude!",
+      "character_2_id": "f3_padre",
+      "character_2_text::eng": "¡Lo lograste! Aunque te costó trabajo, seguiste intentando. ¡Fuiste muy perseverante!",
+      "character_3_id": "f3_hija_7",
+      "character_3_text::eng": "¡Sí! Lo hice más despacito."
+    },
+    {
+      "id": "explore_5",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/strengths/strengths_yc_2.svg",
+      "character_1_id": "f3_padre",
+      "character_1_text::eng": "Y tú encontraste una forma de ayudarle sin hacerlo por ella. ¡Tuviste mucha paciencia!",
+      "character_2_id": "f3_hijo_14",
+      "character_2_text::eng": "Es que a mí también me pasa con mi chamarra."
+    },
+    {
+      "id": "explore_6",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/strengths/strengths_yc_3.svg",
+      "text_2::eng": "Fíjate cómo @data.characters.f3_padre.name le recuerda a @data.characters.f3_hija_7.name una fortaleza que ya demostró antes y le ayuda a pensar cómo usarla en una situación nueva.",
+      "character_1_id": "f3_hija_7",
+      "character_1_text::eng": "Quiero llevar mi bici, pero todavía me cuesta dar las vueltas.",
+      "character_2_id": "f3_padre",
+      "character_2_text::eng": "¿Te acuerdas de cómo seguiste intentando con tu chamarra hasta que encontraste la manera?",
+      "character_3_id": "f3_hija_7",
+      "character_3_text::eng": "¡Sí!"
+    },
+    {
+      "id": "explore_7",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/strengths/strengths_yc_3.svg",
+      "character_1_id": "f3_padre",
+      "character_1_text::eng": "Esa determinación también puede ayudarte a practicar con tu bicicleta. Podemos ir poco a poco.",
+      "character_2_id": "f3_hijo_14",
+      "character_2_text::eng": "Y yo puedo acompañarte un rato.",
+      "character_3_id": "f3_hija_7",
+      "character_3_text::eng": "¡Bueno, vamos!"
+    },
+    {
+      "id": "explore_8",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/strengths/strengths_yc_4.svg",
+      "text_2::eng": "@data.characters.f3_padre.name también valora sus propias fortalezas y las comparte con @data.characters.f3_hija_7.name y @data.characters.f3_hijo_14.name. Así les muestra que todas las personas tienen cualidades diferentes que vale la pena reconocer.",
+      "character_1_id": "f3_hijo_14",
+      "character_1_text::eng": "Papá, ¿cómo encontraste este parque? Nunca habíamos venido.",
+      "character_2_id": "f3_padre",
+      "character_2_text::eng": "Me gusta buscar lugares nuevos para conocer. ¡Creo que una de mis fortalezas es la curiosidad!"
+    },
+    {
+      "id": "explore_9",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/strengths/strengths_yc_4.svg",
+      "character_1_id": "f3_hijo_14",
+      "character_1_text::eng": "A mí me gusta más inventar cosas que explorar lugares.",
+      "character_2_id": "f3_padre",
+      "character_2_text::eng": "Y esa creatividad también es una fortaleza. Cada quien tiene las suyas."
+    },
+    {
+      "id": "practical_tips_1",
+      "category_id": "practical_tips",
+      "text_1_facilitator::eng": "Recordemos las estrategias para reconocer tus fortalezas y las de @fields.child_name.⭐",
+      "section_1_title::eng": "OBSERVA",
+      "section_1_icon_asset": "images/icons/OBSERVA.png",
+      "section_1_text::eng": "Presta atención a las cosas que tú y @fields.child_name hacen con frecuencia. Por ejemplo, hacer preguntas para aprender algo nuevo, buscar soluciones o preocuparse por otras personas.\n\n\nEstas acciones pueden ayudarte a descubrir fortalezas como la curiosidad, la creatividad o la amabilidad.",
+      "section_2_title::eng": "CELEBRA",
+      "section_2_icon_asset": "images/icons/CELEBRA.png",
+      "section_2_text::eng": "Cuando identifiques una fortaleza en @fields.child_name, menciona lo que hizo y la cualidad que demostró. Por ejemplo: “Vi que seguiste intentando aunque te costó trabajo. ¡Eso demuestra tu constancia!”.\n\n\nAsí le ayudas a reconocer sus fortalezas a través de acciones concretas.",
+      "section_3_title::eng": "RECUERDA",
+      "section_3_icon_asset": "images/icons/REFLEXIONA.png",
+      "section_3_text::eng": "Cuando tú o @fields.child_name enfrenten un nuevo reto, recuerden alguna ocasión en la que hayan usado una de sus fortalezas. Pregúntense: “¿Qué fortaleza me ayudó antes?”.\n\n\nEsto puede ayudarles a encontrar maneras de enfrentar nuevas situaciones.",
+      "section_4_title::eng": "VALORA",
+      "section_4_icon_asset": "images/icons/LOGROS.png",
+      "section_4_text::eng": "Reconoce también tus propias fortalezas y date crédito por las cosas que haces bien, aunque te parezcan algo común.\n\n\nPuedes compartirlas en voz alta con @fields.child_name. Así le muestras que todas las personas tenemos fortalezas diferentes y que vale la pena reconocerlas."
+    },
+    {
+      "id": "home_activity_1",
+      "category_id": "home_activity",
+      "text_1_facilitator::eng": "¡Ahora es tu turno!\n\nEsta semana, presta atención a una fortaleza de @fields.child_name, como la curiosidad, la valentía o la amabilidad.\n\n\nCuando la identifiques, dile qué hizo y qué fortaleza demostró. No necesitas decir mucho: una frase sencilla es suficiente.👏",
+      "text_2::eng": "Por ejemplo: “Vi que compartiste tus cosas sin que nadie te lo pidiera. ¡Eso fue muy amable de tu parte!”",
+      "quiz_1_question::eng": "¿Puedes intentarlo esta semana?",
+      "quiz_1_option_1_text::eng": "Sí",
+      "quiz_1_feedback_1::eng": "¡Muy bien! 🎉\n\nRecuerda mencionar primero lo que hizo @fields.child_name y después la fortaleza que demostró.\n\n\nNo necesitas exagerar ni hacer un gran festejo. Lo importante es reconocer sus acciones.",
+      "quiz_1_option_2_text::eng": "Lo intentaré",
+      "quiz_1_feedback_2::eng": "¡Bien! 💡\n\nPresta atención a las pequeñas acciones de @fields.child_name durante la semana.\n\n\nCuando notes una fortaleza, busca un momento para mencionarla con una frase sencilla.",
+      "quiz_1_option_3_text::eng": "No",
+      "quiz_1_feedback_3::eng": "¡Lo entiendo! 💛\n\nPuedes empezar observando algo que @fields.child_name haga varias veces durante la semana.\n\n\nCuando te sientas con confianza, intenta decirle qué fortaleza reconociste en esa acción."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "flow_type": "data_list",
+  "flow_name": "play_yc_articles",
+  "data_list_name": "play_yc_articles",
+  "status": "released",
+  "flow_subtype": "modules_play_yc",
+  "module": "play_yc",
+  "rows": [
+    {
+      "id": "@default",
+      "nested": false
+    },
+    {
+      "id": "intro_1",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Este módulo trata sobre cómo ayudar a @fields.child_name a **aprender y desarrollarse a través del juego**.\n\n\nAdemás de ser divertido, jugar le ayuda a desarrollar su imaginación, su creatividad, su capacidad para resolver problemas y su forma de llevarse con otras personas.\n\n\nProbar juegos nuevos, inventar historias o explorar el mundo a su alrededor son solo algunas maneras en que puedes ayudarle. 🎨"
+    },
+    {
+      "id": "intro_2",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Aquí exploraremos cómo aprovechar al máximo esos momentos de juego para apoyar el aprendizaje de @fields.child_name. 🧸"
+    },
+    {
+      "id": "intro_3",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Antes de empezar, reflexionemos un momento📝",
+      "quiz_1_question::eng": "Verdadero o falso: @fields.child_name aprenderá mejor si le doy muchas instrucciones durante el juego.",
+      "quiz_1_option_1_text::eng": "Verdadero",
+      "quiz_1_feedback_1::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nLas niñas y los niños tienen curiosidad por naturaleza. Crear oportunidades para que @fields.child_name explore y guíe el juego, en vez de darle muchas instrucciones, es una de las mejores formas de apoyar su aprendizaje.",
+      "quiz_1_option_2_text::eng": "Falso",
+      "quiz_1_feedback_2::eng": "🎉 ¡Tienes razón!\n\nLas niñas y los niños son creativos por naturaleza. Buscar oportunidades para que @fields.child_name explore y guíe el juego, en vez de darle muchas instrucciones, es una de las mejores formas de apoyar su aprendizaje."
+    },
+    {
+      "id": "intro_4",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "¡Una pregunta más!",
+      "quiz_1_question::eng": "Verdadero o falso: Si mi hija prefiere los juegos tranquilos y mi hijo los juegos activos, es por su género y yo no puedo hacer mucho al respecto.",
+      "quiz_1_option_1_text::eng": "Verdadero",
+      "quiz_1_feedback_1::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nLo que parece algo que “solo las niñas” o “solo los niños” hacen suele ser resultado de lo que animamos o corregimos, a veces sin darnos cuenta.\n\n\nCuando dejamos que elijan con libertad y no les decimos qué “deberían” jugar, ayudamos a que descubran lo que de verdad les interesa.",
+      "quiz_1_option_2_text::eng": "Falso",
+      "quiz_1_feedback_2::eng": "🎉 ¡Tienes razón!\n\nLo que parece algo que “solo las niñas” o “solo los niños” hacen suele ser resultado de lo que animamos o corregimos, a veces sin darnos cuenta.\n\n\nCuando dejamos que elijan con libertad y no les decimos qué “deberían” jugar, ayudamos a que descubran lo que de verdad les interesa."
+    },
+    {
+      "id": "explore_1",
+      "category_id": "explore",
+      "text_1_facilitator::eng": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes aprovechar los momentos de juego para apoyar el aprendizaje de @fields.child_name.\n\nEn este video te compartimos dos estrategias recomendadas por especialistas:\n\n1️⃣ ACTÍVATE\n2️⃣ IMPULSA SU CREATIVIDAD",
+      "media_type": "youtube"
+    },
+    {
+      "id": "explore_2",
+      "category_id": "explore",
+      "text_1_facilitator::eng": "Veamos cómo @data.characters.f3_padre.name y @data.characters.f3_madre.name usan estas estrategias en la práctica:",
+      "image_asset": "images/comic/develop/play/play_yc_1.svg",
+      "text_2::eng": "@data.characters.f3_padre.name se está preparando para jugar con @data.characters.f3_hijo_4.name durante su tiempo para conectar.",
+      "character_1_id": "f3_hijo_4",
+      "character_1_text::eng": "¿Jugamos a la casita?",
+      "character_2_id": "f3_padre",
+      "character_2_text::eng": "¡Me encanta esa idea! ¿Cómo jugamos?",
+      "character_3_id": "f3_hijo_4",
+      "character_3_text::eng": "Yo soy el papá que cocina, mamá es la que llega del trabajo, ¡y tú eres mi hijo y me ayudas en la cocina!"
+    },
+    {
+      "id": "explore_3",
+      "category_id": "explore",
+      "image_asset": "images/comic/develop/play/play_yc_2.svg",
+      "text_2::eng": "@data.characters.f3_padre.name le da espacio a @data.characters.f3_hijo_4.name para usar su creatividad, en vez de darle instrucciones o decirle a qué jugar.",
+      "character_1_id": "f3_hijo_4",
+      "character_1_text::eng": "Vamos a cocinar sopa de piedras, como en el cuento.",
+      "character_2_id": "f3_padre",
+      "character_2_text::eng": "¡Muy bien! Yo no me sé esa receta, ¿qué hago primero?",
+      "character_3_id": "f3_hijo_4",
+      "character_3_text::eng": "Tú me ayudas a picar estas verduras, yo voy a irlas poniendo en la olla."
+    },
+    {
+      "id": "explore_4",
+      "category_id": "explore",
+      "image_asset": "images/comic/develop/play/play_yc_3.svg",
+      "text_2::eng": "Mira cómo tanto @data.characters.f3_madre.name como @data.characters.f3_padre.name aprovechan ese momento para jugar con @data.characters.f3_hijo_4.name.",
+      "character_1_id": "f3_madre",
+      "character_1_text::eng": "¡Ya llegué a casa! ¿Qué huele tan rico?",
+      "character_2_id": "f3_hijo_4",
+      "character_2_text::eng": "¡Es la sopa de piedras! La estamos cocinando juntos.",
+      "character_3_id": "f3_padre",
+      "character_3_text::eng": "¡Estoy aprendiendo mucho del chef!"
+    },
+    {
+      "id": "explore_5",
+      "category_id": "explore",
+      "image_asset": "images/comic/develop/play/play_yc_4.svg",
+      "text_2::eng": "Al jugar con @data.characters.f3_hijo_4.name, @data.characters.f3_madre.name y @data.characters.f3_padre.name también usan su propia creatividad.",
+      "character_1_id": "f3_madre",
+      "character_1_text::eng": "¿Puedo probarla?",
+      "character_2_id": "f3_hijo_4",
+      "character_2_text::eng": "¡Todavía no! Falta que la pruebe el ayudante.",
+      "character_3_id": "f3_padre",
+      "character_3_text::eng": "Mmm... ¡le falta sal!"
+    },
+    {
+      "id": "explore_6",
+      "category_id": "explore",
+      "image_asset": "images/comic/develop/play/play_yc_5.svg",
+      "text_2::eng": "@data.characters.f3_madre.name y @data.characters.f3_padre.name reconocen las ideas de @data.characters.f3_hijo_4.name para animarlo a seguir jugando.",
+      "character_1_id": "f3_hijo_4",
+      "character_1_text::eng": "¡Listo! Ahora sí, mamá, ya puedes probar.",
+      "character_2_id": "f3_madre",
+      "character_2_text::eng": "¡Está deliciosa! Gracias a los dos cocineros.",
+      "character_3_id": "f3_padre",
+      "character_3_text::eng": "¡Gracias al chef que tuvo muy buenas ideas!"
+    },
+    {
+      "id": "practical_tips_1",
+      "category_id": "practical_tips",
+      "text_1_facilitator::eng": "Recordemos las estrategias para aprovechar los momentos de juego y apoyar el aprendizaje de @fields.child_name.⭐",
+      "section_1_title::eng": "ACTÍVATE",
+      "section_1_icon_asset": "images/icons/JUEGA.png",
+      "section_1_text::eng": "Asegúrate de que tenga espacios para jugar durante el día e incluye el juego en su tiempo para conectar.\n\n\nJugar contribuye a mejorar su salud física y mental, y le ayuda a aprender cosas nuevas. Recuerda tomar en cuenta sus intereses y dejarle seguir su curiosidad.",
+      "section_2_title::eng": "IMPULSA SU CREATIVIDAD",
+      "section_2_icon_asset": "images/icons/CREA.png",
+      "section_2_text::eng": "Sigue sus intereses, incluso si no siempre encajan con lo que esperas por su edad o género.\n\n\nDejarle explorar y usar su creatividad es una de las mejores formas de apoyar su aprendizaje. Todos los juegos le ayudan a aprender algo."
+    },
+    {
+      "id": "home_activity_1",
+      "category_id": "home_activity",
+      "text_1_facilitator::eng": "¡Ahora es tu turno!\n\nDurante tu tiempo para conectar con @fields.child_name, pon en práctica las estrategias que aprendiste para apoyar su aprendizaje a través del juego. 😊",
+      "text_2::eng": "Deja que @fields.child_name elija a qué jugar, sigue su iniciativa e impulsa su curiosidad y creatividad. ¡Recuerda que hasta los juegos más sencillos pueden ser grandes oportunidades para aprender!",
+      "quiz_1_question::eng": "¿Puedes hacerlo esta semana?",
+      "quiz_1_option_1_text::eng": "Sí",
+      "quiz_1_feedback_1::eng": "¡Excelente! 🎉\n\nDiviértanse siguiendo los intereses de @fields.child_name y descubriendo cosas nuevas juntos. ¡Recuerda incluir el tiempo para conectar en tu rutina diaria!",
+      "quiz_1_option_2_text::eng": "Lo intentaré",
+      "quiz_1_feedback_2::eng": "¡Muy bien! 💡\n\nNo necesitas juguetes ni actividades especiales. Solo sigue los intereses de @fields.child_name y disfruten jugar juntos, aunque sea unos minutos.",
+      "quiz_1_option_3_text::eng": "No",
+      "quiz_1_feedback_3::eng": "¡Lo entiendo! 😊\n\nSi hoy se te complica, busca un momento mañana. Incluso cinco minutos de tiempo para conectar pueden ser una gran oportunidad para jugar y aprender juntos."
+    }
+  ]
+}

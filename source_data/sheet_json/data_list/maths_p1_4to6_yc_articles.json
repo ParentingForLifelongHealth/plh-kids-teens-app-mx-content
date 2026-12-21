@@ -1,0 +1,135 @@
+{
+  "flow_type": "data_list",
+  "flow_name": "maths_p1_4to6_yc_articles",
+  "data_list_name": "maths_p1_4to6_yc_articles",
+  "status": "released",
+  "flow_subtype": "modules_maths_p1_4to6_yc",
+  "module": "maths_p1_4to6_yc",
+  "rows": [
+    {
+      "id": "@default",
+      "nested": false
+    },
+    {
+      "id": "intro_1",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Este módulo trata sobre cómo puedes ayudarle a @fields.child_name a aprender sobre **los números y las matemáticas**.\n\n\nLos números y las figuras geométricas están en todas partes. Empezar a reconocerlos le ayudará a fortalecer sus habilidades para las matemáticas. 🔢"
+    },
+    {
+      "id": "intro_2",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Aquí exploraremos algunas formas sencillas en que pueden practicar las matemáticas en su día a día, ¡sin que se sienta como una tarea! ✨"
+    },
+    {
+      "id": "intro_3",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "Antes de empezar, reflexionemos un momento📝",
+      "quiz_1_question::eng": "Selecciona la opción correcta: ¿Dónde puede aprender matemáticas @fields.child_name?",
+      "quiz_1_option_1_text::eng": "En la escuela",
+      "quiz_1_feedback_1::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nLas matemáticas están en todas partes, por lo que @fields.child_name puede practicarlas de muchas maneras y en cualquier momento.",
+      "quiz_1_option_2_text::eng": "Con sus amistades",
+      "quiz_1_feedback_2::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nLas matemáticas están en todas partes, por lo que @fields.child_name puede practicarlas de muchas maneras y en cualquier momento.",
+      "quiz_1_option_3_text::eng": "En casa",
+      "quiz_1_feedback_3::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nLas matemáticas están en todas partes, por lo que @fields.child_name puede practicarlas de muchas maneras y en cualquier momento.",
+      "quiz_1_option_4_text::eng": "En programas de televisión educativos",
+      "quiz_1_feedback_4::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nLas matemáticas están en todas partes, por lo que @fields.child_name puede practicarlas de muchas maneras y en cualquier momento.",
+      "quiz_1_option_5_text::eng": "Todas las anteriores",
+      "quiz_1_feedback_5::eng": "🎉 ¡Tienes razón!\n\nLas matemáticas están en todas partes, por lo que @fields.child_name puede practicarlas de muchas maneras y en cualquier momento."
+    },
+    {
+      "id": "intro_4",
+      "category_id": "intro",
+      "text_1_facilitator::eng": "¡Una pregunta más!",
+      "quiz_1_question::eng": "Verdadero o falso: Para ayudar a @fields.child_name con las matemáticas, necesito saber mucho sobre el tema.",
+      "quiz_1_option_1_text::eng": "Verdadero",
+      "quiz_1_feedback_1::eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nNo necesitas saberlo todo para ayudarle. A esta edad, lo que más ayuda es darle oportunidades para practicar y explorar.\n\n\nPor ejemplo, puedes usar cosas del día a día para contar, como frijoles, verduras o sus propios dedos.",
+      "quiz_1_option_2_text::eng": "Falso",
+      "quiz_1_feedback_2::eng": "🎉 ¡Tienes razón!\n\nNo necesitas saberlo todo para ayudarle. A esta edad, lo que más ayuda es darle oportunidades para practicar y explorar.\n\n\nPor ejemplo, puedes usar cosas del día a día para contar, como frijoles, verduras o sus propios dedos."
+    },
+    {
+      "id": "explore_1",
+      "category_id": "explore",
+      "text_1_facilitator::eng": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes ayudar a @fields.child_name a desarrollar sus habilidades matemáticas.\n\nEn este video te compartimos cuatro estrategias recomendadas por especialistas:\n\n1️⃣ CUENTA\n2️⃣ BUSCA NÚMEROS\n3️⃣ EXPLORA LAS FIGURAS\n4️⃣ ANIMA",
+      "media_type": "youtube"
+    },
+    {
+      "id": "explore_2",
+      "category_id": "explore",
+      "text_1_facilitator::eng": "Veamos cómo @data.characters.f3_madre.name usa estas estrategias en la práctica:",
+      "image_asset": "images/comic/learn/maths/maths_p1_4to6_yc_1.svg",
+      "text_2::eng": "@data.characters.f3_madre.name aprovecha una visita a la frutería para practicar matemáticas con @data.characters.f3_hijo_4.name.",
+      "character_1_id": "f3_madre",
+      "character_1_text::eng": "¡Ya llegamos! Vamos a contar los escalones mientras subimos.",
+      "character_2_id": "f3_hijo_4",
+      "character_2_text::eng": "¡Uno, dos, tres, cuatro, cinco! ¡Cinco escalones!",
+      "character_3_id": "f3_madre",
+      "character_3_text::eng": "¡Qué bien cuentas!"
+    },
+    {
+      "id": "explore_3",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/maths/maths_p1_4to6_yc_2.svg",
+      "text_2::eng": "Fíjate cómo @data.characters.f3_madre.name invita a @data.characters.f3_hijo_4.name a contar y pensar en las cantidades.",
+      "character_1_id": "f3_madre",
+      "character_1_text::eng": "Hoy vamos a comprar seis limones. Ya llevo cuatro, ¿me pasas los que faltan?",
+      "character_2_id": "f3_hijo_4",
+      "character_2_text::eng": "¡Sí! Cinco, seis.",
+      "character_3_id": "f3_madre",
+      "character_3_text::eng": "¡Gracias, @data.characters.f3_hijo_4.name! Cuatro y dos, dan seis limones."
+    },
+    {
+      "id": "explore_4",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/maths/maths_p1_4to6_yc_3.svg",
+      "text_2::eng": "En una situación cotidiana, también pueden explorar las figuras geométricas. Mira cómo @data.characters.f3_madre.name lo anima a buscarlas.",
+      "character_1_id": "f3_hijo_4",
+      "character_1_text::eng": "¡Mamá, mira! ¡Esas naranjas son redondas como los limones!",
+      "character_2_id": "f3_madre",
+      "character_2_text::eng": "¡Qué bien te fijaste! ¿Qué otras formas puedes encontrar en la tienda?",
+      "character_3_id": "f3_hijo_4",
+      "character_3_text::eng": "¡Las cajas son rectángulos! ¡Y ese letrero es un cuadrado!"
+    },
+    {
+      "id": "explore_5",
+      "category_id": "explore",
+      "image_asset": "images/comic/learn/maths/maths_p1_4to6_yc_4.svg",
+      "text_2::eng": "@data.characters.f3_madre.name también identifica una oportunidad para jugar a buscar números y reconocer todo lo que @data.characters.f3_hijo_4.name está aprendiendo.",
+      "character_1_id": "f3_madre",
+      "character_1_text::eng": "Antes de irnos, vamos a jugar una vez más. ¿Puedes encontrar el número cinco?",
+      "character_2_id": "f3_hijo_4",
+      "character_2_text::eng": "¡Ahí! ¡En el letrero!",
+      "character_3_id": "f3_madre",
+      "character_3_text::eng": "¡Muy bien! ¡Cada vez te sabes más números! ¿Qué otros números ves?"
+    },
+    {
+      "id": "practical_tips_1",
+      "category_id": "practical_tips",
+      "text_1_facilitator::eng": "Recordemos las estrategias para ayudar a @fields.child_name a desarrollar sus habilidades matemáticas.⭐",
+      "section_1_title::eng": "CUENTA",
+      "section_1_icon_asset": "images/icons/INTERES.png",
+      "section_1_text::eng": "Aprovecha lo que ya hacen todos los días: cuenten los escalones, las frutas que van a comprar, los juguetes que van guardando, o sus dedos de las manos y los pies.",
+      "section_2_title::eng": "BUSCA NÚMEROS",
+      "section_2_icon_asset": "images/icons/IDENTIFICA.png",
+      "section_2_text::eng": "Jueguen a encontrarlos a su alrededor: en un reloj, un empaque, un libro o algún letrero.\n\n\nPregúntale qué número es y ayúdale si no se acuerda.",
+      "section_3_title::eng": "EXPLORA LAS FIGURAS",
+      "section_3_icon_asset": "images/icons/JUEGA.png",
+      "section_3_text::eng": "Busquen círculos, cuadrados o triángulos en los objetos que tengan cerca, en la calle o en la naturaleza.\n\n\nTambién pueden dibujarlas o recortarlas, agruparlas por forma, tamaño o color, o hacer patrones sencillos.",
+      "section_4_title::eng": "ANIMA",
+      "section_4_icon_asset": "images/icons/REFUERZA.png",
+      "section_4_text::eng": "Recuerda darle tiempo para pensar, ir poco a poco y ayudarle a ganar confianza con tu reconocimiento.\n\n\nSi se equivoca o se bloquea, puedes hacerle preguntas para ayudarle u ofrecerle hacerlo juntos. ¡Recuerda también hacerlo divertido!"
+    },
+    {
+      "id": "home_activity_1",
+      "category_id": "home_activity",
+      "text_1_facilitator::eng": "¡Ahora es tu turno!\n\nEncuentra una forma divertida de practicar matemáticas con @fields.child_name durante sus actividades cotidianas o su tiempo para conectar. ¡Deja que @fields.child_name escoja la actividad! 🔢",
+      "text_2::eng": "Por ejemplo:\n\n- Contar objetos\n- Buscar números en los letreros o empaques de productos\n- Jugar a encontrar diferentes figuras geométricas alrededor de su casa",
+      "quiz_1_question::eng": "¿Puedes intentarlo esta semana?",
+      "quiz_1_option_1_text::eng": "Sí",
+      "quiz_1_feedback_1::eng": "¡Excelente! 🎉\n\nDiviértanse explorando números y formas.\n\n\nRecuerda hacerle preguntas, animarle a buscar la respuesta por su cuenta y reconocer sus esfuerzos, aunque se equivoque.",
+      "quiz_1_option_2_text::eng": "Lo intentaré",
+      "quiz_1_feedback_2::eng": "¡Muy bien! 🙌\n\nPuedes empezar con algo que ya hagan juntos, como ir a la tienda o preparar la comida.\n\n\nRecuerda hacerle preguntas, animarle a buscar la respuesta por su cuenta y reconocer sus esfuerzos, aunque se equivoque.",
+      "quiz_1_option_3_text::eng": "No",
+      "quiz_1_feedback_3::eng": "¡Lo entiendo! Puede ser difícil empezar, pero recuerda que no necesitas materiales especiales o mucho tiempo. 😊\n\nPuedes empezar con algo que ya hagan juntos, como ir a la tienda o preparar la comida. ¡Hasta unos minutos pueden ser una oportunidad divertida para aprender!"
+    }
+  ]
+}

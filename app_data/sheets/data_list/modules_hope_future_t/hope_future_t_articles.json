@@ -1,0 +1,491 @@
+{
+  "flow_type": "data_list",
+  "flow_name": "hope_future_t_articles",
+  "data_list_name": "hope_future_t_articles",
+  "status": "released",
+  "flow_subtype": "modules_hope_future_t",
+  "module": "hope_future_t",
+  "rows": [
+    {
+      "id": "intro_1",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "Este módulo trata sobre cómo acompañar a @fields.child_name a **pensar en su futuro** y encontrar motivación para construirlo.\n\n\nDurante la adolescencia es normal empezar a preguntarse qué hacer después, qué estudiar o qué camino seguir. No tener todas las respuestas también es parte de esta etapa. 🧭",
+      "_translations": {
+        "text_1_facilitator": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Este módulo trata sobre cómo acompañar a @fields.child_name a **pensar en su futuro** y encontrar motivación para construirlo.\n\n\nDurante la adolescencia es normal empezar a preguntarse qué hacer después, qué estudiar o qué camino seguir. No tener todas las respuestas también es parte de esta etapa. 🧭"
+        }
+      }
+    },
+    {
+      "id": "intro_2",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "Aquí exploraremos cómo puedes acompañar a @fields.child_name a explorar sus intereses, considerar diferentes opciones y pensar en pequeños pasos para acercarse a lo que quiere. 👣",
+      "_translations": {
+        "text_1_facilitator": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Aquí exploraremos cómo puedes acompañar a @fields.child_name a explorar sus intereses, considerar diferentes opciones y pensar en pequeños pasos para acercarse a lo que quiere. 👣"
+        }
+      }
+    },
+    {
+      "id": "intro_3",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "Antes de empezar, reflexionemos un momento📝",
+      "_translations": {
+        "text_1_facilitator": {},
+        "quiz_1_question": {},
+        "quiz_1_option_1_text": {},
+        "quiz_1_feedback_1": {},
+        "quiz_1_option_2_text": {},
+        "quiz_1_feedback_2": {},
+        "quiz_1_option_3_text": {},
+        "quiz_1_feedback_3": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Antes de empezar, reflexionemos un momento📝"
+        },
+        "quiz_1_question": {
+          "eng": "¿Qué podría ayudar más a @fields.child_name a pensar en su futuro?"
+        },
+        "quiz_1_option_1_text": {
+          "eng": "Decidir desde ahora qué quiere hacer"
+        },
+        "quiz_1_feedback_1": {
+          "eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nEs normal que los intereses y planes cambien. Puedes acompañar a @fields.child_name a conocer diferentes opciones y pensar poco a poco en lo que le gustaría hacer."
+        },
+        "quiz_1_option_2_text": {
+          "eng": "Explorar lo que le interesa con la mente abierta"
+        },
+        "quiz_1_feedback_2": {
+          "eng": "🎉 ¡Tienes razón!\n\nDurante la adolescencia no es necesario tener todo ya decidido.\n\n\nExplorar diferentes intereses y conocer las opciones puede ayudar a @fields.child_name a ir descubriendo qué le gustaría hacer."
+        },
+        "quiz_1_option_3_text": {
+          "eng": "Esperar a saber qué quiere antes de probar algo"
+        },
+        "quiz_1_feedback_3": {
+          "eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nEs normal que los intereses y planes cambien. Puedes acompañar a @fields.child_name a conocer diferentes opciones y pensar poco a poco en lo que le gustaría hacer."
+        }
+      },
+      "quiz_1_question": "¿Qué podría ayudar más a @fields.child_name a pensar en su futuro?",
+      "quiz_1_option_1_text": "Decidir desde ahora qué quiere hacer",
+      "quiz_1_feedback_1": "👀 ¡Ups! ¡Revisemos esta idea!\n\nEs normal que los intereses y planes cambien. Puedes acompañar a @fields.child_name a conocer diferentes opciones y pensar poco a poco en lo que le gustaría hacer.",
+      "quiz_1_option_2_text": "Explorar lo que le interesa con la mente abierta",
+      "quiz_1_feedback_2": "🎉 ¡Tienes razón!\n\nDurante la adolescencia no es necesario tener todo ya decidido.\n\n\nExplorar diferentes intereses y conocer las opciones puede ayudar a @fields.child_name a ir descubriendo qué le gustaría hacer.",
+      "quiz_1_option_3_text": "Esperar a saber qué quiere antes de probar algo",
+      "quiz_1_feedback_3": "👀 ¡Ups! ¡Revisemos esta idea!\n\nEs normal que los intereses y planes cambien. Puedes acompañar a @fields.child_name a conocer diferentes opciones y pensar poco a poco en lo que le gustaría hacer."
+    },
+    {
+      "id": "intro_4",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "¡Una pregunta más!",
+      "_translations": {
+        "text_1_facilitator": {},
+        "quiz_1_question": {},
+        "quiz_1_option_1_text": {},
+        "quiz_1_feedback_1": {},
+        "quiz_1_option_2_text": {},
+        "quiz_1_feedback_2": {},
+        "quiz_1_option_3_text": {},
+        "quiz_1_feedback_3": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "¡Una pregunta más!"
+        },
+        "quiz_1_question": {
+          "eng": "@fields.child_name te cuenta que le interesa estudiar algo que no esperabas o que no te convence. ¿Qué puedes hacer?"
+        },
+        "quiz_1_option_1_text": {
+          "eng": "Preguntarle qué le gusta de esa opción"
+        },
+        "quiz_1_feedback_1": {
+          "eng": "🎉 ¡Tienes razón!\n\nEscuchar lo que piensa le muestra que estás ahí para apoyarle.\n\n\nHablar con la mente abierta sobre lo que le interesa y ayudarle a explorarlo le permitirá decidir con más información y confianza."
+        },
+        "quiz_1_option_2_text": {
+          "eng": "Recomendarle opciones que consideres mejores"
+        },
+        "quiz_1_feedback_2": {
+          "eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nTal vez los intereses de @fields.child_name te sorprendan o preocupen, pero preguntarle qué le interesa de esa opción y acompañarle a explorarla puede ayudarle a decidir con más información y confianza.\n\n\nAsí también sabrá que puede hablar contigo de lo que le gusta."
+        },
+        "quiz_1_option_3_text": {
+          "eng": "Esperar a que cambie de opinión"
+        },
+        "quiz_1_feedback_3": {
+          "eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nTal vez los intereses de @fields.child_name te sorprendan o preocupen, pero preguntarle qué le interesa de esa opción y acompañarle a explorarla puede ayudarle a decidir con más información y confianza.\n\n\nAsí también sabrá que puede hablar contigo de lo que le gusta."
+        }
+      },
+      "quiz_1_question": "@fields.child_name te cuenta que le interesa estudiar algo que no esperabas o que no te convence. ¿Qué puedes hacer?",
+      "quiz_1_option_1_text": "Preguntarle qué le gusta de esa opción",
+      "quiz_1_feedback_1": "🎉 ¡Tienes razón!\n\nEscuchar lo que piensa le muestra que estás ahí para apoyarle.\n\n\nHablar con la mente abierta sobre lo que le interesa y ayudarle a explorarlo le permitirá decidir con más información y confianza.",
+      "quiz_1_option_2_text": "Recomendarle opciones que consideres mejores",
+      "quiz_1_feedback_2": "👀 ¡Ups! ¡Revisemos esta idea!\n\nTal vez los intereses de @fields.child_name te sorprendan o preocupen, pero preguntarle qué le interesa de esa opción y acompañarle a explorarla puede ayudarle a decidir con más información y confianza.\n\n\nAsí también sabrá que puede hablar contigo de lo que le gusta.",
+      "quiz_1_option_3_text": "Esperar a que cambie de opinión",
+      "quiz_1_feedback_3": "👀 ¡Ups! ¡Revisemos esta idea!\n\nTal vez los intereses de @fields.child_name te sorprendan o preocupen, pero preguntarle qué le interesa de esa opción y acompañarle a explorarla puede ayudarle a decidir con más información y confianza.\n\n\nAsí también sabrá que puede hablar contigo de lo que le gusta."
+    },
+    {
+      "id": "intro_5",
+      "category_id": "intro",
+      "nested": false,
+      "text_1_facilitator": "¡Última pregunta!",
+      "_translations": {
+        "text_1_facilitator": {},
+        "quiz_1_question": {},
+        "quiz_1_option_1_text": {},
+        "quiz_1_feedback_1": {},
+        "quiz_1_option_2_text": {},
+        "quiz_1_feedback_2": {},
+        "quiz_1_option_3_text": {},
+        "quiz_1_feedback_3": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "¡Última pregunta!"
+        },
+        "quiz_1_question": {
+          "eng": "Imagina que @fields.child_name tiene una meta, pero algo no sale como esperaba. ¿Qué podría ayudarle?"
+        },
+        "quiz_1_option_1_text": {
+          "eng": "Buscar una meta más fácil"
+        },
+        "quiz_1_feedback_1": {
+          "eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nUna dificultad no significa que @fields.child_name deba abandonar una meta.\n\n\nSi no sacó la calificación que esperaba, batalla con una nueva habilidad o no pudo ahorrar tanto como planeaba, puedes hablar de lo que pasó y pensar qué otras cosas puede intentar."
+        },
+        "quiz_1_option_2_text": {
+          "eng": "Ayudarle a pensar qué más podría intentar"
+        },
+        "quiz_1_feedback_2": {
+          "eng": "🎉 ¡Tienes razón!\n\nLos planes no siempre salen como esperamos. Si algo no funciona a la primera, @fields.child_name puede volver a intentarlo o pedir apoyo.\n\n\nPor ejemplo, si quiere mejorar en una materia, aprender algo nuevo o empezar a ahorrar, puedes ayudarle a pensar qué otras cosas puede intentar para lograrlo."
+        },
+        "quiz_1_option_3_text": {
+          "eng": "Decirle qué hizo mal y qué podría haber hecho"
+        },
+        "quiz_1_feedback_3": {
+          "eng": "👀 ¡Ups! ¡Revisemos esta idea!\n\nUna dificultad no significa que @fields.child_name deba abandonar una meta.\n\n\nSi no sacó la calificación que esperaba, batalla con una nueva habilidad o no pudo ahorrar tanto como planeaba, puedes hablar de lo que pasó y pensar qué otras cosas puede intentar."
+        }
+      },
+      "quiz_1_question": "Imagina que @fields.child_name tiene una meta, pero algo no sale como esperaba. ¿Qué podría ayudarle?",
+      "quiz_1_option_1_text": "Buscar una meta más fácil",
+      "quiz_1_feedback_1": "👀 ¡Ups! ¡Revisemos esta idea!\n\nUna dificultad no significa que @fields.child_name deba abandonar una meta.\n\n\nSi no sacó la calificación que esperaba, batalla con una nueva habilidad o no pudo ahorrar tanto como planeaba, puedes hablar de lo que pasó y pensar qué otras cosas puede intentar.",
+      "quiz_1_option_2_text": "Ayudarle a pensar qué más podría intentar",
+      "quiz_1_feedback_2": "🎉 ¡Tienes razón!\n\nLos planes no siempre salen como esperamos. Si algo no funciona a la primera, @fields.child_name puede volver a intentarlo o pedir apoyo.\n\n\nPor ejemplo, si quiere mejorar en una materia, aprender algo nuevo o empezar a ahorrar, puedes ayudarle a pensar qué otras cosas puede intentar para lograrlo.",
+      "quiz_1_option_3_text": "Decirle qué hizo mal y qué podría haber hecho",
+      "quiz_1_feedback_3": "👀 ¡Ups! ¡Revisemos esta idea!\n\nUna dificultad no significa que @fields.child_name deba abandonar una meta.\n\n\nSi no sacó la calificación que esperaba, batalla con una nueva habilidad o no pudo ahorrar tanto como planeaba, puedes hablar de lo que pasó y pensar qué otras cosas puede intentar."
+    },
+    {
+      "id": "explore_1",
+      "category_id": "explore",
+      "media_type": "youtube",
+      "nested": false,
+      "text_1_facilitator": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes acompañar a @fields.child_name en la construcción de su futuro.\n\nEn este video te compartimos cuatro estrategias recomendadas por especialistas:\n\n1️⃣ EXPLORA\n2️⃣ PLANEA\n3️⃣ APRENDE DE LOS ERRORES\n4️⃣ ACOMPAÑA",
+      "_translations": {
+        "text_1_facilitator": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "¡Gracias por reflexionar conmigo!\n\nAhora vamos a ver cómo puedes acompañar a @fields.child_name en la construcción de su futuro.\n\nEn este video te compartimos cuatro estrategias recomendadas por especialistas:\n\n1️⃣ EXPLORA\n2️⃣ PLANEA\n3️⃣ APRENDE DE LOS ERRORES\n4️⃣ ACOMPAÑA"
+        }
+      }
+    },
+    {
+      "id": "explore_2",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/hope_future/hope_future_t_1.svg",
+      "character_1_id": "f2_hija_13",
+      "character_2_id": "f2_padre",
+      "character_3_id": "f2_hija_13",
+      "nested": false,
+      "text_1_facilitator": "Veamos cómo @data.characters.f2_padre.name usa estas estrategias en la práctica:",
+      "_translations": {
+        "text_1_facilitator": {},
+        "text_2": {},
+        "character_1_text": {},
+        "character_2_text": {},
+        "character_3_text": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Veamos cómo @data.characters.f2_padre.name usa estas estrategias en la práctica:"
+        },
+        "text_2": {
+          "eng": "@data.characters.f2_hija_13.name le cuenta a @data.characters.f2_padre.name un interés que él no esperaba. Él la escucha con la mente abierta y le ayuda a explorarlo."
+        },
+        "character_1_text": {
+          "eng": "Papá, encontré un taller donde dan clases para aprender a arreglar motos. Creo que me gustaría ir algún día…"
+        },
+        "character_2_text": {
+          "eng": "¿Mecánica de motos? Eso sí no me lo esperaba. Cuéntame, ¿qué te llama la atención?"
+        },
+        "character_3_text": {
+          "eng": "No sé, me gusta descubrir cómo funcionan las cosas… y tengo ganas de aprender algo diferente."
+        }
+      },
+      "text_2": "@data.characters.f2_hija_13.name le cuenta a @data.characters.f2_padre.name un interés que él no esperaba. Él la escucha con la mente abierta y le ayuda a explorarlo.",
+      "character_1_text": "Papá, encontré un taller donde dan clases para aprender a arreglar motos. Creo que me gustaría ir algún día…",
+      "character_2_text": "¿Mecánica de motos? Eso sí no me lo esperaba. Cuéntame, ¿qué te llama la atención?",
+      "character_3_text": "No sé, me gusta descubrir cómo funcionan las cosas… y tengo ganas de aprender algo diferente."
+    },
+    {
+      "id": "explore_3",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/hope_future/hope_future_t_2.svg",
+      "character_1_id": "f2_hija_13",
+      "character_2_id": "f2_padre",
+      "nested": false,
+      "text_2": "Observa cómo @data.characters.f2_padre.name escucha su preocupación y le ayuda a planear cómo dar los primeros pasos.",
+      "_translations": {
+        "text_2": {},
+        "character_1_text": {},
+        "character_2_text": {}
+      },
+      "_translatedFields": {
+        "text_2": {
+          "eng": "Observa cómo @data.characters.f2_padre.name escucha su preocupación y le ayuda a planear cómo dar los primeros pasos."
+        },
+        "character_1_text": {
+          "eng": "Dice que tienen una clase para principiantes los sábados. Solo no sé si habrá otras chicas..."
+        },
+        "character_2_text": {
+          "eng": "Entiendo que eso te preocupe. Aunque no hay ningún motivo por el que las chicas no puedan aprender mecánica también."
+        }
+      },
+      "character_1_text": "Dice que tienen una clase para principiantes los sábados. Solo no sé si habrá otras chicas...",
+      "character_2_text": "Entiendo que eso te preocupe. Aunque no hay ningún motivo por el que las chicas no puedan aprender mecánica también."
+    },
+    {
+      "id": "explore_4",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/hope_future/hope_future_t_2.svg",
+      "character_1_id": "f2_hija_13",
+      "character_2_id": "f2_padre",
+      "nested": false,
+      "character_1_text": "Sí, tal vez pueda ir un día y ver cómo me siento.",
+      "_translations": {
+        "character_1_text": {},
+        "character_2_text": {}
+      },
+      "_translatedFields": {
+        "character_1_text": {
+          "eng": "Sí, tal vez pueda ir un día y ver cómo me siento."
+        },
+        "character_2_text": {
+          "eng": "¡Suena a un buen primer paso! Vamos a ver cuánto cuesta y dónde está el lugar."
+        }
+      },
+      "character_2_text": "¡Suena a un buen primer paso! Vamos a ver cuánto cuesta y dónde está el lugar."
+    },
+    {
+      "id": "explore_5",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/hope_future/hope_future_t_3.svg",
+      "character_1_id": "f2_hija_13",
+      "character_2_id": "f2_padre",
+      "character_3_id": "f2_hija_13",
+      "nested": false,
+      "text_2": "Unas semanas después, @data.characters.f2_hija_13.name enfrenta dificultades. Fíjate cómo @data.characters.f2_padre.name la escucha y le pregunta qué podría ayudarle la próxima vez.",
+      "_translations": {
+        "text_2": {},
+        "character_1_text": {},
+        "character_2_text": {},
+        "character_3_text": {}
+      },
+      "_translatedFields": {
+        "text_2": {
+          "eng": "Unas semanas después, @data.characters.f2_hija_13.name enfrenta dificultades. Fíjate cómo @data.characters.f2_padre.name la escucha y le pregunta qué podría ayudarle la próxima vez."
+        },
+        "character_1_text": {
+          "eng": "Hoy teníamos que armar algo con esta pieza y no pude. A todos los demás sí les salió… Creo que debería dejarlo."
+        },
+        "character_2_text": {
+          "eng": "Qué frustrante, @data.characters.f2_hija_13.name. Aprender cosas nuevas no siempre es fácil. ¿Qué crees que te podría ayudar la próxima vez?"
+        },
+        "character_3_text": {
+          "eng": "Mmm… Tal vez me ayudaría tomar fotos antes de desarmar las cosas, para acordarme de cómo van. A lo mejor lo intento el próximo sábado."
+        }
+      },
+      "character_1_text": "Hoy teníamos que armar algo con esta pieza y no pude. A todos los demás sí les salió… Creo que debería dejarlo.",
+      "character_2_text": "Qué frustrante, @data.characters.f2_hija_13.name. Aprender cosas nuevas no siempre es fácil. ¿Qué crees que te podría ayudar la próxima vez?",
+      "character_3_text": "Mmm… Tal vez me ayudaría tomar fotos antes de desarmar las cosas, para acordarme de cómo van. A lo mejor lo intento el próximo sábado."
+    },
+    {
+      "id": "explore_6",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/hope_future/hope_future_t_4.svg",
+      "character_1_id": "f2_hija_13",
+      "character_2_id": "f2_padre",
+      "nested": false,
+      "text_2": "@data.characters.f2_padre.name celebra el esfuerzo y los avances de @data.characters.f2_hija_13.name.",
+      "_translations": {
+        "text_2": {},
+        "character_1_text": {},
+        "character_2_text": {}
+      },
+      "_translatedFields": {
+        "text_2": {
+          "eng": "@data.characters.f2_padre.name celebra el esfuerzo y los avances de @data.characters.f2_hija_13.name."
+        },
+        "character_1_text": {
+          "eng": "¡Mira, papá! ¡Hoy sí logré volver a armarla!"
+        },
+        "character_2_text": {
+          "eng": "¡Eso! Qué bueno que seguiste intentando y que encontraste cómo acordarte de los pasos."
+        }
+      },
+      "character_1_text": "¡Mira, papá! ¡Hoy sí logré volver a armarla!",
+      "character_2_text": "¡Eso! Qué bueno que seguiste intentando y que encontraste cómo acordarte de los pasos."
+    },
+    {
+      "id": "explore_7",
+      "category_id": "explore",
+      "image_asset": "images/comic/wellbeing/hope_future/hope_future_t_4.svg",
+      "character_1_id": "f2_hija_13",
+      "character_2_id": "f2_padre",
+      "nested": false,
+      "character_1_text": "¡Gracias! Estoy pensando en inscribirme al siguiente curso… Todavía no sé qué quiero hacer cuando sea grande, pero me está gustando aprender sobre esto.",
+      "_translations": {
+        "character_1_text": {},
+        "character_2_text": {}
+      },
+      "_translatedFields": {
+        "character_1_text": {
+          "eng": "¡Gracias! Estoy pensando en inscribirme al siguiente curso… Todavía no sé qué quiero hacer cuando sea grande, pero me está gustando aprender sobre esto."
+        },
+        "character_2_text": {
+          "eng": "¡No tienes que decidirlo todo ahora! Me siento orgulloso de que hayas probado algo nuevo y de que quieras seguir aprendiendo."
+        }
+      },
+      "character_2_text": "¡No tienes que decidirlo todo ahora! Me siento orgulloso de que hayas probado algo nuevo y de que quieras seguir aprendiendo."
+    },
+    {
+      "id": "practical_tips_1",
+      "category_id": "practical_tips",
+      "section_1_icon_asset": "images/icons/EXPLORA.png",
+      "section_2_icon_asset": "images/icons/CALENDARIO.png",
+      "section_3_icon_asset": "images/icons/INTENTAR.png",
+      "section_4_icon_asset": "images/icons/ACOMPAÑA.png",
+      "nested": false,
+      "text_1_facilitator": "Recordemos las estrategias para acompañar a @fields.child_name a explorar sus intereses.⭐",
+      "_translations": {
+        "text_1_facilitator": {},
+        "section_1_title": {},
+        "section_1_text": {},
+        "section_2_title": {},
+        "section_2_text": {},
+        "section_3_title": {},
+        "section_3_text": {},
+        "section_4_title": {},
+        "section_4_text": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "Recordemos las estrategias para acompañar a @fields.child_name a explorar sus intereses.⭐"
+        },
+        "section_1_title": {
+          "eng": "EXPLORA"
+        },
+        "section_1_text": {
+          "eng": "Hablen sobre lo que le interesa y anímale a intentar cosas nuevas, aunque sean difíciles al principio o no sean lo que esperabas.\n\n\nEsto le puede ayudar a descubrir qué quiere para su propia vida."
+        },
+        "section_2_title": {
+          "eng": "PLANEA"
+        },
+        "section_2_text": {
+          "eng": "Elijan una meta cercana y piensen qué pasos son necesarios y posibles para alcanzarla, y en qué tiempos.\n\n\nDividirla en pasos pequeños puede hacer más fácil empezar."
+        },
+        "section_3_title": {
+          "eng": "APRENDE DE LOS ERRORES"
+        },
+        "section_3_text": {
+          "eng": "Si algo no sale como esperaba, habla con @fields.child_name sobre qué pasó y qué podrían hacer de otra forma.\n\n\nPueden ajustar el plan, probar otro camino o pedir apoyo."
+        },
+        "section_4_title": {
+          "eng": "ACOMPAÑA"
+        },
+        "section_4_text": {
+          "eng": "Muestra interés en lo que le está saliendo bien y lo que le está costando, y recuérdale que puede pedir ayuda.\n\n\nCelebra las pequeñas victorias reconociendo su esfuerzo y sus avances, aunque solo sean el primer paso hacia una meta. Dale espacio para tomar sus propias decisiones, aunque sus metas sean distintas a lo que imaginabas."
+        }
+      },
+      "section_1_title": "EXPLORA",
+      "section_1_text": "Hablen sobre lo que le interesa y anímale a intentar cosas nuevas, aunque sean difíciles al principio o no sean lo que esperabas.\n\n\nEsto le puede ayudar a descubrir qué quiere para su propia vida.",
+      "section_2_title": "PLANEA",
+      "section_2_text": "Elijan una meta cercana y piensen qué pasos son necesarios y posibles para alcanzarla, y en qué tiempos.\n\n\nDividirla en pasos pequeños puede hacer más fácil empezar.",
+      "section_3_title": "APRENDE DE LOS ERRORES",
+      "section_3_text": "Si algo no sale como esperaba, habla con @fields.child_name sobre qué pasó y qué podrían hacer de otra forma.\n\n\nPueden ajustar el plan, probar otro camino o pedir apoyo.",
+      "section_4_title": "ACOMPAÑA",
+      "section_4_text": "Muestra interés en lo que le está saliendo bien y lo que le está costando, y recuérdale que puede pedir ayuda.\n\n\nCelebra las pequeñas victorias reconociendo su esfuerzo y sus avances, aunque solo sean el primer paso hacia una meta. Dale espacio para tomar sus propias decisiones, aunque sus metas sean distintas a lo que imaginabas."
+    },
+    {
+      "id": "home_activity_1",
+      "category_id": "home_activity",
+      "nested": false,
+      "text_1_facilitator": "¡Ahora es tu turno!\n\nEsta semana, pregúntale a @fields.child_name qué le gustaría probar o lograr durante este año. Puede ser aprender algo nuevo, entrar a un grupo o a una clase, ahorrar para algo o tener una nueva responsabilidad en casa.\n\n\nElijan juntos un paso pequeño que pueda dar durante el próximo mes. 😊",
+      "_translations": {
+        "text_1_facilitator": {},
+        "text_2": {},
+        "quiz_1_question": {},
+        "quiz_1_option_1_text": {},
+        "quiz_1_feedback_1": {},
+        "quiz_1_option_2_text": {},
+        "quiz_1_feedback_2": {},
+        "quiz_1_option_3_text": {},
+        "quiz_1_feedback_3": {}
+      },
+      "_translatedFields": {
+        "text_1_facilitator": {
+          "eng": "¡Ahora es tu turno!\n\nEsta semana, pregúntale a @fields.child_name qué le gustaría probar o lograr durante este año. Puede ser aprender algo nuevo, entrar a un grupo o a una clase, ahorrar para algo o tener una nueva responsabilidad en casa.\n\n\nElijan juntos un paso pequeño que pueda dar durante el próximo mes. 😊"
+        },
+        "text_2": {
+          "eng": "Por ejemplo:\n\n- Si @fields.child_name quiere aprender a cocinar o está pensando si estudiar gastronomía, su primer paso podría ser elegir una receta que quiera probar esta semana.\n\n\nRecuerda escuchar sus ideas, dejar que decida y felicitarle por sus avances, aunque algo no salga como esperaban."
+        },
+        "quiz_1_question": {
+          "eng": "¿Puedes intentarlo esta semana?"
+        },
+        "quiz_1_option_1_text": {
+          "eng": "Sí"
+        },
+        "quiz_1_feedback_1": {
+          "eng": "¡Excelente! 🎉\n\nDeja que @fields.child_name elija su meta y ayúdale a encontrar un primer paso. Recuerda celebrar su esfuerzo y sus pequeños logros en el camino."
+        },
+        "quiz_1_option_2_text": {
+          "eng": "Lo intentaré"
+        },
+        "quiz_1_feedback_2": {
+          "eng": "¡Qué bueno! 💙\n\nEmpieza por preguntarle a @fields.child_name qué le gustaría aprender o probar. Solo necesitan acordar un pequeño paso para empezar.\n\n\nRecuerda animarle a seguir explorando sus intereses."
+        },
+        "quiz_1_option_3_text": {
+          "eng": "No"
+        },
+        "quiz_1_feedback_3": {
+          "eng": "¡Lo entiendo! 😊\n\nPuede ser complicado iniciar esta conversación. La próxima vez que @fields.child_name mencione algo que le gustaría hacer, pregúntale cuál cree que podría ser su primer paso.\n\n\nRecuerda animarle a seguir explorando sus intereses."
+        }
+      },
+      "text_2": "Por ejemplo:\n\n- Si @fields.child_name quiere aprender a cocinar o está pensando si estudiar gastronomía, su primer paso podría ser elegir una receta que quiera probar esta semana.\n\n\nRecuerda escuchar sus ideas, dejar que decida y felicitarle por sus avances, aunque algo no salga como esperaban.",
+      "quiz_1_question": "¿Puedes intentarlo esta semana?",
+      "quiz_1_option_1_text": "Sí",
+      "quiz_1_feedback_1": "¡Excelente! 🎉\n\nDeja que @fields.child_name elija su meta y ayúdale a encontrar un primer paso. Recuerda celebrar su esfuerzo y sus pequeños logros en el camino.",
+      "quiz_1_option_2_text": "Lo intentaré",
+      "quiz_1_feedback_2": "¡Qué bueno! 💙\n\nEmpieza por preguntarle a @fields.child_name qué le gustaría aprender o probar. Solo necesitan acordar un pequeño paso para empezar.\n\n\nRecuerda animarle a seguir explorando sus intereses.",
+      "quiz_1_option_3_text": "No",
+      "quiz_1_feedback_3": "¡Lo entiendo! 😊\n\nPuede ser complicado iniciar esta conversación. La próxima vez que @fields.child_name mencione algo que le gustaría hacer, pregúntale cuál cree que podría ser su primer paso.\n\n\nRecuerda animarle a seguir explorando sus intereses."
+    }
+  ],
+  "_source": {
+    "name": "modules_mx",
+    "path": "MX modules - understand (65 - 75).xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/1H1ZvymOlbQhNushjqQZwk1WiPb9sHuUQ2Ql1Gja34U4"
+  },
+  "_metadata": {
+    "nested": {
+      "type": "boolean"
+    }
+  }
+}
